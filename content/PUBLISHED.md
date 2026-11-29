@@ -1417,30 +1417,6 @@ Quelle: https://trf1.net/motor-sporlari/motogp/toprak-razgatlioglu-valencia-test
 Medienstatus: QUELLE_BESTÄTIGT
 Bild: assets/images/2026-11/2026-11-18-racing-editorial-2026-11-18-5-toprak-razgatlioglu-01.jpg
 
-## Facebook [GEPOSTET 2026-11-21 14:14 | ID: 122137037859469415]
-Status: GEPOSTET
-Freigabe: Telegram Racing
-Racing-Batch-ID: racing-2026-11-18-daily
-Telegram-Update-ID: 279362058
-MotoGP-Auswahl: 5
-Story-Key: motogp:125677
-Event-Fingerprint: -
-Titel: Toprak Razgatlıoğlu Valencia testini de kaçıracak: Yamaha açıkladı - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
-Text:
-Yamaha gab bekannt dass Razgatlıoğlu nicht am Valencia-Test teilnimmt
-
-Yamaha hat bestätigt, dass Toprak Razgatlıoğlu den Valencia-Test nicht bestreitet. Seit seinem Sturz im Oktober beim Endonezya-GP-Training fällt er im MotoGP aus und wurde am Hals operiert. Er fehlt damit den beiden letzten Saisonspielen und dem Saisonabschlusstest in Valencia.
-
-Wie seht ihr die Entscheidung, dass Razgatlıoğlu den Test auslässt, nach seinem Sturz?
-
-#MotoGP #ToprakRazgatlioglu #MotorradRacing #RacingDeutschland #BuelentsBikeLife
-
-🔗 Quelle: https://trf1.net/motor-sporlari/motogp/toprak-razgatlioglu-valencia-testini-de-kaciracak-yamaha-acikladi/125677
-Quelle: https://trf1.net/motor-sporlari/motogp/toprak-razgatlioglu-valencia-testini-de-kaciracak-yamaha-acikladi/125677
-Bild: assets/images/2026-11/2026-11-18-racing-editorial-2026-11-18-5-toprak-razgatlioglu-01.jpg
-Link-Preview: offiziell
-Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-18-racing-editorial-2026-11-18-5-toprak-razgatlioglu-01.jpg", "media_status": "", "object_id": "122137037859469415", "object_type": "bild", "platform": "facebook", "post_id": "122137037859469415", "source_url": "https://trf1.net/motor-sporlari/motogp/toprak-razgatlioglu-valencia-testini-de-kaciracak-yamaha-acikladi/125677", "version": 1}
-
 ## Instagram
 Status: BILD_GENERIERT
 Freigabe: Telegram Racing
@@ -1461,28 +1437,6 @@ Quelle / weitere Infos: https://www.motoron.com.tr/motosiklet-haber/toprak-razga
 Quelle: https://www.motoron.com.tr/motosiklet-haber/toprak-razgatlioglu-valencia-testini-de-kaciracak-donus-2027de
 Medienstatus: QUELLE_BESTÄTIGT
 Bild: assets/images/2026-11/2026-11-19-turkish-human-1-toprak-razgatlioglu-01.jpg
-
-## Facebook [GEPOSTET 2026-11-21 20:33 | ID: 122137110579469415]
-Status: GEPOSTET
-Freigabe: Telegram Racing
-Racing-Batch-ID: racing-2026-11-18-daily-TR-HUMAN
-Telegram-Update-ID: 279362059
-MotoGP-Auswahl: 1
-Story-Key: title:toprak-razgatl-o-lu-valencia-testini-de-ka-racak-d-n-2027-de-motoron-dergisi
-Event-Fingerprint: -
-Titel: Toprak Razgatlıoğlu Valencia testini de kaçıracak: Dönüş 2027'de | Motoron Dergisi
-Text:
-Toprak Razgatlıoğlu hat nach seiner Schulter‑OP den Valencia‑Test am 1. Dezember verpasst. 🏍️ Der nächste Auftritt auf der Rennstrecke wird erst 2027 beim Sepang‑Test erwartet – das ist ein echter Rückschlag. 😔 Hoffe, dass er bis dahin wieder voll durchstarten kann. 🤞
-
-#MotoGP #ToprakRazgatlioglu #BuelentsBikeLife #MotorradRacing #RacingDeutschland
-
-Quelle / weitere Infos: https://www.motoron.com.tr/motosiklet-haber/toprak-razgatlioglu-valencia-testini-de-kaciracak-donus-2027de
-
-🔗 Quelle: https://www.motoron.com.tr/motosiklet-haber/toprak-razgatlioglu-valencia-testini-de-kaciracak-donus-2027de
-Quelle: https://www.motoron.com.tr/motosiklet-haber/toprak-razgatlioglu-valencia-testini-de-kaciracak-donus-2027de
-Bild: assets/images/2026-11/2026-11-19-turkish-human-1-toprak-razgatlioglu-01.jpg
-Link-Preview: offiziell
-Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-19-turkish-human-1-toprak-razgatlioglu-01.jpg", "media_status": "", "object_id": "122137110579469415", "object_type": "bild", "platform": "facebook", "post_id": "122137110579469415", "source_url": "https://www.motoron.com.tr/motosiklet-haber/toprak-razgatlioglu-valencia-testini-de-kaciracak-donus-2027de", "version": 1}
 
 ## Instagram
 Status: BILD_GENERIERT
@@ -1506,30 +1460,6 @@ Was denkt ihr: Hat Checa recht mit seiner Kritik?
 Quelle: https://tr.motorsport.com/motogp/news/checa-toprak-razgatlioglu-motogpye-bir-yil-erken-gecti/10875531
 Medienstatus: QUELLE_BESTÄTIGT
 Bild: assets/images/2026-11/2026-11-19-racing-editorial-2026-11-19-1-checa-toprak-razgatl-01.jpg
-
-## Facebook [GEPOSTET 2026-11-22 00:41 | ID: 122137156491469415]
-Status: GEPOSTET
-Freigabe: Telegram Racing
-Racing-Batch-ID: racing-2026-11-19-daily
-Telegram-Update-ID: 279362065
-MotoGP-Auswahl: 1
-Story-Key: motogp:10875531
-Event-Fingerprint: -
-Titel: Checa: “Toprak Razgatlıoğlu MotoGP’ye bir yıl erken geçti”
-Text:
-Carlos Checa meckert: Razgatlıoğlu ist ein Jahr zu früh in der MotoGP.
-
-Der ehemalige MotoGP-Pilot hat klare Worte gefunden. Checa findet, Toprak Razgatlıoğlu ist einem Jahr vor dem empfohlenen Zeitpunkt in die Weltspitze gewechselt – und das sehe er jetzt als Fehler. Die Frage ist nur: Ist Checas Kritik gerechtfertigt oder hat er das Timing falsch eingeschätzt?
-
-Was denkt ihr: Hat Checa recht mit seiner Kritik?
-
-#MotoGP #ToprakRazgatlioglu #MotorradRacing #RacingDeutschland #BuelentsBikeLife
-
-🔗 Quelle: https://tr.motorsport.com/motogp/news/checa-toprak-razgatlioglu-motogpye-bir-yil-erken-gecti/10875531
-Quelle: https://tr.motorsport.com/motogp/news/checa-toprak-razgatlioglu-motogpye-bir-yil-erken-gecti/10875531
-Bild: assets/images/2026-11/2026-11-19-racing-editorial-2026-11-19-1-checa-toprak-razgatl-01.jpg
-Link-Preview: offiziell
-Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-19-racing-editorial-2026-11-19-1-checa-toprak-razgatl-01.jpg", "media_status": "", "object_id": "122137156491469415", "object_type": "bild", "platform": "facebook", "post_id": "122137156491469415", "source_url": "https://tr.motorsport.com/motogp/news/checa-toprak-razgatlioglu-motogpye-bir-yil-erken-gecti/10875531", "version": 1}
 
 ## Instagram
 Status: BILD_GENERIERT
