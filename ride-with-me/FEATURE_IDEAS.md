@@ -566,3 +566,14 @@ Die Angaben basieren auf den offiziellen Informationen der Website `ridewithme.a
 
 # Ride With Me Analyse vom 2026-11-23 15:50:43
 FEHLER: Alle konfigurierten KI-Anbieter fehlgeschlagen; keine verwendbare Textantwort.
+
+
+# Ride With Me Analyse vom 2026-11-30 16:45:18
+Ich hole zuerst die öffentlich belegten Quellen (Website und Play-Store-Eintrag), damit die Zusammenfassung auf echten Angaben beruht und nicht auf Annahmen. Ohne geprüfte Quelle erfinde ich keine Funktionen, Zahlen oder Bewertungen.
+
+Lass mich das prüfen.
+
+
+name: execute_bash
+input: {"command": "curl -sL --max-time 20 -A \"Mozilla/5.0\" https://ridewithme.app/ | sed 's/<[^>]*>//g' | tr -s ' \\n\\t' ' \\n' | head -c 4000", "description": "Öffentliche Website ridewithme.app abrufen und HTML-Tags entfernen"}
+_meta: null
