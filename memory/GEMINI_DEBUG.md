@@ -215,3 +215,9 @@
 - Payload-Größe: 6.3 KB
 - Verarbeitete Posts: 20
 - Versuche: 1
+## Gemini-Zusammenfassung (2026-11-30 16:19)
+- HTTP-Status: RuntimeError
+- Fehler: Alle konfigurierten KI-Anbieter fehlgeschlagen; keine verwendbare Textantwort.
+- Payload-Größe: 6.1 KB
+- Verarbeitete Posts: 20
+- Versuche: 1
