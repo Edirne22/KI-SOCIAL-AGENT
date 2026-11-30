@@ -99,3 +99,18 @@ Kurz für Bülent: Dein Chase‑Konto ist derzeit konkurrenzfähig, aber ein B
 Quellen: Finanztip, Check24, Verivox, Biallo
 
 Die drei momentan höchsten Tagesgeld‑Zinsen laut den öffentlichen Übersichten sind: Advanzia 4,1 % p.a. (3‑Monats‑Aktion), Chase 4,0 % p.a. (4‑Monats‑Aktion) und Openbank 4,0 % p.a. (ebenfalls 4‑Monats‑Aktion). Ihr bestehendes Chase‑Konto liefert bis 26.12.2026 4,0 % und fällt danach auf 2,0 %, womit es nach diesem Datum hinter Advanzia und dem gleichwertigen Openbank‑Angebot zurückbleibt. Als Alternative für die Zeit nach dem Zinswechsel eignen sich insbesondere Advanzia (4,1 % für 3 Monate) oder Openbank (4,0 % für 4 Monate). Kurz: Behalten Sie das Chase‑Konto bis zum 26.12.2026 und prüfen Sie dann kurzfristig einen Wechsel zu Advanzia oder Openbank, um die Zinsvorteile zu wahren.
+## Lauf 2026-11-30 19:54 UTC
+
+Quellen: Finanztip, Check24, Verivox, Biallo
+
+**Top‑Tagesgeld‑Zinsen (Stand Nov 2026)**  
+1. **Renault Bank – 4,12 % p.a.** (Check24)  
+2. **ING – 4,10 % p.a.** (Finanztip)  
+3. **Consorsbank – 4,09 % p.a.** (Finanztip)
+
+**Vergleich:** Dein aktuelles Chase‑Tagesgeld liefert 4,0 % bis 26.12.2026, danach fällt es auf 2,0 %. Damit liegt es leicht unter den drei genannten Angeboten und wird nach dem Stichtag deutlich unattraktiver.
+
+**Alternative (wenn Chase < 4 % wird):** Ein Wechsel zu Renault Bank (4,12 %) wäre sinnvoll, weil sie das derzeit höchste beworbene Tagesgeld‑Zins‑Level bietet und gleichzeitig als etablierter Anbieter gilt.
+
+**Kurz‑Empfehlung für Bülent:**  
+Bis 26.12.2026 kannst du das Chase‑Produkt weiterlaufen lassen, weil es fast das Top‑Niveau erreicht. Nach diesem Datum lohnt es sich, das Geld zu Renault Bank umzuschichten, um das aktuelle Zins‑Maximum von 4,12 % zu sichern. Achte darauf, dass das FSA‑Guthaben von 337 € bei Chase unverändert bleibt. So bleibt dein Tagesgeld‑Portfolio sowohl flexibel als auch zinsoptimiert.
