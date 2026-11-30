@@ -1,5 +1,79 @@
 # Archiviert Beiträge 2026-11
 
+## Facebook [GEPOSTET 2026-11-22 14:04 | ID: 122137346853469415]
+Status: GEPOSTET
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-11-19-daily
+Telegram-Update-ID: 279362065
+MotoGP-Auswahl: 2
+Story-Key: motogp:10875517
+Event-Fingerprint: -
+Titel: Redding, Toprak Razgatlıoğlu’nun verilerini görünce şaşkına dönmüş: “Bunu nasıl yapabiliyor?”
+Text:
+Wie kann er das machen?
+
+Scott Redding hat bei BMW die Telemetriedaten von Toprak Razgatlıoğlu analysiert. Dabei ist ihm aufgefallen, dass er selbst die Fahrweise seines Teamkollegen nicht in seinen eigenen Stil übernehmen konnte.
+
+Was denkt ihr, warum schafft das Redding nicht?
+
+#MotoGP #ToprakRazgatlioglu #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+
+🔗 Quelle: https://tr.motorsport.com/motogp/news/redding-toprak-razgatlioglunun-verilerini-gorunce-saskina-donmus-bunu-nasil-yapabiliyor/10875517
+Quelle: https://tr.motorsport.com/motogp/news/redding-toprak-razgatlioglunun-verilerini-gorunce-saskina-donmus-bunu-nasil-yapabiliyor/10875517
+Bild: assets/images/2026-11/2026-11-19-racing-editorial-2026-11-19-2-redding-toprak-razga-01.jpg
+Link-Preview: offiziell
+Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-19-racing-editorial-2026-11-19-2-redding-toprak-razga-01.jpg", "media_status": "", "object_id": "122137346853469415", "object_type": "bild", "platform": "facebook", "post_id": "122137346853469415", "source_url": "https://tr.motorsport.com/motogp/news/redding-toprak-razgatlioglunun-verilerini-gorunce-saskina-donmus-bunu-nasil-yapabiliyor/10875517", "version": 1}
+
+## Facebook [GEPOSTET 2026-11-22 20:44 | ID: 122137433049469415]
+Status: GEPOSTET
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-11-19-daily
+Telegram-Update-ID: 279362065
+MotoGP-Auswahl: 3
+Story-Key: motogp:125705
+Event-Fingerprint: -
+Titel: Marquez şampiyonluk için Portimao’da: “Burada pek şansım yaver gitmedi” - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Text:
+Hier war mein Glück einfach nicht dabei
+
+Die Algarve-Strecke ist technisch einer der härtesten Parks im MotoGP-Kalender — viele Kurven, hoch runter, alles andere als plain. Und Marc Marquez? Kein Sieg dort trotz alles Möglichen. Aber dieses Wochenende kann er seinen achten Premier-Class-Titel feiern. 2023 holte er hier schon die Pole, und bisweilen sah man ihn richtig perfekt drauf.
+
+Glaubt ihr wirklich, dass er den Titel jetzt holen kann?
+
+#MotoGP #MarcMarquez #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+
+🔗 Quelle: https://trf1.net/motor-sporlari/motogp/marquez-sampiyonluk-icin-portimaoda-burada-pek-sansim-yaver-gitmedi/125705
+Quelle: https://trf1.net/motor-sporlari/motogp/marquez-sampiyonluk-icin-portimaoda-burada-pek-sansim-yaver-gitmedi/125705
+Bild: assets/images/2026-11/2026-11-19-racing-editorial-2026-11-19-3-marquez-sampiyonluk-01.jpg
+Link-Preview: offiziell
+Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-19-racing-editorial-2026-11-19-3-marquez-sampiyonluk-01.jpg", "media_status": "", "object_id": "122137433049469415", "object_type": "bild", "platform": "facebook", "post_id": "122137433049469415", "source_url": "https://trf1.net/motor-sporlari/motogp/marquez-sampiyonluk-icin-portimaoda-burada-pek-sansim-yaver-gitmedi/125705", "version": 1}
+
+## Facebook [GEPOSTET 2026-11-23 01:09 | ID: 122137495599469415]
+Status: GEPOSTET
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-11-19-daily
+Telegram-Update-ID: 279362065
+MotoGP-Auswahl: 4
+Story-Key: motogp:125814
+Event-Fingerprint: -
+Titel: Lorenzo’dan Marquez övgüsü: “Tüm zamanların en büyüğü” - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Text:
+Jorge Lorenzo hält Marc Marquez für den besten Motorradrennfahrer aller Zeiten. Das sagt der spanische Ex-Weltmeister über seinen alten Kontrahenten.
+
+Und die Zahlen untermauern das. Zwischen 2013 und 2019 holte Marquez sechs Weltmeistertitel – Lorenzo war in diesem Zeitraum der Einzige, der ihn stoppen konnte. Sein letzter Titel kam 2015, danach gab es keinen anderen Serien-Sieger mehr.
+
+Marquez hat in seiner Karriere mehrfach Pech mit Verletzungen gehabt. Einzig in der Saison 2024 bei Gresini Ducati, einem Satellitenteam, konnte er den Titel nicht holen – und das trotz verpasster Rennen durch Blessuren.
+
+Was haltet ihr von Lorenzos Statement – ist Marquez wirklich der G.O.A.T.?
+
+#MotoGP #MarcMarquez #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+
+🔗 Quelle: https://trf1.net/motor-sporlari/motogp/lorenzodan-marquez-ovgusu-tum-zamanlarin-en-buyugu/125814
+Quelle: https://trf1.net/motor-sporlari/motogp/lorenzodan-marquez-ovgusu-tum-zamanlarin-en-buyugu/125814
+Bild: assets/images/2026-11/2026-11-19-racing-editorial-2026-11-19-4-lorenzodan-marquez-o-01.jpg
+Link-Preview: offiziell
+Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-19-racing-editorial-2026-11-19-4-lorenzodan-marquez-o-01.jpg", "media_status": "", "object_id": "122137495599469415", "object_type": "bild", "platform": "facebook", "post_id": "122137495599469415", "source_url": "https://trf1.net/motor-sporlari/motogp/lorenzodan-marquez-ovgusu-tum-zamanlarin-en-buyugu/125814", "version": 1}
+
 ## Facebook [GEPOSTET 2026-11-21 14:14 | ID: 122137037859469415]
 Status: GEPOSTET
 Freigabe: Telegram Racing
