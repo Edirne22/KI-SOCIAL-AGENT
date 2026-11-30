@@ -1,5 +1,5 @@
 # Follow-Analyse
-Stand: 2026-11-29 15:47
+Stand: 2026-11-30 18:42
 
 ## Zusammenfassung
 - Analysierte Accounts: 8
@@ -8,14 +8,14 @@ Stand: 2026-11-29 15:47
 - Hinweis: Top-Posts stammen aus einer aktuellen, begrenzten öffentlichen Stichprobe.
 
 ## Verify-Ergebnisse
-- @lucamarini10 → ⚠️ @lucamarini10 | – | Bright Data HTTP 400
-- @alexmarquez73 → ⚠️ @alexmarquez73 | – | Bright Data HTTP 400
-- @ferminaldeguer_54 → ⚠️ @ferminaldeguer_54 | – | Bright Data HTTP 400
-- @fabiodiggia49 → ⚠️ @fabiodiggia49 | – | Bright Data HTTP 400
-- @frankymorbido → ⚠️ @frankymorbido | – | Bright Data HTTP 400
-- @bestia23 → ⚠️ @bestia23 | – | Bright Data HTTP 400
-- @maverick12official → ⚠️ @maverick12official | – | Bright Data HTTP 400
-- @raulfernandez_25 → ⚠️ @raulfernandez_25 | – | Bright Data HTTP 400
+- @pecco63 → ⚠️ @pecco63 | – | Bright Data HTTP 400
+- @marcmarquez93 → ⚠️ @marcmarquez93 | – | Bright Data HTTP 400
+- @89jorgemartin → ⚠️ @89jorgemartin | – | Bright Data HTTP 400
+- @marcobez72 → ⚠️ @marcobez72 | – | Bright Data HTTP 400
+- @bradbinder → ⚠️ @bradbinder | – | Bright Data HTTP 400
+- @pedroacosta37 → ⚠️ @pedroacosta37 | – | Bright Data HTTP 400
+- @fabioquartararo20 → ⚠️ @fabioquartararo20 | – | Bright Data HTTP 400
+- @alexrins → ⚠️ @alexrins | – | Bright Data HTTP 400
 
 ## Account-Ergebnisse
 
