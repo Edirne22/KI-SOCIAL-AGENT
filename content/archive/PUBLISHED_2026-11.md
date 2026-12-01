@@ -1,5 +1,79 @@
 # Archiviert Beiträge 2026-11
 
+## Facebook [GEPOSTET 2026-11-23 17:26 | ID: 122137675953469415]
+Status: GEPOSTET
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-11-19-daily
+Telegram-Update-ID: 279362065
+MotoGP-Auswahl: 5
+Story-Key: motogp:1185683
+Event-Fingerprint: -
+Titel: Dixon replaces Mir at the Portuguese GP
+Text:
+Dixon steht in Portugal für Mir am Start 🏍️
+
+Josh Ainslie Dixon übernimmt bei der Weltmeisterschafts-Runde in Portugal das Bike – Joan Mir läuft noch nicht vollständig fit. Der Australier teilt sich dabei den Kasten mit Luca Marini, während Mir weiter an seiner Genesung arbeitet.
+
+Was erwartet ihr von Dixon im Sattel des Pata Yamaha?
+
+#WorldSBK #JoanMir #LucaMarini #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+
+🔗 Quelle: https://www.motogp.com/en/news/2026/11/18/dixon-replaces-mir-at-the-portuguese-gp/1185683
+Quelle: https://www.motogp.com/en/news/2026/11/18/dixon-replaces-mir-at-the-portuguese-gp/1185683
+Bild: assets/images/2026-11/2026-11-19-racing-editorial-2026-11-19-5-dixon-replaces-mir-a-01.jpg
+Link-Preview: offiziell
+Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-19-racing-editorial-2026-11-19-5-dixon-replaces-mir-a-01.jpg", "media_status": "", "object_id": "122137675953469415", "object_type": "bild", "platform": "facebook", "post_id": "122137675953469415", "source_url": "https://www.motogp.com/en/news/2026/11/18/dixon-replaces-mir-at-the-portuguese-gp/1185683", "version": 1}
+
+## Facebook [GEPOSTET 2026-11-24 03:25 | ID: 122137758801469415]
+Status: GEPOSTET
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-11-20-daily
+Telegram-Update-ID: 279362071
+MotoGP-Auswahl: 1
+Story-Key: title:yamaha-n-n-1000cc-v4-projesinde-yolun-sonu-toprak-razgatl-o-lu-ndan-da-k-t-haber
+Event-Fingerprint: -
+Titel: Yamaha'nın 1000cc V4 projesinde yolun sonu! Toprak Razgatlıoğlu'ndan da kötü haber
+Text:
+Die gute Nachricht gibt's erst mal nicht – Pramac Yamaha hat bestätigt, dass das 1000cc-V4-Projekt damit sein Ende findet. Die Sache ist einfach: während die Konkurrenz mit der Vierteiler-Technologie weiterzieht, hat Yamaha beschlossen, die Entwicklung zu stoppen und setzt auf einen anderen Weg.
+
+Zur gleichen Zeit läuft bei den Fahrern einiges ab: Jack Miller bereitet sich auf seine letzten Rennen vor, und Toprak Razgatlıoğlu hat die Saison bereits abgeschlossen.
+
+Wie seht ihr Yamahas Entscheidung – richtig oder verpasste Chance?
+
+#MotoGP #ToprakRazgatlioglu #JackMiller #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+
+🔗 Quelle: https://motoetkinlik.com/yamahanin-1000cc-v4-projesinde-yolun-sonu-pramac-portekiz-gp-oncesi-zorluklari-kabul-etti
+Quelle: https://motoetkinlik.com/yamahanin-1000cc-v4-projesinde-yolun-sonu-pramac-portekiz-gp-oncesi-zorluklari-kabul-etti
+Bild: assets/images/2026-11/2026-11-20-racing-editorial-2026-11-20-1-yamaha-nin-1000cc-v4-01.jpg
+Link-Preview: offiziell
+Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-20-racing-editorial-2026-11-20-1-yamaha-nin-1000cc-v4-01.jpg", "media_status": "", "object_id": "122137758801469415", "object_type": "bild", "platform": "facebook", "post_id": "122137758801469415", "source_url": "https://motoetkinlik.com/yamahanin-1000cc-v4-projesinde-yolun-sonu-pramac-portekiz-gp-oncesi-zorluklari-kabul-etti", "version": 1}
+
+## Facebook [GEPOSTET 2026-11-24 16:59 | ID: 122137937649469415]
+Status: GEPOSTET
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-11-20-daily
+Telegram-Update-ID: 279362071
+MotoGP-Auswahl: 3
+Story-Key: motogp:125838
+Event-Fingerprint: MotoGP|sprint|bezzecchi,giannantonio,marquez|
+Titel: Di Giannantonio, Marquez’e Katar’daki eleştirisini açıkladı: “Kimseyi suçlamıyorum” - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Text:
+Fabio Di Giannantonio hat nach dem Sprint-Rennen in Katar zum ersten Mal erklärt, was hinter seinem Kritikclip zu Marc Marquez stand.
+
+Beim Duell um die Führung in den ersten Runden gingen Marquez und Marco Bezzecchi an der 1. Kurve hart nebeneinander durch.
+
+Die FIM-Sportkommissare haben die Kollision als normalen Rennunfall abgehakt.
+
+Wie seht ihr das – war das sauber durchgebrochen oder zu dicht?
+
+#MotoGP #MarcMarquez #MarcoBezzecchi #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+
+🔗 Quelle: https://trf1.net/motor-sporlari/motogp/di-giannantonio-marqueze-katardaki-elestirisini-acikladi-kimseyi-suclamiyorum/125838
+Quelle: https://trf1.net/motor-sporlari/motogp/di-giannantonio-marqueze-katardaki-elestirisini-acikladi-kimseyi-suclamiyorum/125838
+Bild: assets/images/2026-11/2026-11-20-racing-editorial-2026-11-20-3-di-giannantonio-marq-01.jpg
+Link-Preview: offiziell
+Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-20-racing-editorial-2026-11-20-3-di-giannantonio-marq-01.jpg", "media_status": "", "object_id": "122137937649469415", "object_type": "bild", "platform": "facebook", "post_id": "122137937649469415", "source_url": "https://trf1.net/motor-sporlari/motogp/di-giannantonio-marqueze-katardaki-elestirisini-acikladi-kimseyi-suclamiyorum/125838", "version": 1}
+
 ## Facebook [GEPOSTET 2026-11-22 14:04 | ID: 122137346853469415]
 Status: GEPOSTET
 Freigabe: Telegram Racing
