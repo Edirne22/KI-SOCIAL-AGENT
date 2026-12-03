@@ -1,13 +1,16 @@
 # Follow-Analyse
-Stand: 2026-12-02 01:40
+Stand: 2026-12-03 06:51
 
 ## Zusammenfassung
-- Analysierte Accounts: 5
+- Analysierte Accounts: 8
 - Erfolgreich: 0
-- Nicht analysierbar: 5
+- Nicht analysierbar: 8
 - Hinweis: Top-Posts stammen aus einer aktuellen, begrenzten öffentlichen Stichprobe.
 
 ## Verify-Ergebnisse
+- @aiogura79 → ⚠️ @aiogura79 | – | Bright Data HTTP 400
+- @johannzarco → ⚠️ @johannzarco | – | Bright Data HTTP 400
+- @diogomoreira11 → ⚠️ @diogomoreira11 | – | Bright Data HTTP 400
 - @motogp → ⚠️ @motogp | – | Bright Data HTTP 400
 - @worldsbk → ⚠️ @worldsbk | – | Bright Data HTTP 400
 - @pramacracing → ⚠️ @pramacracing | – | Bright Data HTTP 400
