@@ -2109,3 +2109,53 @@ Quelle: https://www.worldsbk.com/en/news/2026/11/23/lecuona-and-dixon-carry-the-
 Story-Key: title:marc-marquez-aptalca-bir-hata-de-ildi-90-dakikada-gol-yemek-gibiydi
 Titel: Marc Marquez: “Aptalca Bir Hata Değildi, 90. Dakikada Gol Yemek Gibiydi!”
 Quelle: https://motoetkinlik.com/marc-marquez-aptalca-bir-hata-degildi-90-dakikada-gol-yemek-gibiydi
+
+## 2026-12-03 09:17 UTC – ANGEBOTEN
+Story-Key: motogp:1269458
+Titel: QJMOTOR and Ten Kate Racing join forces, Oncu and van den Goorbergh to race in 2027
+Quelle: https://www.worldsbk.com/en/news/2026/12/01/qjmotor-and-ten-kate-racing-join-forces-oncu-and-van-den-goorbergh-to-race-in-2027/1269458
+
+## 2026-12-03 09:17 UTC – ANGEBOTEN
+Story-Key: title:t-rk-yar-lar-2026-da-ne-yapt-sezon-karnesi-motoron-dergisi
+Titel: Türk yarışçılar 2026'da ne yaptı? Sezon karnesi | Motoron Dergisi
+Quelle: https://www.motoron.com.tr/motosiklet-haber/turk-yariscilar-2026-sezon-karnesi
+
+## 2026-12-03 09:17 UTC – ANGEBOTEN
+Story-Key: motogp:128125
+Titel: Can Öncü, 2027’de QJMOTOR Ten Kate Racing ile Dünya Supersport’ta yarışacak - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Quelle: https://trf1.net/motor-sporlari/supersport/can-oncu-2027de-qjmotor-ten-kate-racing-ile-dunya-supersportta-yarisacak/128125
+
+## 2026-12-03 09:17 UTC – ANGEBOTEN
+Story-Key: title:deniz-nc-2027-rw-racing-ile-moto2-de-kalex-e-d-n-yor
+Titel: Deniz Öncü 2027: RW Racing ile Moto2'de, Kalex'e dönüyor
+Quelle: https://www.motoron.com.tr/motosiklet-haber/deniz-oncu-2027-rw-racing-moto2-kalex
+
+## 2026-12-03 09:17 UTC – ANGEBOTEN
+Story-Key: title:can-nc-2027-tak-m-belli-oldu-qjmotor-ten-kate-racing
+Titel: Can Öncü 2027 takımı belli oldu: QJMOTOR Ten Kate Racing
+Quelle: https://www.motoron.com.tr/motosiklet-haber/can-oncu-2027-takimi-qjmotor-ten-kate
+
+## 2026-12-03 09:17 UTC – ANGEBOTEN
+Story-Key: title:moto2-portekiz-gp-foto-raf-galerisi-deniz-nc-ve-yar-tan-kareler
+Titel: Moto2 Portekiz GP Fotoğraf Galerisi: Deniz Öncü ve Yarıştan Kareler
+Quelle: https://motoetkinlik.com/moto2-portekiz-gp-fotograf-galerisi-deniz-oncu-ve-yaristan-kareler
+
+## 2026-12-03 09:17 UTC – ANGEBOTEN
+Story-Key: motogp:128270
+Titel: Bezzecchi, Bagnaia’nın Aprilia’daki ilk testini değerlendirdi: “Mutlu görünüyor” - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Quelle: https://trf1.net/motor-sporlari/motogp/bezzecchi-bagnaianin-apriliadaki-ilk-testini-degerlendirdi-mutlu-gorunuyor/128270
+
+## 2026-12-03 09:17 UTC – ANGEBOTEN
+Story-Key: motogp:128223
+Titel: Ten Kate Racing 2027’de QJ Motor’a geçiyor: Can Öncü’nün yanına Zonta van den Goorbergh katılıyor - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Quelle: https://trf1.net/motor-sporlari/supersport/ten-kate-racing-2027de-qj-motora-geciyor-can-oncunun-yanina-zonta-van-den-goorbergh-katiliyor/128223
+
+## 2026-12-03 09:17 UTC – ANGEBOTEN
+Story-Key: motogp:127730
+Titel: Bezzecchi: “MotoGP elinden geleni yaptı”; şampiyonada Martin’in bir puan önünde - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Quelle: https://trf1.net/motor-sporlari/motogp/bezzecchi-motogp-elinden-geleni-yapti-sampiyonada-martinin-bir-puan-onunde/127730
+
+## 2026-12-03 09:17 UTC – ANGEBOTEN
+Story-Key: title:toprak-razgatl-o-lu-motogp-2026-sezonu-yar-yar-aylak-y-l-motoron-dergisi
+Titel: Toprak Razgatlıoğlu MotoGP 2026 sezonu: Yarış yarış çaylak yılı | Motoron Dergisi
+Quelle: https://www.motoron.com.tr/motosiklet-haber/toprak-razgatlioglu-motogp-2026-caylak-sezonu-degerlendirmesi

@@ -1,15 +1,15 @@
 # Motorcycle Racing Daily Agency V8.5.5
 
-Stand: 2026-11-24 18:40 UTC
-Rohkandidaten: 779
-Aktuelle Racing-News <=7 Tage: 107
-Freshness missing-date: 60
-Freshness >7 Tage: 586
-Freshness Promo/irrelevant: 13
-Aktuell voll Copy-QM qualifiziert: 55
+Stand: 2026-12-03 09:17 UTC
+Rohkandidaten: 801
+Aktuelle Racing-News <=7 Tage: 145
+Freshness missing-date: 58
+Freshness >7 Tage: 574
+Freshness Promo/irrelevant: 20
+Aktuell voll Copy-QM qualifiziert: 51
 Vortag voll Copy-QM qualifiziert: 0
-Gesamtpool nach Racing+Semantic-QM: 55
-Finaler Mix: {'MotoGP': 4, 'Moto2': 0, 'Moto3': 0, 'WorldSBK': 1, 'WorldSSP': 0, 'WorldSSP300': 0}
+Gesamtpool nach Racing+Semantic-QM: 51
+Finaler Mix: {'MotoGP': 3, 'Moto2': 2, 'Moto3': 0, 'WorldSBK': 0, 'WorldSSP': 0, 'WorldSSP300': 0}
 Turkish-Rider erkannt: True
 Fakten-QM: NULL-TOLERANZ + Rueckgabeschleife
 Human Writing Protocol: VERBINDLICH

@@ -4740,3 +4740,33 @@ Story-Key: title:marc-marquez-aptalca-bir-hata-de-ildi-90-dakikada-gol-yemek-gib
 Gründe: alle Gates bestanden
 Human-Writing-Protocol: V1.0
 
+## 2026-12-03 09:40 UTC | Motorcycle Racing | PASS
+Titel: Moto2 Portekiz GP Fotoğraf Galerisi: Deniz Öncü ve Yarıştan Kareler
+Story-Key: title:moto2-portekiz-gp-foto-raf-galerisi-deniz-nc-ve-yar-tan-kareler
+Gründe: alle Gates bestanden
+Human-Writing-Protocol: V1.0
+
+## 2026-12-03 09:40 UTC | Motorcycle Racing | PASS
+Titel: Bezzecchi, Bagnaia’nın Aprilia’daki ilk testini değerlendirdi: “Mutlu görünüyor” - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Story-Key: motogp:128270
+Gründe: alle Gates bestanden
+Human-Writing-Protocol: V1.0
+
+## 2026-12-03 09:40 UTC | Motorcycle Racing | PASS
+Titel: Ten Kate Racing 2027’de QJ Motor’a geçiyor: Can Öncü’nün yanına Zonta van den Goorbergh katılıyor - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Story-Key: motogp:128223
+Gründe: alle Gates bestanden
+Human-Writing-Protocol: V1.0
+
+## 2026-12-03 09:40 UTC | Motorcycle Racing | PASS
+Titel: Bezzecchi: “MotoGP elinden geleni yaptı”; şampiyonada Martin’in bir puan önünde - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Story-Key: motogp:127730
+Gründe: alle Gates bestanden
+Human-Writing-Protocol: V1.0
+
+## 2026-12-03 09:41 UTC | Motorcycle Racing | PASS
+Titel: Toprak Razgatlıoğlu MotoGP 2026 sezonu: Yarış yarış çaylak yılı | Motoron Dergisi
+Story-Key: title:toprak-razgatl-o-lu-motogp-2026-sezonu-yar-yar-aylak-y-l-motoron-dergisi
+Gründe: alle Gates bestanden
+Human-Writing-Protocol: V1.0
+

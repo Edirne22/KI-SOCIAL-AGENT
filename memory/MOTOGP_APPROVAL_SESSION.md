@@ -7,7 +7,7 @@ Human-Writing-Protocol: V1.0
 Buelents-Bike-Life-Voice: VERBINDLICH
 QM: PASS
 Racing-Lexikon-Version: 41d761aa4815
-Session-Timestamp: 1795545605
+Session-Timestamp: 1796289453
 
 Antwort: `motogp 1` bis `motogp 5`, Kombinationen oder `motogp alle`.
 
@@ -15,27 +15,27 @@ Antwort: `motogp 1` bis `motogp 5`, Kombinationen oder `motogp alle`.
 QM: PASS
 Racing-QM: PASS
 Semantic-Fakten-QM: PASS
-Neufassungen: 0
-QM-Ruecklaeufe: 0
+Neufassungen: 2
+QM-Ruecklaeufe: 1
 Herkunft: Aktuell
-Artikelalter-Tage: 0.4
+Artikelalter-Tage: 0.5
 Kategorie: Turkish Riders
-Serie: MotoGP
-Story-Key: title:motogp-de-y-l-n-ayla-diogo-moreira-toprak-ikinci-s-rada-motoron-dergisi
-Titel: MotoGP'de Yılın Çaylağı Diogo Moreira: Toprak ikinci sırada | Motoron Dergisi
-Quelle: https://www.motoron.com.tr/motosiklet-haber/motogp-2026-yilin-caylagi-diogo-moreira-toprak-ikinci
+Serie: Moto2
+Story-Key: title:moto2-portekiz-gp-foto-raf-galerisi-deniz-nc-ve-yar-tan-kareler
+Titel: Moto2 Portekiz GP Fotoğraf Galerisi: Deniz Öncü ve Yarıştan Kareler
+Quelle: https://motoetkinlik.com/moto2-portekiz-gp-fotograf-galerisi-deniz-oncu-ve-yaristan-kareler
 Quellen-Lineage: {}
-Instagram-Bild: assets/images/2026-11/2026-11-24-racing-editorial-2026-11-24-1-motogp-de-yilin-cayl-01.jpg
-Quellen-Preview: https://www.motoron.com.tr/wp-content/uploads/2026/11/diogo-moreira-2026-yilin-caylagi-motogp.jpg
+Instagram-Bild: assets/images/2026-12/2026-12-03-racing-editorial-2026-12-03-1-moto2-portekiz-gp-fo-01.jpg
+Quellen-Preview: https://motoetkinlik.com/wp-content/uploads/2026/12/JPM_7021-MotoGP-Portimao-26-Motoetkinlik-Moto2-DenizOncu.webp
 Plattformen: Instagram + Facebook
 Text:
-Diogo Moreira ist der MotoGP-Rookie des Jahres 2026. 78 Punkte reichen dafür.
+Munoz holt in Portimao sein erstes Moto2-Rennen gewonnen! 🏁
 
-Mit 78 Punkten hat er sich die Auszeichnung gesichert. Auf dem zweiten Platz landet Toprak Razgatlıoğlu mit 18 Punkten – sein Jahr endete vorzeitig wegen einer Schulterverletzung. Das ist erstmal ordentlich Respekt, selbst unter diesen Umständen.
+Der spanische Pilot feiert den ersten Sieg im Moto2-Klassement beim Großen Preis von Portugal. Die Weltmeisterschaft geht weiter – die Entscheidung steht dann in Valencia an. Unser Deniz Öncü hat punkt um knapp 0,028 Sekunden verpasst.
 
-Wie seht ihr die Verteilung der Punkte zwischen den beiden?
+Wie seht ihr die Situation bei Deniz?
 
-#MotoGP #ToprakRazgatlioglu #DiogoMoreira #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+#Moto2 #DenizOncu #MotorradRacing #RacingDeutschland #BuelentsBikeLife
 
 Rechte-Gate: eigene generische Instagram-Editorial-Grafik; Facebook nutzt offizielle Quellen-Linkvorschau.
 
@@ -43,25 +43,25 @@ Rechte-Gate: eigene generische Instagram-Editorial-Grafik; Facebook nutzt offizi
 QM: PASS
 Racing-QM: PASS
 Semantic-Fakten-QM: PASS
-Neufassungen: 1
-QM-Ruecklaeufe: 1
+Neufassungen: 0
+QM-Ruecklaeufe: 0
 Herkunft: Aktuell
-Artikelalter-Tage: 0.8
+Artikelalter-Tage: 0.7
 Kategorie: MotoGP
 Serie: MotoGP
-Story-Key: motogp:1268080
-Titel: Red Bull KTM Tech3 confirm Pol Espargaro to replace Viñales at Valencia
-Quelle: https://www.motogp.com/en/news/2026/11/24/red-bull-ktm-tech3-confirm-pol-espargaro-to-replace-vinales-at-valencia/1268080
+Story-Key: motogp:128270
+Titel: Bezzecchi, Bagnaia’nın Aprilia’daki ilk testini değerlendirdi: “Mutlu görünüyor” - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Quelle: https://trf1.net/motor-sporlari/motogp/bezzecchi-bagnaianin-apriliadaki-ilk-testini-degerlendirdi-mutlu-gorunuyor/128270
 Quellen-Lineage: {}
-Instagram-Bild: assets/images/2026-11/2026-11-24-racing-editorial-2026-11-24-2-red-bull-ktm-tech3-c-01.jpg
-Quellen-Preview: https://resources.motogp.pulselive.com/photo-resources/2026/08/25/a87039b9-b719-4cfa-9598-2bc6e980a06a/Pol-Espargaro-Red-Bull-KTM-Tech3-Qatar-Airways-Grand-Prix-of-Great-Britain.jpg?width=1200&height=630
+Instagram-Bild: assets/images/2026-12/2026-12-03-racing-editorial-2026-12-03-2-bezzecchi-bagnaianin-01.jpg
+Quellen-Preview: https://trf1.net/wp-content/uploads/2026/12/gng_1369844_hires.jpg
 Plattformen: Instagram + Facebook
 Text:
-Pol Espargaro springt für den genesenden Maverick Viñales beim Saisonfinale in Valencia an den Start. Der Red Bull KTM Testfahrer übernimmt bei Tech3 für die letzte Runde der MotoGP-Saison 🏍️
+Francesco Bagnaia ist nach dem Katar-Sprint-Crash nach über drei Wochen wieder auf der Aprilia saß und sein erster Test lief nicht ganz rundenrein ab. Marco Bezzecchi, der das Training als Neunter beendete, fand aber ein gutes Wort: Bagnaia habe glücklich ausgesehen. Dass der italienische Ingenieur Daniele Romagnoli wieder an Bord ist und schon mit Jorge Martin gearbeitet hat, könnte helfen.
 
-Was denkt ihr über diesen Wechsel?
+Was erwartet ihr von Bacaglias Rückkehr?
 
-#MotoGP #MaverickViales #PolEspargaro #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+#MotoGP #MarcoBezzecchi #JorgeMartin #MotorradRacing #RacingDeutschland #BuelentsBikeLife
 
 Rechte-Gate: eigene generische Instagram-Editorial-Grafik; Facebook nutzt offizielle Quellen-Linkvorschau.
 
@@ -72,22 +72,24 @@ Semantic-Fakten-QM: PASS
 Neufassungen: 0
 QM-Ruecklaeufe: 0
 Herkunft: Aktuell
-Artikelalter-Tage: 2.5
-Kategorie: MotoGP
-Serie: MotoGP
-Story-Key: title:bezzecchi-den-marc-marquez-kazas-na-yorum-onun-hata-yapmas-her-zaman-rt-c
-Titel: Bezzecchi’den Marc Marquez’in Kazasına Yorum: “Onun Hata Yapması Her Zaman Şaşırtıcı”
-Quelle: https://motoetkinlik.com/bezzecchiden-marc-marquezin-kazasina-yorum-onun-hata-yapmasi-her-zaman-sasirtici
+Artikelalter-Tage: 0.9
+Kategorie: Turkish Riders
+Serie: Moto2
+Story-Key: motogp:128223
+Titel: Ten Kate Racing 2027’de QJ Motor’a geçiyor: Can Öncü’nün yanına Zonta van den Goorbergh katılıyor - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Quelle: https://trf1.net/motor-sporlari/supersport/ten-kate-racing-2027de-qj-motora-geciyor-can-oncunun-yanina-zonta-van-den-goorbergh-katiliyor/128223
 Quellen-Lineage: {}
-Instagram-Bild: assets/images/2026-11/2026-11-24-racing-editorial-2026-11-24-3-bezzecchiden-marc-ma-01.jpg
-Quellen-Preview: https://motoetkinlik.com/wp-content/uploads/2026/03/Marco-Bezzecchi-Aprilla-Motogp-Brazil-GP.webp
+Instagram-Bild: assets/images/2026-12/2026-12-03-racing-editorial-2026-12-03-3-ten-kate-racing-2027-01.jpg
+Quellen-Preview: https://trf1.net/wp-content/uploads/2026/12/gng_1354950_hires.jpg
 Plattformen: Instagram + Facebook
 Text:
-Marco Bezzecchi hat sich zur Kollision von Marc Márquez im Spaniensprint geäußert. Der Aprilia-Pilot bezeichnete das riskante Fahrverhalten unter Regenbedingungen als verständlich, fügte aber hinzu, dass ein Fehler von Márquez immer wieder überrascht.
+Ten Kate ist für seine zahlreichen WorldSSP-Titel bekannt und hat 2007 mit Honda auch die Weltmeisterschaft im Superbike gewonnen.
 
-Wie seht ihr das mit Márquez' Stil im Regen?
+Nach acht Jahren mit Yamaha wechselt das Team 2027 zu QJ Motor. Das gibt’s neu: Can Öncü bleibt am Start, dazu kommt Zonta van den Goorbergh als zweiter Pilot 🏍️
 
-#MotoGP #MarcMarquez #MarcoBezzecchi #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+Wie schätzt ihr den Wechsel zu QJ Motor ein?
+
+#Moto2 #CanOncu #MotorradRacing #RacingDeutschland #BuelentsBikeLife
 
 Rechte-Gate: eigene generische Instagram-Editorial-Grafik; Facebook nutzt offizielle Quellen-Linkvorschau.
 
@@ -98,22 +100,22 @@ Semantic-Fakten-QM: PASS
 Neufassungen: 0
 QM-Ruecklaeufe: 0
 Herkunft: Aktuell
-Artikelalter-Tage: 1.8
-Kategorie: WorldSBK
-Serie: WorldSBK
-Story-Key: motogp:1267971
-Titel: Lecuona and Dixon carry the WorldSBK banner high in MotoGP replacement duty at Portimao
-Quelle: https://www.worldsbk.com/en/news/2026/11/23/lecuona-and-dixon-carry-the-worldsbk-banner-high-in-motogp-replacement-duty-at-portimao/1267971
+Artikelalter-Tage: 4.7
+Kategorie: MotoGP
+Serie: MotoGP
+Story-Key: motogp:127730
+Titel: Bezzecchi: “MotoGP elinden geleni yaptı”; şampiyonada Martin’in bir puan önünde - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Quelle: https://trf1.net/motor-sporlari/motogp/bezzecchi-motogp-elinden-geleni-yapti-sampiyonada-martinin-bir-puan-onunde/127730
 Quellen-Lineage: {}
-Instagram-Bild: assets/images/2026-11/2026-11-24-racing-editorial-2026-11-24-4-lecuona-and-dixon-ca-01.jpg
-Quellen-Preview: https://resources.wsbk.pulselive.com/wsbk/photo/2026/11/23/f151666d-cda4-4170-9e22-186cd60f0f0f/LG9_1699.jpg
+Instagram-Bild: assets/images/2026-12/2026-12-03-racing-editorial-2026-12-03-4-bezzecchi-motogp-eli-01.jpg
+Quellen-Preview: https://trf1.net/wp-content/uploads/2026/11/gng_1367509_hires.jpg
 Plattformen: Instagram + Facebook
 Text:
-Lecuona und Dixon sind in Portimao für MotoGP eingesprungen – und haben die Weltmeisterschaft würdig vertreten. Lecuona auf der Ducati mit der #7 und Dixon auf der Honda mit der #96 haben bei dem Kletter-Jojo-Kurs richtig gut mitgekämpft.
+Marco Bezzecchi hat beim Valencia-Sprint den Sieg geholt – und das nach einem abgebrochenen Start wegen defekter Ampeln. Die Kontrolleure haben sich Zeit gelassen, knapp 25 Minuten kamen zusammen, aber Bezzecchi ist von der Poleposition trotzdem als Erster durchs Ziel gegangen. Was ihm möglich war, hat er gemacht. Mit einem Punkt Vorsprung auf Jorge Martin geht es jetzt direkt in die Titelentscheidung.
 
-Was denkt ihr von den beiden Ersatzfahrtern?
+Wie seht ihr die Situation im Titelkampf?
 
-#WorldSBK #IkerLecuona #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+#MotoGP #MarcoBezzecchi #JorgeMartin #MotorradRacing #RacingDeutschland #BuelentsBikeLife #RaulFernandez
 
 Rechte-Gate: eigene generische Instagram-Editorial-Grafik; Facebook nutzt offizielle Quellen-Linkvorschau.
 
@@ -121,27 +123,27 @@ Rechte-Gate: eigene generische Instagram-Editorial-Grafik; Facebook nutzt offizi
 QM: PASS
 Racing-QM: PASS
 Semantic-Fakten-QM: PASS
-Neufassungen: 2
-QM-Ruecklaeufe: 2
+Neufassungen: 1
+QM-Ruecklaeufe: 0
 Herkunft: Aktuell
-Artikelalter-Tage: 2.5
-Kategorie: MotoGP
+Artikelalter-Tage: 1.2
+Kategorie: Turkish Riders
 Serie: MotoGP
-Story-Key: title:marc-marquez-aptalca-bir-hata-de-ildi-90-dakikada-gol-yemek-gibiydi
-Titel: Marc Marquez: “Aptalca Bir Hata Değildi, 90. Dakikada Gol Yemek Gibiydi!”
-Quelle: https://motoetkinlik.com/marc-marquez-aptalca-bir-hata-degildi-90-dakikada-gol-yemek-gibiydi
+Story-Key: title:toprak-razgatl-o-lu-motogp-2026-sezonu-yar-yar-aylak-y-l-motoron-dergisi
+Titel: Toprak Razgatlıoğlu MotoGP 2026 sezonu: Yarış yarış çaylak yılı | Motoron Dergisi
+Quelle: https://www.motoron.com.tr/motosiklet-haber/toprak-razgatlioglu-motogp-2026-caylak-sezonu-degerlendirmesi
 Quellen-Lineage: {}
-Instagram-Bild: assets/images/2026-11/2026-11-24-racing-editorial-2026-11-24-5-marc-marquez-aptalca-01.jpg
-Quellen-Preview: https://motoetkinlik.com/wp-content/uploads/2026/08/marc-marquez-motogp-2027-acosta-quartararo-bagnaia.webp
+Instagram-Bild: assets/images/2026-12/2026-12-03-racing-editorial-2026-12-03-5-toprak-razgatlioglu-01.jpg
+Quellen-Preview: https://www.motoron.com.tr/wp-content/uploads/2026/11/toprak-razgatlioglu-pramac.jpg
 Plattformen: Instagram + Facebook
 Text:
-Marc Marquez vergleicht seinen Sturz im Sprint mit einem Gegentor in der 90. Minute.
+Toprak Razgatlıoğlu weist 18 Punkte und Platz 11 als bestes Ergebnis in der MotoGP-Saison nach.
 
-Beim Portugal GP Sprint is er gefallen. Für ihn war das kein dummer Fehler, sondern passiert einfach, wenn man in der letzten Minute noch Tempo macht. Jetzt will er das Wochenende am Sonntag beenden.
+Toprak Razgatlıoğlu beginnt seine MotoGP-Saison mit 18 Punkten und Platz 11 als bestem Ergebnis. Bei der Mandalika-Runde stand eine Schulteroperation an. Auf der 850‑cc‑Yamaha geht die Saison nun weiter.
 
-Wie seht ihr die Einschätzung von Marquez?
+Wie geht es Toprak nach der Schulteroperation in der nächsten MotoGP-Runde?
 
-#MotoGP #MarcMarquez #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+#MotoGP #ToprakRazgatlioglu #MotorradRacing #RacingDeutschland #BuelentsBikeLife
 
 Rechte-Gate: eigene generische Instagram-Editorial-Grafik; Facebook nutzt offizielle Quellen-Linkvorschau.
 

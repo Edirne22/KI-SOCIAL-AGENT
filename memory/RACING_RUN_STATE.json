@@ -1468,9 +1468,17 @@
         5
       ],
       "platform_blocks": 6
+    },
+    "racing-2026-12-03-daily": {
+      "status": "READY_FOR_APPROVAL",
+      "started_at": "2026-12-03T09:12:13.877615+00:00",
+      "updated_at": "2026-12-03T09:41:16.520957+00:00",
+      "event": "schedule",
+      "github_run_id": "47073410967",
+      "arch_version": "V8.5.5"
     }
   },
-  "last_notification_at": 1795547095.4204767,
+  "last_notification_at": 1796290876.5180523,
   "last_notification_fingerprint": "8446a800fc7cfcb8d1d4ab44e86d2ec91a6b105a7605a29193805b82e3302970",
-  "active_batch_id": "racing-2026-11-24-daily"
+  "active_batch_id": "racing-2026-12-03-daily"
 }
