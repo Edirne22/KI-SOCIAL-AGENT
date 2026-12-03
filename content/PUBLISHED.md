@@ -1628,32 +1628,6 @@ Quelle: https://www.motogp.com/en/news/2026/11/20/bezzecchi-and-martin-hand-apri
 Medienstatus: QUELLE_BESTÄTIGT
 Bild: assets/images/2026-11/2026-11-20-racing-editorial-2026-11-20-4-bezzecchi-and-martin-01.jpg
 
-## Facebook [GEPOSTET 2026-11-25 01:20 | ID: 122138025759469415]
-Status: GEPOSTET
-Freigabe: Telegram Racing
-Racing-Batch-ID: racing-2026-11-20-daily
-Telegram-Update-ID: 279362071
-MotoGP-Auswahl: 4
-Story-Key: motogp:1234388
-Event-Fingerprint: MotoGP|fp1|bezzecchi,marquez,martin|
-Titel: Bezzecchi and Martin hand Aprilia 1-2 in FP1, Marc Marquez fourth fastest
-Text:
-Aprilias Bezzecchi und Martin legen mit einem 1-2 bei FP1 in Portugal vor.
-
-Marc Marquez landet als Vierter direkt dahinter.
-
-Die Marquez-Brüder sind das naheste Feld hinter den Aprilias.
-
-Wie schätzt ihr die Aufstellung für das Wochenende ein?
-
-#MotoGP #MarcMarquez #MarcoBezzecchi #MotorradRacing #RacingDeutschland #BuelentsBikeLife #JorgeMartin
-
-🔗 Quelle: https://www.motogp.com/en/news/2026/11/20/bezzecchi-and-martin-hand-aprilia-1-2-in-fp1-marc-marquez-fourth-fastest/1234388
-Quelle: https://www.motogp.com/en/news/2026/11/20/bezzecchi-and-martin-hand-aprilia-1-2-in-fp1-marc-marquez-fourth-fastest/1234388
-Bild: assets/images/2026-11/2026-11-20-racing-editorial-2026-11-20-4-bezzecchi-and-martin-01.jpg
-Link-Preview: offiziell
-Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-20-racing-editorial-2026-11-20-4-bezzecchi-and-martin-01.jpg", "media_status": "", "object_id": "122138025759469415", "object_type": "bild", "platform": "facebook", "post_id": "122138025759469415", "source_url": "https://www.motogp.com/en/news/2026/11/20/bezzecchi-and-martin-hand-aprilia-1-2-in-fp1-marc-marquez-fourth-fastest/1234388", "version": 1}
-
 ## Instagram
 Status: BILD_GENERIERT
 Freigabe: Telegram Racing
@@ -1679,32 +1653,6 @@ Quelle: https://motoetkinlik.com/motogp-portimao-fp1-aprilia-guclu-basladi-marqu
 Medienstatus: QUELLE_BESTÄTIGT
 Bild: assets/images/2026-11/2026-11-20-racing-editorial-2026-11-20-5-motogp-portimao-fp1-01.jpg
 
-## Facebook [GEPOSTET 2026-11-25 16:49 | ID: 122138178549469415]
-Status: GEPOSTET
-Freigabe: Telegram Racing
-Racing-Batch-ID: racing-2026-11-20-daily
-Telegram-Update-ID: 279362071
-MotoGP-Auswahl: 5
-Story-Key: title:motogp-portimao-fp1-aprilia-g-l-ba-lad-marquez-d-rd-nc-s-rada
-Event-Fingerprint: MotoGP|fp1|bezzecchi|
-Titel: MotoGP Portimao FP1: Aprilia Güçlü Başladı, Marquez Dördüncü Sırada!
-Text:
-Marco Bezzecchi hat das FP1 am Circuit de Portimao mit 1:39.002 Minuten angeführt.
-
-Aprilia belegte die ersten zwei Plätze – Jorge Martín folgte auf Rang zwei.
-
-Marc Márquez landete bei diesem Trainingstraining auf Platz vier.
-
-Wie seht ihr den Start der Portugiesen-Runde?
-
-#MotoGP #MarcoBezzecchi #MotorradRacing #RacingDeutschland #BuelentsBikeLife
-
-🔗 Quelle: https://motoetkinlik.com/motogp-portimao-fp1-aprilia-guclu-basladi-marquez-dorduncu-sirada
-Quelle: https://motoetkinlik.com/motogp-portimao-fp1-aprilia-guclu-basladi-marquez-dorduncu-sirada
-Bild: assets/images/2026-11/2026-11-20-racing-editorial-2026-11-20-5-motogp-portimao-fp1-01.jpg
-Link-Preview: offiziell
-Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-20-racing-editorial-2026-11-20-5-motogp-portimao-fp1-01.jpg", "media_status": "", "object_id": "122138178549469415", "object_type": "bild", "platform": "facebook", "post_id": "122138178549469415", "source_url": "https://motoetkinlik.com/motogp-portimao-fp1-aprilia-guclu-basladi-marquez-dorduncu-sirada", "version": 1}
-
 ## Instagram
 Status: BILD_GENERIERT
 Freigabe: Telegram Racing
@@ -1725,28 +1673,6 @@ Was denkt ihr: Kann Muñoz den Titel holen oder reicht der Vorsprung fürs Saiso
 Quelle: https://www.motoron.com.tr/motosiklet-haber/moto2-portimao-munozdan-ilk-zafer-sampiyonluk-valenciaya-kaldi
 Medienstatus: QUELLE_BESTÄTIGT
 Bild: assets/images/2026-11/2026-11-23-racing-editorial-2026-11-23-1-moto2-portimao-munoz-01.jpg
-
-## Facebook [GEPOSTET 2026-11-26 00:50 | ID: 122138244507469415]
-Status: GEPOSTET
-Freigabe: Telegram Racing
-Racing-Batch-ID: racing-2026-11-23-daily
-Telegram-Update-ID: 279362072
-MotoGP-Auswahl: 1
-Story-Key: title:moto2-portim-o-mu-oz-dan-ilk-zafer-ampiyonluk-valencia-ya-kald-motoron-dergisi
-Event-Fingerprint: -
-Titel: Moto2 Portimão: Muñoz'dan ilk zafer, şampiyonluk Valencia'ya kaldı | Motoron Dergisi
-Text:
-Daniel Muñoz hat beim Moto2-Rennen in Portimão seinen ersten Sieg gefeiert – und das bei einem Rennen mit roter Flagge. Die Sache hat es in sich: González blieb ohne Punkte, der Rückstand im Titelkampf schrumpft auf gerade einmal 4,5 Zähler. Und für uns alle hier – Deniz Öncü landete auf Platz 16. Die Meisterschaft entscheidet sich jetzt erst in Valencia, da kann noch alles passieren. 🏁
-
-Was denkt ihr: Kann Muñoz den Titel holen oder reicht der Vorsprung fürs Saisonfinale?
-
-#Moto2 #DenizOncu #MotorradRacing #RacingDeutschland #BuelentsBikeLife
-
-🔗 Quelle: https://www.motoron.com.tr/motosiklet-haber/moto2-portimao-munozdan-ilk-zafer-sampiyonluk-valenciaya-kaldi
-Quelle: https://www.motoron.com.tr/motosiklet-haber/moto2-portimao-munozdan-ilk-zafer-sampiyonluk-valenciaya-kaldi
-Bild: assets/images/2026-11/2026-11-23-racing-editorial-2026-11-23-1-moto2-portimao-munoz-01.jpg
-Link-Preview: offiziell
-Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-23-racing-editorial-2026-11-23-1-moto2-portimao-munoz-01.jpg", "media_status": "", "object_id": "122138244507469415", "object_type": "bild", "platform": "facebook", "post_id": "122138244507469415", "source_url": "https://www.motoron.com.tr/motosiklet-haber/moto2-portimao-munozdan-ilk-zafer-sampiyonluk-valenciaya-kaldi", "version": 1}
 
 ## Instagram
 Status: BILD_GENERIERT
