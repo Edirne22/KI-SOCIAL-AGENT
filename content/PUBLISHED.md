@@ -1849,3 +1849,157 @@ Quelle: https://www.worldsbk.com/en/news/2026/11/23/lecuona-and-dixon-carry-the-
 Bild: assets/images/2026-11/2026-11-24-racing-editorial-2026-11-24-4-lecuona-and-dixon-ca-01.jpg
 Link-Preview: offiziell
 Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-24-racing-editorial-2026-11-24-4-lecuona-and-dixon-ca-01.jpg", "media_status": "", "object_id": "122138848395469415", "object_type": "bild", "platform": "facebook", "post_id": "122138848395469415", "source_url": "https://www.worldsbk.com/en/news/2026/11/23/lecuona-and-dixon-carry-the-worldsbk-banner-high-in-motogp-replacement-duty-at-portimao/1267971", "version": 1}
+
+## Instagram
+Status: BILD_GENERIERT
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-12-03-daily
+Telegram-Update-ID: 279362078
+MotoGP-Auswahl: 1
+Story-Key: title:moto2-portekiz-gp-foto-raf-galerisi-deniz-nc-ve-yar-tan-kareler
+Event-Fingerprint: -
+Titel: Moto2 Portekiz GP Fotoğraf Galerisi: Deniz Öncü ve Yarıştan Kareler
+Text:
+Munoz holt in Portimao sein erstes Moto2-Rennen gewonnen! 🏁
+
+Der spanische Pilot feiert den ersten Sieg im Moto2-Klassement beim Großen Preis von Portugal. Die Weltmeisterschaft geht weiter – die Entscheidung steht dann in Valencia an. Unser Deniz Öncü hat punkt um knapp 0,028 Sekunden verpasst.
+
+Wie seht ihr die Situation bei Deniz?
+
+#Moto2 #DenizOncu #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+
+🔗 Quelle: https://motoetkinlik.com/moto2-portekiz-gp-fotograf-galerisi-deniz-oncu-ve-yaristan-kareler
+Quelle: https://motoetkinlik.com/moto2-portekiz-gp-fotograf-galerisi-deniz-oncu-ve-yaristan-kareler
+Medienstatus: QUELLE_BESTÄTIGT
+Bild: assets/images/2026-12/2026-12-03-racing-editorial-2026-12-03-1-moto2-portekiz-gp-fo-01.jpg
+
+## Facebook
+Status: FREIGEGEBEN
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-12-03-daily
+Telegram-Update-ID: 279362078
+MotoGP-Auswahl: 1
+Story-Key: title:moto2-portekiz-gp-foto-raf-galerisi-deniz-nc-ve-yar-tan-kareler
+Event-Fingerprint: -
+Titel: Moto2 Portekiz GP Fotoğraf Galerisi: Deniz Öncü ve Yarıştan Kareler
+Text:
+Munoz holt in Portimao sein erstes Moto2-Rennen gewonnen! 🏁
+
+Der spanische Pilot feiert den ersten Sieg im Moto2-Klassement beim Großen Preis von Portugal. Die Weltmeisterschaft geht weiter – die Entscheidung steht dann in Valencia an. Unser Deniz Öncü hat punkt um knapp 0,028 Sekunden verpasst.
+
+Wie seht ihr die Situation bei Deniz?
+
+#Moto2 #DenizOncu #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+
+🔗 Quelle: https://motoetkinlik.com/moto2-portekiz-gp-fotograf-galerisi-deniz-oncu-ve-yaristan-kareler
+Quelle: https://motoetkinlik.com/moto2-portekiz-gp-fotograf-galerisi-deniz-oncu-ve-yaristan-kareler
+Bild: assets/images/2026-12/2026-12-03-racing-editorial-2026-12-03-1-moto2-portekiz-gp-fo-01.jpg
+Link-Preview: offiziell
+
+## Facebook
+Status: FREIGEGEBEN
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-12-03-daily
+Telegram-Update-ID: 279362078
+MotoGP-Auswahl: 2
+Story-Key: motogp:128270
+Event-Fingerprint: MotoGP|sprint|bagnaia,bezzecchi,martin|
+Titel: Bezzecchi, Bagnaia’nın Aprilia’daki ilk testini değerlendirdi: “Mutlu görünüyor” - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Text:
+Francesco Bagnaia ist nach dem Katar-Sprint-Crash nach über drei Wochen wieder auf der Aprilia saß und sein erster Test lief nicht ganz rundenrein ab. Marco Bezzecchi, der das Training als Neunter beendete, fand aber ein gutes Wort: Bagnaia habe glücklich ausgesehen. Dass der italienische Ingenieur Daniele Romagnoli wieder an Bord ist und schon mit Jorge Martin gearbeitet hat, könnte helfen.
+
+Was erwartet ihr von Bacaglias Rückkehr?
+
+#MotoGP #MarcoBezzecchi #JorgeMartin #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+
+🔗 Quelle: https://trf1.net/motor-sporlari/motogp/bezzecchi-bagnaianin-apriliadaki-ilk-testini-degerlendirdi-mutlu-gorunuyor/128270
+Quelle: https://trf1.net/motor-sporlari/motogp/bezzecchi-bagnaianin-apriliadaki-ilk-testini-degerlendirdi-mutlu-gorunuyor/128270
+Link-Preview: offiziell
+
+## Facebook
+Status: FREIGEGEBEN
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-12-03-daily
+Telegram-Update-ID: 279362078
+MotoGP-Auswahl: 3
+Story-Key: motogp:128223
+Event-Fingerprint: -
+Titel: Ten Kate Racing 2027’de QJ Motor’a geçiyor: Can Öncü’nün yanına Zonta van den Goorbergh katılıyor - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Text:
+Ten Kate ist für seine zahlreichen WorldSSP-Titel bekannt und hat 2007 mit Honda auch die Weltmeisterschaft im Superbike gewonnen.
+
+Nach acht Jahren mit Yamaha wechselt das Team 2027 zu QJ Motor. Das gibt’s neu: Can Öncü bleibt am Start, dazu kommt Zonta van den Goorbergh als zweiter Pilot 🏍️
+
+Wie schätzt ihr den Wechsel zu QJ Motor ein?
+
+#Moto2 #CanOncu #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+
+🔗 Quelle: https://trf1.net/motor-sporlari/supersport/ten-kate-racing-2027de-qj-motora-geciyor-can-oncunun-yanina-zonta-van-den-goorbergh-katiliyor/128223
+Quelle: https://trf1.net/motor-sporlari/supersport/ten-kate-racing-2027de-qj-motora-geciyor-can-oncunun-yanina-zonta-van-den-goorbergh-katiliyor/128223
+Link-Preview: offiziell
+
+## Facebook
+Status: FREIGEGEBEN
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-12-03-daily
+Telegram-Update-ID: 279362078
+MotoGP-Auswahl: 4
+Story-Key: motogp:127730
+Event-Fingerprint: MotoGP|sprint|bezzecchi,martin|valencia,assen
+Titel: Bezzecchi: “MotoGP elinden geleni yaptı”; şampiyonada Martin’in bir puan önünde - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
+Text:
+Marco Bezzecchi hat beim Valencia-Sprint den Sieg geholt – und das nach einem abgebrochenen Start wegen defekter Ampeln. Die Kontrolleure haben sich Zeit gelassen, knapp 25 Minuten kamen zusammen, aber Bezzecchi ist von der Poleposition trotzdem als Erster durchs Ziel gegangen. Was ihm möglich war, hat er gemacht. Mit einem Punkt Vorsprung auf Jorge Martin geht es jetzt direkt in die Titelentscheidung.
+
+Wie seht ihr die Situation im Titelkampf?
+
+#MotoGP #MarcoBezzecchi #JorgeMartin #MotorradRacing #RacingDeutschland #BuelentsBikeLife #RaulFernandez
+
+🔗 Quelle: https://trf1.net/motor-sporlari/motogp/bezzecchi-motogp-elinden-geleni-yapti-sampiyonada-martinin-bir-puan-onunde/127730
+Quelle: https://trf1.net/motor-sporlari/motogp/bezzecchi-motogp-elinden-geleni-yapti-sampiyonada-martinin-bir-puan-onunde/127730
+Link-Preview: offiziell
+
+## Instagram
+Status: BILD_GENERIERT
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-12-03-daily
+Telegram-Update-ID: 279362078
+MotoGP-Auswahl: 5
+Story-Key: title:toprak-razgatl-o-lu-motogp-2026-sezonu-yar-yar-aylak-y-l-motoron-dergisi
+Event-Fingerprint: -
+Titel: Toprak Razgatlıoğlu MotoGP 2026 sezonu: Yarış yarış çaylak yılı | Motoron Dergisi
+Text:
+Toprak Razgatlıoğlu weist 18 Punkte und Platz 11 als bestes Ergebnis in der MotoGP-Saison nach.
+
+Toprak Razgatlıoğlu beginnt seine MotoGP-Saison mit 18 Punkten und Platz 11 als bestem Ergebnis. Bei der Mandalika-Runde stand eine Schulteroperation an. Auf der 850‑cc‑Yamaha geht die Saison nun weiter.
+
+Wie geht es Toprak nach der Schulteroperation in der nächsten MotoGP-Runde?
+
+#MotoGP #ToprakRazgatlioglu #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+
+🔗 Quelle: https://www.motoron.com.tr/motosiklet-haber/toprak-razgatlioglu-motogp-2026-caylak-sezonu-degerlendirmesi
+Quelle: https://www.motoron.com.tr/motosiklet-haber/toprak-razgatlioglu-motogp-2026-caylak-sezonu-degerlendirmesi
+Medienstatus: QUELLE_BESTÄTIGT
+Bild: assets/images/2026-12/2026-12-03-racing-editorial-2026-12-03-5-toprak-razgatlioglu-01.jpg
+
+## Facebook
+Status: FREIGEGEBEN
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-12-03-daily
+Telegram-Update-ID: 279362078
+MotoGP-Auswahl: 5
+Story-Key: title:toprak-razgatl-o-lu-motogp-2026-sezonu-yar-yar-aylak-y-l-motoron-dergisi
+Event-Fingerprint: -
+Titel: Toprak Razgatlıoğlu MotoGP 2026 sezonu: Yarış yarış çaylak yılı | Motoron Dergisi
+Text:
+Toprak Razgatlıoğlu weist 18 Punkte und Platz 11 als bestes Ergebnis in der MotoGP-Saison nach.
+
+Toprak Razgatlıoğlu beginnt seine MotoGP-Saison mit 18 Punkten und Platz 11 als bestem Ergebnis. Bei der Mandalika-Runde stand eine Schulteroperation an. Auf der 850‑cc‑Yamaha geht die Saison nun weiter.
+
+Wie geht es Toprak nach der Schulteroperation in der nächsten MotoGP-Runde?
+
+#MotoGP #ToprakRazgatlioglu #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+
+🔗 Quelle: https://www.motoron.com.tr/motosiklet-haber/toprak-razgatlioglu-motogp-2026-caylak-sezonu-degerlendirmesi
+Quelle: https://www.motoron.com.tr/motosiklet-haber/toprak-razgatlioglu-motogp-2026-caylak-sezonu-degerlendirmesi
+Bild: assets/images/2026-12/2026-12-03-racing-editorial-2026-12-03-5-toprak-razgatlioglu-01.jpg
+Link-Preview: offiziell

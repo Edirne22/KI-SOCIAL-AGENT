@@ -1470,12 +1470,21 @@
       "platform_blocks": 6
     },
     "racing-2026-12-03-daily": {
-      "status": "READY_FOR_APPROVAL",
+      "status": "FREIGEGEBEN",
       "started_at": "2026-12-03T09:12:13.877615+00:00",
-      "updated_at": "2026-12-03T09:41:16.520957+00:00",
+      "updated_at": "2026-12-03T18:32:15.630977+00:00",
       "event": "schedule",
       "github_run_id": "47073410967",
-      "arch_version": "V8.5.5"
+      "arch_version": "V8.5.5",
+      "telegram_update_id": 279362078,
+      "selection": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "platform_blocks": 7
     }
   },
   "last_notification_at": 1796290876.5180523,
