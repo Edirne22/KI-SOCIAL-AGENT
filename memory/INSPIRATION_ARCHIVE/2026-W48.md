@@ -1,5 +1,5 @@
 # Inspiration-Ideen
-Stand: 2026-11-30 16:19
+Stand: 2026-12-03 04:27
 
 ## Datenstatus
 - Konkrete öffentliche Datensätze: 30
@@ -17,121 +17,121 @@ Gemini nicht verfügbar – Rohdaten der wichtigsten Beiträge folgen.
 ## Rohdaten
 ### Datensatz 1
 - Plattform: Apify
-- Titel: @nicolo_bulega11 opens up about his journey, redemption and the dream that became reality ⭐️ Watch the full Champion interview now on WorldSBK.com 🎞️
-- Datum: 2026-11-27T11:04:14.000Z
-- URL: https://www.instagram.com/p/DgPhwKLovh4/
-- Engagement: 10745
+- Titel: Sometimes unexpected things can happen. I’m going through a difficult time because for the first time in my racing career, I had to end the season early. Watching the races on television is a very strange feeling. I had shoulder surgery to be able to come back stronger and I’ve already started training. I hope we’ll be back on the motorcycle as soon as possible.
+- Datum: 2026-10-27T09:34:29.000Z
+- URL: https://www.instagram.com/p/De_i_4MjdMG/
+- Engagement: 185707
 ### Datensatz 2
 - Plattform: Apify
-- Titel: PURE. EMOTIONS. ❤️ Prepare yourself. It was a special one at this historic venue 🥹🏁 Relive all the intense emotions from the last round at Misano ⏮️
-- Datum: 2026-11-29T09:01:53.000Z
-- URL: https://www.instagram.com/p/DgUdbVzgqAX/
-- Engagement: 3712
+- Titel: Indonesia 🇮🇩 Mandalika
+- Datum: 2026-10-06T11:52:35.000Z
+- URL: https://www.instagram.com/p/DeJuG_HD0NF/
+- Engagement: 142691
 ### Datensatz 3
 - Plattform: Apify
-- Titel: Enjoying a very special #ValenciaGP at home ✨
-- Datum: 2026-11-30T08:19:53.000Z
-- URL: https://www.instagram.com/p/DgW9fNAF84P/
-- Engagement: 3278
+- Titel: Öğretmenler Günümüz Kutlu Olsun 🥳
+- Datum: 2026-11-24T07:42:19.000Z
+- URL: https://www.instagram.com/p/DgHca2pDU3Y/
+- Engagement: 131020
 ### Datensatz 4
 - Plattform: Apify
-- Titel: @elbocia47 leads the way on Day 2 at Jerez 🔝 @alexlowes22 and @michaelvdmark follow him close behind ✊
-- Datum: 2026-11-26T17:06:07.000Z
-- URL: https://www.instagram.com/p/DgNmh8RFxyN/
-- Engagement: 1998
+- Titel: Biig Stoprak at the line 😮‍💨
+- Datum: 2026-10-09T04:44:36.000Z
+- URL: https://www.instagram.com/p/DeQqn0iIZr3/
+- Engagement: 79317
 ### Datensatz 5
 - Plattform: Apify
-- Titel: More miles, more development! 🔧🏁 @jakedixonracing shares his thoughts after two days of testing the revised Honda CBR1000RR-R at Jerez 🔗 Read more on WorldSBK.com
-- Datum: 2026-11-27T09:26:37.000Z
-- URL: https://www.instagram.com/p/DgPVUflIfte/
-- Engagement: 1154
+- Titel: @toprakrazgatlioglu7 - P17 💬
+- Datum: 2026-10-04T09:23:58.000Z
+- URL: https://www.instagram.com/p/DeETgu8iKvZ/
+- Engagement: 50326
 ### Datensatz 6
 - Plattform: Apify
-- Titel: All the work happens behind the scenes! 👀🛠️
-- Datum: 2026-11-27T08:19:54.000Z
-- URL: https://www.instagram.com/p/DgPPGuOl3iR/
-- Engagement: 1005
+- Titel: Toprak Razgatlıoğlu to miss Phillip Island and remainder of the 2026 season
+- Datum: 2026-10-20T07:45:17.000Z
+- URL: https://www.instagram.com/p/DetU74Yiboe/
+- Engagement: 24069
 ### Datensatz 7
-- Plattform: YouTube Apify
-- Titel: Opening Laps Chaos
-- Datum: 2026-11-30T11:00:13Z
-- URL: https://www.youtube.com/watch?v=C2T06bxx4AQ
-- Engagement: 967
+- Plattform: Apify
+- Titel: @toprakrazgatlioglu7 - P19 💬
+- Datum: 2026-10-10T13:59:12.000Z
+- URL: https://www.instagram.com/p/DeUPxyXCDPy/
+- Engagement: 22064
 ### Datensatz 8
-- Plattform: YouTube Apify
-- Titel: Valentino Rossi vs Marc Marquez 🔥 Insane Overtaking Moment! 🏍️ #MotoGP #Shorts
-- Datum: 2026-11-30T13:46:21Z
-- URL: https://www.youtube.com/watch?v=HG-ppvxW4os
-- Engagement: 882
+- Plattform: Apify
+- Titel: @toprakrazgatlioglu7 - P16 💬
+- Datum: 2026-10-09T12:18:20.000Z
+- URL: https://www.instagram.com/p/DeRfcK-iLXX/
+- Engagement: 14874
 ### Datensatz 9
 - Plattform: Apify
-- Titel: Back on the bike, back with a familiar face! 👀🔥 And wasting no time getting up to speed 💪
-- Datum: 2026-11-30T09:03:50.000Z
-- URL: https://www.instagram.com/p/DgXCgZcIgOl/
-- Engagement: 823
+- Titel: @toprakrazgatlioglu7 - DNF 💬
+- Datum: 2026-10-11T11:21:08.000Z
+- URL: https://www.instagram.com/p/DeWie_xCCgU/
+- Engagement: 13314
 ### Datensatz 10
-- Plattform: YouTube Apify
-- Titel: MARC MARQUEZ 😭🔥 THE GREATEST COMEBACK STORY! | NEVER GIVE UP 💪 #shorts
-- Datum: 2026-11-30T14:19:31Z
-- URL: https://www.youtube.com/watch?v=Q-nbplH57Zc
-- Engagement: 813
+- Plattform: Apify
+- Titel: @toprakrazgatlioglu7 best of luck with your surgery and get well soon!
+- Datum: 2026-10-25T01:48:34.000Z
+- URL: https://www.instagram.com/p/De5kAPxprCa/
+- Engagement: 10064
 ### Datensatz 11
-- Plattform: Apify
-- Titel: LAST CHANCE🚨Black Friday deals are about to disappear! Grab your favourites before it’s too late 🛍️🔥
-- Datum: 2026-11-29T18:17:45.000Z
-- URL: https://www.instagram.com/p/DgVdGbNo-dE/
-- Engagement: 659
+- Plattform: YouTube Apify
+- Titel: 5 CRAZIEST MotoGP Battles That Got INTENSE! 🔥
+- Datum: 2026-12-02T21:03:56Z
+- URL: https://www.youtube.com/watch?v=MIXwW14H9y4
+- Engagement: 9458
 ### Datensatz 12
-- Plattform: Apify
-- Titel: 🇬🇧 Relive a Donington we’ll never forget ✨ A dream came true and a historic streak came to an end 🎞️ Watch it all back now! 🎥
-- Datum: 2026-11-30T15:21:28.000Z
-- URL: https://www.instagram.com/p/DgXtjeAIQZQ/
-- Engagement: 606
+- Plattform: YouTube Apify
+- Titel: Moto4 ASIA HIGHLIGHTS 📺| RACE 1 | 2026 Round 3 - Japan
+- Datum: 2026-12-02T10:34:35Z
+- URL: https://www.youtube.com/watch?v=Wts1AANsjx8
+- Engagement: 2293
 ### Datensatz 13
 - Plattform: YouTube Apify
-- Titel: First Sebastian, Now Marquez #f1 #motogp #marquez #vettel
-- Datum: 2026-11-30T13:34:07Z
-- URL: https://www.youtube.com/watch?v=EOe_FGuXnX4
-- Engagement: 598
+- Titel: Ranking the Wildest MotoGP Wipeouts 🏍️💨 #motogp #racing #shorts
+- Datum: 2026-12-02T20:44:21Z
+- URL: https://www.youtube.com/watch?v=chOl6CW_vYc
+- Engagement: 1559
 ### Datensatz 14
-- Plattform: Apify
-- Titel: First wins and a lot of special moments ✨ Round 8 was unforgettable 💫🔙
-- Datum: 2026-11-30T10:45:56.000Z
-- URL: https://www.instagram.com/p/DgXOM4QF8wm/
-- Engagement: 498
+- Plattform: YouTube Apify
+- Titel: Marc Marquez's LAST RACE 💔😭 An Emotional Goodbye to MotoGP? 🏁 #MotoGP
+- Datum: 2026-12-02T15:16:38Z
+- URL: https://www.youtube.com/watch?v=4YDKlieFh4E
+- Engagement: 194
 ### Datensatz 15
 - Plattform: YouTube Apify
-- Titel: Resumo | MotoGP Valência 2026
-- Datum: 2026-11-30T10:43:36Z
-- URL: https://www.youtube.com/watch?v=7UIfM7lDcLw
-- Engagement: 496
+- Titel: MotoGP Racing highlights 2026 #motogp
+- Datum: 2026-12-02T15:26:18Z
+- URL: https://www.youtube.com/watch?v=vV7EAonKVmI
+- Engagement: 38
 ### Datensatz 16
 - Plattform: YouTube Apify
-- Titel: Indonesian GP Winners: MotoGP Point Standings #championship #shorts
-- Datum: 2026-11-30T14:54:52Z
-- URL: https://www.youtube.com/watch?v=GxXllXcmMfE
-- Engagement: 106
+- Titel: Alex Márquez's Valencia Sprint: AFinal-Corner Showdown #motogp #shorts
+- Datum: 2026-12-02T12:45:36Z
+- URL: https://www.youtube.com/watch?v=OkN767FaFyg
+- Engagement: 13
 ### Datensatz 17
 - Plattform: YouTube Apify
-- Titel: Top crazy celebration #highlights #motogp #subscribe #suport
-- Datum: 2026-11-30T10:39:43Z
-- URL: https://www.youtube.com/watch?v=YUwZZSYRgxI
-- Engagement: 8
+- Titel: Yellow Flag On Lap 1
+- Datum: 2026-12-02T11:00:25Z
+- URL: https://www.youtube.com/watch?v=z_qcQUZhsUg
+- Engagement: 6
 ### Datensatz 18
 - Plattform: YouTube Apify
-- Titel: He should have crashed... how did he save that?! 😱🔥 #motogp #racing #save
-- Datum: 2026-11-30T15:00:24Z
-- URL: https://www.youtube.com/watch?v=eXYVoNRrXfE
-- Engagement: 2
+- Titel: XCC RACING: MotoGP QATAR GRAND PRIX RACE HIGHLIGHTS!
+- Datum: 2026-12-02T19:24:06Z
+- URL: https://www.youtube.com/watch?v=-6NWECOVUco
+- Engagement: 1
 ### Datensatz 19
 - Plattform: YouTube Apify
-- Titel: Marc Márquez's Race: Pressure, Mistakes, and a Stunning Ride#shorts #marcmarquez
-- Datum: 2026-11-30T12:45:04Z
-- URL: https://www.youtube.com/watch?v=YSO7yaEIiC4
-- Engagement: 0
+- Titel: FER 25 Takes The Lead
+- Datum: 2026-12-02T17:00:14Z
+- URL: https://www.youtube.com/watch?v=qJ7tMagai8k
+- Engagement: 1
 ### Datensatz 20
 - Plattform: YouTube Apify
-- Titel: MOTOGP LEGENDS 🔥🏁 | ROSSI #46 vs MARQUEZ #93 | 2017 ASSEN GP#shortsfeed#yt#shorts#trending
-- Datum: 2026-11-30T12:35:29Z
-- URL: https://www.youtube.com/watch?v=g-fWxs1iCqo
+- Titel: Mid Race Replays
+- Datum: 2026-12-02T23:00:06Z
+- URL: https://www.youtube.com/watch?v=U-Y4dvqWQM4
 - Engagement: 0

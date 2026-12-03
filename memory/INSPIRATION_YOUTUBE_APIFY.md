@@ -1,86 +1,86 @@
 # Inspiration · YouTube Apify
 
-Suchzeitraum ab: 2026-11-23
+Suchzeitraum ab: 2026-11-26
 Suchbegriffe: MotoGP Highlights, Toprak Razgatlioglu, WorldSBK Highlights
 Videos: 10
 
 ### Datensatz 1
-- Titel: He should have crashed... how did he save that?! 😱🔥 #motogp #racing #save
-- Kanal: Mr. Eyyqooo
-- Datum: 2026-11-30T15:00:24Z
-- URL: https://www.youtube.com/watch?v=eXYVoNRrXfE
-- Views: 2
+- Titel: Mid Race Replays
+- Kanal: Daily news
+- Datum: 2026-12-02T23:00:06Z
+- URL: https://www.youtube.com/watch?v=U-Y4dvqWQM4
+- Views: 0
 - Likes: 0
-- Kommentare: 0
+- Kommentare: nicht verfügbar
 ### Datensatz 2
-- Titel: Indonesian GP Winners: MotoGP Point Standings #championship #shorts
-- Kanal: Rango Revz Moto
-- Datum: 2026-11-30T14:54:52Z
-- URL: https://www.youtube.com/watch?v=GxXllXcmMfE
-- Views: 104
-- Likes: 2
-- Kommentare: 0
+- Titel: 5 CRAZIEST MotoGP Battles That Got INTENSE! 🔥
+- Kanal: APEX HATTI
+- Datum: 2026-12-02T21:03:56Z
+- URL: https://www.youtube.com/watch?v=MIXwW14H9y4
+- Views: 9262
+- Likes: 195
+- Kommentare: 1
 ### Datensatz 3
-- Titel: MARC MARQUEZ 😭🔥 THE GREATEST COMEBACK STORY! | NEVER GIVE UP 💪 #shorts
-- Kanal: RK Criczone
-- Datum: 2026-11-30T14:19:31Z
-- URL: https://www.youtube.com/watch?v=Q-nbplH57Zc
-- Views: 813
-- Likes: nicht verfügbar
+- Titel: Ranking the Wildest MotoGP Wipeouts 🏍️💨 #motogp #racing #shorts
+- Kanal: JDC
+- Datum: 2026-12-02T20:44:21Z
+- URL: https://www.youtube.com/watch?v=chOl6CW_vYc
+- Views: 1514
+- Likes: 45
 - Kommentare: 0
 ### Datensatz 4
-- Titel: Valentino Rossi vs Marc Marquez 🔥 Insane Overtaking Moment! 🏍️ #MotoGP #Shorts
-- Kanal: SG
-- Datum: 2026-11-30T13:46:21Z
-- URL: https://www.youtube.com/watch?v=HG-ppvxW4os
-- Views: 881
-- Likes: nicht verfügbar
-- Kommentare: 1
+- Titel: XCC RACING: MotoGP QATAR GRAND PRIX RACE HIGHLIGHTS!
+- Kanal: Xquisit Car Care Gaming
+- Datum: 2026-12-02T19:24:06Z
+- URL: https://www.youtube.com/watch?v=-6NWECOVUco
+- Views: 1
+- Likes: 0
+- Kommentare: 0
 ### Datensatz 5
-- Titel: First Sebastian, Now Marquez #f1 #motogp #marquez #vettel
-- Kanal: Highlight Hub
-- Datum: 2026-11-30T13:34:07Z
-- URL: https://www.youtube.com/watch?v=EOe_FGuXnX4
-- Views: 579
-- Likes: 17
-- Kommentare: 2
+- Titel: FER 25 Takes The Lead
+- Kanal: Daily news
+- Datum: 2026-12-02T17:00:14Z
+- URL: https://www.youtube.com/watch?v=qJ7tMagai8k
+- Views: 1
+- Likes: 0
+- Kommentare: nicht verfügbar
 ### Datensatz 6
-- Titel: Marc Márquez's Race: Pressure, Mistakes, and a Stunning Ride#shorts #marcmarquez
-- Kanal: Ride Blitzs
-- Datum: 2026-11-30T12:45:04Z
-- URL: https://www.youtube.com/watch?v=YSO7yaEIiC4
-- Views: 0
-- Likes: nicht verfügbar
+- Titel: MotoGP Racing highlights 2026 #motogp 
+- Kanal: Asfake Ahamed Riad
+- Datum: 2026-12-02T15:26:18Z
+- URL: https://www.youtube.com/watch?v=vV7EAonKVmI
+- Views: 36
+- Likes: 2
 - Kommentare: 0
 ### Datensatz 7
-- Titel: MOTOGP LEGENDS 🔥🏁 | ROSSI #46 vs MARQUEZ #93 | 2017 ASSEN GP#shortsfeed#yt#shorts#trending
-- Kanal: ZX10R Rider
-- Datum: 2026-11-30T12:35:29Z
-- URL: https://www.youtube.com/watch?v=g-fWxs1iCqo
-- Views: 0
+- Titel: Marc Marquez's LAST RACE 💔😭 An Emotional Goodbye to MotoGP? 🏁 #MotoGP
+- Kanal: SG
+- Datum: 2026-12-02T15:16:38Z
+- URL: https://www.youtube.com/watch?v=4YDKlieFh4E
+- Views: 194
 - Likes: nicht verfügbar
 - Kommentare: 0
 ### Datensatz 8
-- Titel: Opening Laps Chaos
-- Kanal: Daily news
-- Datum: 2026-11-30T11:00:13Z
-- URL: https://www.youtube.com/watch?v=C2T06bxx4AQ
-- Views: 953
-- Likes: 14
-- Kommentare: nicht verfügbar
+- Titel: Alex Márquez's Valencia Sprint: AFinal-Corner Showdown #motogp #shorts
+- Kanal: Ride Blitzs
+- Datum: 2026-12-02T12:45:36Z
+- URL: https://www.youtube.com/watch?v=OkN767FaFyg
+- Views: 13
+- Likes: nicht verfügbar
+- Kommentare: 0
 ### Datensatz 9
-- Titel: Resumo | MotoGP Valência 2026
-- Kanal: sport tv
-- Datum: 2026-11-30T10:43:36Z
-- URL: https://www.youtube.com/watch?v=7UIfM7lDcLw
-- Views: 478
-- Likes: 18
-- Kommentare: 0
+- Titel: Yellow Flag On Lap 1
+- Kanal: Daily news
+- Datum: 2026-12-02T11:00:25Z
+- URL: https://www.youtube.com/watch?v=z_qcQUZhsUg
+- Views: 5
+- Likes: 1
+- Kommentare: nicht verfügbar
 ### Datensatz 10
-- Titel: Top crazy celebration #highlights #motogp #subscribe #suport
-- Kanal: PlayFusion
-- Datum: 2026-11-30T10:39:43Z
-- URL: https://www.youtube.com/watch?v=YUwZZSYRgxI
-- Views: 8
-- Likes: 0
-- Kommentare: 0
+- Titel: Moto4 ASIA HIGHLIGHTS 📺| RACE 1 | 2026 Round 3 - Japan
+- Kanal: Idemitsu Moto4 Asia Cup
+- Datum: 2026-12-02T10:34:35Z
+- URL: https://www.youtube.com/watch?v=Wts1AANsjx8
+- Views: 2265
+- Likes: 26
+- Kommentare: 2
