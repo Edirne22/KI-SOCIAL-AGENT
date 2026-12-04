@@ -1695,28 +1695,6 @@ Quelle: https://trf1.net/motor-sporlari/motogp/valencia-motogp-seans-saatleri-tu
 Medienstatus: QUELLE_BESTÄTIGT
 Bild: assets/images/2026-11/2026-11-23-racing-editorial-2026-11-23-3-valencia-motogp-sean-01.jpg
 
-## Facebook [GEPOSTET 2026-11-26 16:25 | ID: 122138516655469415]
-Status: GEPOSTET
-Freigabe: Telegram Racing
-Racing-Batch-ID: racing-2026-11-23-daily
-Telegram-Update-ID: 279362072
-MotoGP-Auswahl: 3
-Story-Key: motogp:126881
-Event-Fingerprint: MotoGP|sprint|bezzecchi,marquez|valencia
-Titel: Valencia MotoGP seans saatleri (Türkiye saati): 1000 cc dönemin son yarışı 27-29 Kasım’da - TRF1.net - Türkçe F1, Formula 1 ve Motor Sporları Haberleri
-Text:
-Am 27. bis 29. November startet in Valencia das Saisonfinale der MotoGP – und das markiert das Ende einer Ära: Es ist der letzte Lauf im 1000-cc- und Michelin-Zeitalter. Marc Marquez kommt nach dem Sieg in Portimao als achtmaliger Champion ins Rennen, während Marco Bezzecchi als erster Fahrer in einer Rennwoche sowohl Sprint als auch Grand Prix gewann und Aprilia damit den Teamtitel sicherte.
-
-Wie seht ihr das Ende dieser Ära? 🏁
-
-#MotoGP #MarcMarquez #MarcoBezzecchi #MotorradRacing #RacingDeutschland #BuelentsBikeLife
-
-🔗 Quelle: https://trf1.net/motor-sporlari/motogp/valencia-motogp-seans-saatleri-turkiye-saati-1000-cc-donemin-son-yarisi-27-29-kasimda/126881
-Quelle: https://trf1.net/motor-sporlari/motogp/valencia-motogp-seans-saatleri-turkiye-saati-1000-cc-donemin-son-yarisi-27-29-kasimda/126881
-Bild: assets/images/2026-11/2026-11-23-racing-editorial-2026-11-23-3-valencia-motogp-sean-01.jpg
-Link-Preview: offiziell
-Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-23-racing-editorial-2026-11-23-3-valencia-motogp-sean-01.jpg", "media_status": "", "object_id": "122138516655469415", "object_type": "bild", "platform": "facebook", "post_id": "122138516655469415", "source_url": "https://trf1.net/motor-sporlari/motogp/valencia-motogp-seans-saatleri-turkiye-saati-1000-cc-donemin-son-yarisi-27-29-kasimda/126881", "version": 1}
-
 ## Instagram
 Status: BILD_GENERIERT
 Freigabe: Telegram Racing
@@ -1739,30 +1717,6 @@ Wie seht ihr die Verteilung der Punkte zwischen den beiden?
 Quelle: https://www.motoron.com.tr/motosiklet-haber/motogp-2026-yilin-caylagi-diogo-moreira-toprak-ikinci
 Medienstatus: QUELLE_BESTÄTIGT
 Bild: assets/images/2026-11/2026-11-24-racing-editorial-2026-11-24-1-motogp-de-yilin-cayl-01.jpg
-
-## Facebook [GEPOSTET 2026-11-27 00:43 | ID: 122138590395469415]
-Status: GEPOSTET
-Freigabe: Telegram Racing
-Racing-Batch-ID: racing-2026-11-24-daily
-Telegram-Update-ID: 279362075
-MotoGP-Auswahl: 1
-Story-Key: title:motogp-de-y-l-n-ayla-diogo-moreira-toprak-ikinci-s-rada-motoron-dergisi
-Event-Fingerprint: -
-Titel: MotoGP'de Yılın Çaylağı Diogo Moreira: Toprak ikinci sırada | Motoron Dergisi
-Text:
-Diogo Moreira ist der MotoGP-Rookie des Jahres 2026. 78 Punkte reichen dafür.
-
-Mit 78 Punkten hat er sich die Auszeichnung gesichert. Auf dem zweiten Platz landet Toprak Razgatlıoğlu mit 18 Punkten – sein Jahr endete vorzeitig wegen einer Schulterverletzung. Das ist erstmal ordentlich Respekt, selbst unter diesen Umständen.
-
-Wie seht ihr die Verteilung der Punkte zwischen den beiden?
-
-#MotoGP #ToprakRazgatlioglu #DiogoMoreira #MotorradRacing #RacingDeutschland #BuelentsBikeLife
-
-🔗 Quelle: https://www.motoron.com.tr/motosiklet-haber/motogp-2026-yilin-caylagi-diogo-moreira-toprak-ikinci
-Quelle: https://www.motoron.com.tr/motosiklet-haber/motogp-2026-yilin-caylagi-diogo-moreira-toprak-ikinci
-Bild: assets/images/2026-11/2026-11-24-racing-editorial-2026-11-24-1-motogp-de-yilin-cayl-01.jpg
-Link-Preview: offiziell
-Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-24-racing-editorial-2026-11-24-1-motogp-de-yilin-cayl-01.jpg", "media_status": "", "object_id": "122138590395469415", "object_type": "bild", "platform": "facebook", "post_id": "122138590395469415", "source_url": "https://www.motoron.com.tr/motosiklet-haber/motogp-2026-yilin-caylagi-diogo-moreira-toprak-ikinci", "version": 1}
 
 ## Instagram
 Status: BILD_GENERIERT
