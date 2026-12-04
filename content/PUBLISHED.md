@@ -1958,3 +1958,131 @@ Wie geht es Toprak nach der Schulteroperation in der nächsten MotoGP-Runde?
 Quelle: https://www.motoron.com.tr/motosiklet-haber/toprak-razgatlioglu-motogp-2026-caylak-sezonu-degerlendirmesi
 Bild: assets/images/2026-12/2026-12-03-racing-editorial-2026-12-03-5-toprak-razgatlioglu-01.jpg
 Link-Preview: offiziell
+
+## Instagram
+Status: BILD_GENERIERT
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-12-03-daily-TR-HUMAN
+Telegram-Update-ID: 279362081
+MotoGP-Auswahl: 2
+Story-Key: title:t-rk-yar-lar-2026-da-ne-yapt-sezon-karnesi-motoron-dergisi
+Event-Fingerprint: -
+Titel: Türk yarışçılar 2026'da ne yaptı? Sezon karnesi | Motoron Dergisi
+Text:
+Can Öncü steht im Fokus des Saison‑Rückblicks – 2026 war für den jungen Türken ein spannendes Jahr und das Motoron‑Dossier wirft schon einen Blick darauf, wo er 2027 das Gaspedal durchdrücken wird. 🚀
+Als echter Fan freut mich jede Info, die zeigt, dass unser Nachwuchshoffnung weiter durchstartet. Was glaubt ihr, welche Strecke wird sein nächstes Highlight? 🏍️
+
+#Moto2 #CanOncu #BuelentsBikeLife #MotorradRacing #RacingDeutschland
+
+Quelle / weitere Infos: https://www.motoron.com.tr/motosiklet-haber/turk-yariscilar-2026-sezon-karnesi
+
+🔗 Quelle: https://www.motoron.com.tr/motosiklet-haber/turk-yariscilar-2026-sezon-karnesi
+Quelle: https://www.motoron.com.tr/motosiklet-haber/turk-yariscilar-2026-sezon-karnesi
+Medienstatus: QUELLE_BESTÄTIGT
+Bild: assets/images/2026-12/2026-12-04-turkish-human-2-can-oncu-01.jpg
+
+## Facebook
+Status: FREIGEGEBEN
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-12-03-daily-TR-HUMAN
+Telegram-Update-ID: 279362081
+MotoGP-Auswahl: 2
+Story-Key: title:t-rk-yar-lar-2026-da-ne-yapt-sezon-karnesi-motoron-dergisi
+Event-Fingerprint: -
+Titel: Türk yarışçılar 2026'da ne yaptı? Sezon karnesi | Motoron Dergisi
+Text:
+Can Öncü steht im Fokus des Saison‑Rückblicks – 2026 war für den jungen Türken ein spannendes Jahr und das Motoron‑Dossier wirft schon einen Blick darauf, wo er 2027 das Gaspedal durchdrücken wird. 🚀
+Als echter Fan freut mich jede Info, die zeigt, dass unser Nachwuchshoffnung weiter durchstartet. Was glaubt ihr, welche Strecke wird sein nächstes Highlight? 🏍️
+
+#Moto2 #CanOncu #BuelentsBikeLife #MotorradRacing #RacingDeutschland
+
+Quelle / weitere Infos: https://www.motoron.com.tr/motosiklet-haber/turk-yariscilar-2026-sezon-karnesi
+
+🔗 Quelle: https://www.motoron.com.tr/motosiklet-haber/turk-yariscilar-2026-sezon-karnesi
+Quelle: https://www.motoron.com.tr/motosiklet-haber/turk-yariscilar-2026-sezon-karnesi
+Bild: assets/images/2026-12/2026-12-04-turkish-human-2-can-oncu-01.jpg
+Link-Preview: offiziell
+
+## Instagram
+Status: BILD_GENERIERT
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-12-03-daily-TR-HUMAN
+Telegram-Update-ID: 279362082
+MotoGP-Auswahl: 5
+Story-Key: title:can-nc-2027-tak-m-belli-oldu-qjmotor-ten-kate-racing
+Event-Fingerprint: -
+Titel: Can Öncü 2027 takımı belli oldu: QJMOTOR Ten Kate Racing
+Text:
+Can Öncü bleibt 2027 im Ten Kate Racing – nur das Bike wechselt. Statt Yamaha sitzt er jetzt auf dem brandneuen chinesischen QJMOTOR SRK 800 RC. Die Testsessions starten bald, und zusammen mit seinem neuen Teamkollegen geht’s gleich ins erste Rennen. Wer glaubt, dass das ein echter Game‑Changer wird? 🤔🏍️
+
+#Moto2 #CanOncu #BuelentsBikeLife #MotorradRacing #RacingDeutschland
+
+Quelle / weitere Infos: https://www.motoron.com.tr/motosiklet-haber/can-oncu-2027-takimi-qjmotor-ten-kate
+
+🔗 Quelle: https://www.motoron.com.tr/motosiklet-haber/can-oncu-2027-takimi-qjmotor-ten-kate
+Quelle: https://www.motoron.com.tr/motosiklet-haber/can-oncu-2027-takimi-qjmotor-ten-kate
+Medienstatus: QUELLE_BESTÄTIGT
+Bild: assets/images/2026-12/2026-12-04-turkish-human-5-can-oncu-01.jpg
+
+## Facebook
+Status: FREIGEGEBEN
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-12-03-daily-TR-HUMAN
+Telegram-Update-ID: 279362082
+MotoGP-Auswahl: 5
+Story-Key: title:can-nc-2027-tak-m-belli-oldu-qjmotor-ten-kate-racing
+Event-Fingerprint: -
+Titel: Can Öncü 2027 takımı belli oldu: QJMOTOR Ten Kate Racing
+Text:
+Can Öncü bleibt 2027 im Ten Kate Racing – nur das Bike wechselt. Statt Yamaha sitzt er jetzt auf dem brandneuen chinesischen QJMOTOR SRK 800 RC. Die Testsessions starten bald, und zusammen mit seinem neuen Teamkollegen geht’s gleich ins erste Rennen. Wer glaubt, dass das ein echter Game‑Changer wird? 🤔🏍️
+
+#Moto2 #CanOncu #BuelentsBikeLife #MotorradRacing #RacingDeutschland
+
+Quelle / weitere Infos: https://www.motoron.com.tr/motosiklet-haber/can-oncu-2027-takimi-qjmotor-ten-kate
+
+🔗 Quelle: https://www.motoron.com.tr/motosiklet-haber/can-oncu-2027-takimi-qjmotor-ten-kate
+Quelle: https://www.motoron.com.tr/motosiklet-haber/can-oncu-2027-takimi-qjmotor-ten-kate
+Bild: assets/images/2026-12/2026-12-04-turkish-human-5-can-oncu-01.jpg
+Link-Preview: offiziell
+
+## Instagram
+Status: BILD_GENERIERT
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-12-03-daily-TR-HUMAN
+Telegram-Update-ID: 279362083
+MotoGP-Auswahl: 1
+Story-Key: motogp:1269458
+Event-Fingerprint: -
+Titel: QJMOTOR and Ten Kate Racing join forces, Oncu and van den Goorbergh to race in 2027
+Text:
+Große Neuigkeiten für die türkische Moto2‑Szene: Ab 2027 fährt Can Öncü für das frisch zusammengeschweißte Team aus QJMOTOR und Ten Kate Racing. 🎉 Das Duo aus China und den Niederlanden startet gemeinsam – und unser Junge ist mit dabei. 🚀 Was denkt ihr, welche Überraschungen das neue Bike bringen wird? 🤔
+
+#Moto2 #CanOncu #BuelentsBikeLife #MotorradRacing #RacingDeutschland
+
+Quelle / weitere Infos: https://www.worldsbk.com/en/news/2026/12/01/qjmotor-and-ten-kate-racing-join-forces-oncu-and-van-den-goorbergh-to-race-in-2027/1269458
+
+🔗 Quelle: https://www.worldsbk.com/en/news/2026/12/01/qjmotor-and-ten-kate-racing-join-forces-oncu-and-van-den-goorbergh-to-race-in-2027/1269458
+Quelle: https://www.worldsbk.com/en/news/2026/12/01/qjmotor-and-ten-kate-racing-join-forces-oncu-and-van-den-goorbergh-to-race-in-2027/1269458
+Medienstatus: QUELLE_BESTÄTIGT
+Bild: assets/images/2026-12/2026-12-04-turkish-human-1-can-oncu-01.jpg
+
+## Facebook
+Status: FREIGEGEBEN
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-12-03-daily-TR-HUMAN
+Telegram-Update-ID: 279362083
+MotoGP-Auswahl: 1
+Story-Key: motogp:1269458
+Event-Fingerprint: -
+Titel: QJMOTOR and Ten Kate Racing join forces, Oncu and van den Goorbergh to race in 2027
+Text:
+Große Neuigkeiten für die türkische Moto2‑Szene: Ab 2027 fährt Can Öncü für das frisch zusammengeschweißte Team aus QJMOTOR und Ten Kate Racing. 🎉 Das Duo aus China und den Niederlanden startet gemeinsam – und unser Junge ist mit dabei. 🚀 Was denkt ihr, welche Überraschungen das neue Bike bringen wird? 🤔
+
+#Moto2 #CanOncu #BuelentsBikeLife #MotorradRacing #RacingDeutschland
+
+Quelle / weitere Infos: https://www.worldsbk.com/en/news/2026/12/01/qjmotor-and-ten-kate-racing-join-forces-oncu-and-van-den-goorbergh-to-race-in-2027/1269458
+
+🔗 Quelle: https://www.worldsbk.com/en/news/2026/12/01/qjmotor-and-ten-kate-racing-join-forces-oncu-and-van-den-goorbergh-to-race-in-2027/1269458
+Quelle: https://www.worldsbk.com/en/news/2026/12/01/qjmotor-and-ten-kate-racing-join-forces-oncu-and-van-den-goorbergh-to-race-in-2027/1269458
+Bild: assets/images/2026-12/2026-12-04-turkish-human-1-can-oncu-01.jpg
+Link-Preview: offiziell

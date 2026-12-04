@@ -1,2 +1,3 @@
-Update-ID: 279362079
-Antwort: T1, T2, T3, T4, T5
+Update-ID: 279362083
+Racing-Batch-ID: racing-2026-12-03-daily-TR-HUMAN
+Antwort: T1 posten
