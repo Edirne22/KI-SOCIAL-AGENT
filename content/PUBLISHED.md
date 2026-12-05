@@ -1897,6 +1897,7 @@ Bild: assets/images/2026-12/2026-12-03-racing-editorial-2026-12-03-5-toprak-razg
 
 ## Facebook
 Status: FREIGEGEBEN
+Publication-Claim: BEREIT
 Freigabe: Telegram Racing
 Racing-Batch-ID: racing-2026-12-03-daily
 Telegram-Update-ID: 279362078
