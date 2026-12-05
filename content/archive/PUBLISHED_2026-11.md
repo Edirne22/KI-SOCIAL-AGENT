@@ -1,5 +1,49 @@
 # Archiviert Beiträge 2026-11
 
+## Facebook [GEPOSTET 2026-11-27 16:10 | ID: 122138755947469415]
+Status: GEPOSTET
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-11-24-daily
+Telegram-Update-ID: 279362075
+MotoGP-Auswahl: 2
+Story-Key: motogp:1268080
+Event-Fingerprint: -
+Titel: Red Bull KTM Tech3 confirm Pol Espargaro to replace Viñales at Valencia
+Text:
+Pol Espargaro springt für den genesenden Maverick Viñales beim Saisonfinale in Valencia an den Start. Der Red Bull KTM Testfahrer übernimmt bei Tech3 für die letzte Runde der MotoGP-Saison 🏍️
+
+Was denkt ihr über diesen Wechsel?
+
+#MotoGP #MaverickViales #PolEspargaro #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+
+🔗 Quelle: https://www.motogp.com/en/news/2026/11/24/red-bull-ktm-tech3-confirm-pol-espargaro-to-replace-vinales-at-valencia/1268080
+Quelle: https://www.motogp.com/en/news/2026/11/24/red-bull-ktm-tech3-confirm-pol-espargaro-to-replace-vinales-at-valencia/1268080
+Bild: assets/images/2026-11/2026-11-24-racing-editorial-2026-11-24-2-red-bull-ktm-tech3-c-01.jpg
+Link-Preview: offiziell
+Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-24-racing-editorial-2026-11-24-2-red-bull-ktm-tech3-c-01.jpg", "media_status": "", "object_id": "122138755947469415", "object_type": "bild", "platform": "facebook", "post_id": "122138755947469415", "source_url": "https://www.motogp.com/en/news/2026/11/24/red-bull-ktm-tech3-confirm-pol-espargaro-to-replace-vinales-at-valencia/1268080", "version": 1}
+
+## Facebook [GEPOSTET 2026-11-28 00:02 | ID: 122138848395469415]
+Status: GEPOSTET
+Freigabe: Telegram Racing
+Racing-Batch-ID: racing-2026-11-24-daily
+Telegram-Update-ID: 279362075
+MotoGP-Auswahl: 4
+Story-Key: motogp:1267971
+Event-Fingerprint: -
+Titel: Lecuona and Dixon carry the WorldSBK banner high in MotoGP replacement duty at Portimao
+Text:
+Lecuona und Dixon sind in Portimao für MotoGP eingesprungen – und haben die Weltmeisterschaft würdig vertreten. Lecuona auf der Ducati mit der #7 und Dixon auf der Honda mit der #96 haben bei dem Kletter-Jojo-Kurs richtig gut mitgekämpft.
+
+Was denkt ihr von den beiden Ersatzfahrtern?
+
+#WorldSBK #IkerLecuona #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+
+🔗 Quelle: https://www.worldsbk.com/en/news/2026/11/23/lecuona-and-dixon-carry-the-worldsbk-banner-high-in-motogp-replacement-duty-at-portimao/1267971
+Quelle: https://www.worldsbk.com/en/news/2026/11/23/lecuona-and-dixon-carry-the-worldsbk-banner-high-in-motogp-replacement-duty-at-portimao/1267971
+Bild: assets/images/2026-11/2026-11-24-racing-editorial-2026-11-24-4-lecuona-and-dixon-ca-01.jpg
+Link-Preview: offiziell
+Publish-Provenienz: {"media_kind": "image", "media_path": "assets/images/2026-11/2026-11-24-racing-editorial-2026-11-24-4-lecuona-and-dixon-ca-01.jpg", "media_status": "", "object_id": "122138848395469415", "object_type": "bild", "platform": "facebook", "post_id": "122138848395469415", "source_url": "https://www.worldsbk.com/en/news/2026/11/23/lecuona-and-dixon-carry-the-worldsbk-banner-high-in-motogp-replacement-duty-at-portimao/1267971", "version": 1}
+
 ## Facebook [GEPOSTET 2026-11-26 16:25 | ID: 122138516655469415]
 Status: GEPOSTET
 Freigabe: Telegram Racing
