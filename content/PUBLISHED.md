@@ -1853,7 +1853,7 @@ Link-Preview: offiziell
 
 ## Facebook
 Status: FREIGEGEBEN
-Publication-Claim: BEREIT
+Publication-Claim: IN_BEARBEITUNG 47534923332-1
 Freigabe: Telegram Racing
 Racing-Batch-ID: racing-2026-12-03-daily
 Telegram-Update-ID: 279362078
