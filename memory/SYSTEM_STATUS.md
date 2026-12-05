@@ -1,13 +1,13 @@
 # Systemstatus
-Stand: 2026-12-04 21:11 UTC
+Stand: 2026-12-05 08:24 UTC
 
 ## Sichere Workflow-Prüfung
 - Qualitäts-Agent: OK – Letzter Lauf erfolgreich.
-  - Lauf: https://github.com/Edirne22/KI-SOCIAL-AGENT/actions/runs/47183984223
+  - Lauf: https://github.com/Edirne22/KI-SOCIAL-AGENT/actions/runs/47456099202
 - Analytics Fetch: OK – Letzter Lauf erfolgreich.
-  - Lauf: https://github.com/Edirne22/KI-SOCIAL-AGENT/actions/runs/47175796526
+  - Lauf: https://github.com/Edirne22/KI-SOCIAL-AGENT/actions/runs/47448352400
 - Viral Analysis: OK – Letzter Lauf erfolgreich.
-  - Lauf: https://github.com/Edirne22/KI-SOCIAL-AGENT/actions/runs/47174956376
+  - Lauf: https://github.com/Edirne22/KI-SOCIAL-AGENT/actions/runs/47447947717
 
 ## Technisch gesperrt
 - Publisher: Instagram, Facebook, Reels, Stories und Karussells
