@@ -1,6 +1,6 @@
 # Wettbewerber-Tracking
 
-Stand: 2026-12-05 22:53
+Stand: 2026-12-06 23:00
 
 ## Öffentliche Beobachtung
 - Es liegen öffentliche Recherche-Reports vor. Ausgewertet werden nur wiederkehrende Themen, Video-Formate und Interaktionsmuster.

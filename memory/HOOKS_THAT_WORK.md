@@ -186,3 +186,5 @@ Sammlung von Hooks und Formulierungen, die nachweislich funktionieren.
 - 2026-12-04: Viral-, Funnel- und Experiment-Learning aktualisiert.
 
 - 2026-12-05: Viral-, Funnel- und Experiment-Learning aktualisiert.
+
+- 2026-12-06: Viral-, Funnel- und Experiment-Learning aktualisiert.
