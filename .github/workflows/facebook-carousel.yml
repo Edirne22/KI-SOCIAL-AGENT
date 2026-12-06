@@ -1,8 +1,7 @@
 name: Publish Facebook Carousel
 
 on:
-  schedule:
-    - cron: "8,23,38,53 6-21 * * *" # alle 15 Minuten, versetzt ab 08:08 deutscher Sommerzeit
+  # Automatische Veröffentlichung vorübergehend pausiert; manuelle Ausführung bleibt möglich.
   workflow_dispatch:
 
 permissions:
