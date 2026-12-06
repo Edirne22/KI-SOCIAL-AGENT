@@ -1,8 +1,7 @@
 name: Publish Approved Instagram Reels
 
 on:
-  schedule:
-    - cron: "2,17,32,47 6-21 * * *" # alle 15 Minuten, versetzt ab 08:02 deutscher Sommerzeit
+  # Automatische Veröffentlichung vorübergehend pausiert; manuelle Ausführung bleibt möglich.
   workflow_dispatch:
 
 permissions:
