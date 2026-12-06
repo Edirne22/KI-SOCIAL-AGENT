@@ -1,8 +1,7 @@
 name: Publish Approved Instagram Stories
 
 on:
-  schedule:
-    - cron: "10,25,40,55 6-21 * * *" # alle 15 Minuten, versetzt ab 08:10 deutscher Sommerzeit
+  # Automatische Veröffentlichung vorübergehend pausiert; manuelle Ausführung bleibt möglich.
   workflow_dispatch:
 
 permissions:
