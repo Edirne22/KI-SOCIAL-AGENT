@@ -19,6 +19,12 @@ FB_API = "https://graph.facebook.com/v26.0"
 INIT_FILE = Path("memory/META_ENGAGEMENT_POLL_INITIALIZED")
 
 
+def _is_meta_auth_error(exc: Exception) -> bool:
+    """Erkennt Meta OAuth-Fehler, insbesondere abgelaufene/ungültige Tokens."""
+    message = str(exc).lower()
+    return '"code":190' in message or '"code": 190' in message or "error validating access token" in message
+
+
 def _get(url: str, token: str, **params):
     params["access_token"] = token
     r = requests.get(url, params=params, timeout=45)
@@ -49,6 +55,8 @@ def poll_instagram(notify: bool = True) -> tuple[int, list[str]]:
             ).get("data", [])
         except RuntimeError as exc:
             notes.append(f"Instagram Media {media_id}: {exc}")
+            if _is_meta_auth_error(exc):
+                break
             continue
         for c in comments:
             event = instagram_engagement.ingest({
@@ -94,6 +102,8 @@ def poll_facebook(notify: bool = True) -> tuple[int, list[str]]:
             ).get("data", [])
         except RuntimeError as exc:
             notes.append(f"Facebook Post {post_id}: {exc}")
+            if _is_meta_auth_error(exc):
+                break
             continue
         for c in comments:
             actor = c.get("from") or {}
@@ -139,6 +149,17 @@ def main() -> int:
             for note in notes:
                 print("WARNUNG:", note)
         except Exception as exc:
+            if _is_meta_auth_error(exc):
+                warning = (
+                    f"{name}: Meta-Zugangstoken ungültig oder abgelaufen (OAuth code 190). "
+                    "Polling übersprungen; GitHub Secret erneuern, damit der Abruf wieder funktioniert."
+                )
+                print("WARNUNG:", warning)
+                try:
+                    send_message("⚠️ " + warning)
+                except Exception as notify_exc:
+                    print(f"WARNUNG: Telegram-Benachrichtigung fehlgeschlagen: {notify_exc}")
+                continue
             failures.append(f"{name}: {exc}")
             print("FEHLER:", failures[-1])
 
