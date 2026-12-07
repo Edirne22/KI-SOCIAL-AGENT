@@ -5,182 +5,184 @@
 
 ## Instagram
 ### Datensatz 1
-- Titel: The PERFECT season finale 🥹 Time to throwback to last round of 2026 ✨
+- Titel: The first Martinator podium since the 2024 #SolidarityGP 🤯 @89jorgemartin took full advantage of the @fabiodiggia49 vs @marcmarquez93 scrap 😎
 
-#SpanishWorldSBK 🇪🇸 #WorldSBK
-- Datum: 2026-12-04T10:33:24.000Z
-- URL: https://www.instagram.com/p/Dghf8ohl5Za/
-- Likes: 1677
-- Kommentare: 5
+#BrazilianGP 🇧🇷 #SeasonRecap #MotoGP
+- Datum: 2026-12-07T16:00:00.000Z
+- URL: https://www.instagram.com/p/DgpzxoPhjxv/
+- Likes: 5307
+- Kommentare: 18
 - Shares: nicht verfügbar
 ### Datensatz 2
-- Titel: Estoril through our lens was 🔝 📸
-
-#EstorilWorldSBK 🇵🇹 #WorldSBK
-- Datum: 2026-12-03T13:16:50.000Z
-- URL: https://www.instagram.com/p/DgfN2xal_6F/
-- Likes: 1110
+- Titel: Dreams come true when you get to be a #MotoGP Lucky Fan 🥹🤩
+- Datum: 2026-12-07T15:00:00.000Z
+- URL: https://www.instagram.com/p/Dgps3Ogh8AO/
+- Likes: 2025
 - Kommentare: 1
 - Shares: nicht verfügbar
 ### Datensatz 3
-- Titel: A season to remember ✨ A #WorldSBK career for the history books 📖 Hear it from him on our YouTube channel 🎤
-- Datum: 2026-12-03T11:44:07.000Z
-- URL: https://www.instagram.com/p/DgfDJSfoINB/
-- Likes: 4088
-- Kommentare: 7
+- Titel: Beautiful to be back in Brazil 🤩📸
+
+#BrazilianGP 🇧🇷 #SeasonRecap #MotoGP
+- Datum: 2026-12-07T14:00:00.000Z
+- URL: https://www.instagram.com/p/DgpmB53iNnZ/
+- Likes: 10792
+- Kommentare: 29
 - Shares: nicht verfügbar
 ### Datensatz 4
-- Titel: Round 10 at Cremona was truly special ✨👑
+- Titel: The #ValenciaTest was the first time we’ve seen the riders with their new teams 😎 But who did you think did best last week? 🤔
 
-#ItalianWorldSBK 🇮🇹 #WorldSBK
-- Datum: 2026-12-02T14:18:05.000Z
-- URL: https://www.instagram.com/p/DgcwEeVFwoL/
-- Likes: 4742
-- Kommentare: 7
+#MotoGP
+- Datum: 2026-12-07T12:00:00.000Z
+- URL: https://www.instagram.com/p/DgpVVnHA-QV/
+- Likes: 12794
+- Kommentare: 324
 - Shares: nicht verfügbar
 ### Datensatz 5
-- Titel: Three races. Three wins 🏆 A hat-trick feels different ✨🔥
+- Titel: Ways to beat the heat: @fabiodiggia49 edition 🧊
 
-#ItalianWorldSBK 🇮🇹 #WorldSBK
-- Datum: 2026-12-02T10:34:23.000Z
-- URL: https://www.instagram.com/p/DgcWU5qoOvi/
-- Likes: 3170
-- Kommentare: 4
+#BrazilianGP 🇧🇷 #SeasonRecap #MotoGP
+- Datum: 2026-12-07T10:00:00.000Z
+- URL: https://www.instagram.com/p/DgpKnHzB6ZH/
+- Likes: 31142
+- Kommentare: 49
 - Shares: nicht verfügbar
 ### Datensatz 6
-- Titel: A night to shine at the #MotoGPAwards26! 🌟
+- Titel: Front wheel to shoulder ⚔️ @marcmarquez93 and @fabiodiggia49 were NOT pulling any punches for P3 👊
 
-#WorldWCR
-- Datum: 2026-12-02T10:14:57.000Z
-- URL: https://www.instagram.com/p/DgcUPr8DjfF/
-- Likes: 2008
-- Kommentare: 38
+#BrazilianGP🇧🇷 #SeasonRecap #MotoGP
+- Datum: 2026-12-07T08:09:44.000Z
+- URL: https://www.instagram.com/p/Dgo9uwQAzu3/
+- Likes: 48921
+- Kommentare: 320
 - Shares: nicht verfügbar
 ### Datensatz 7
-- Titel: On the road back ❤️‍🩹 The @hrc_worldsbk rider has undergone surgery in Thailand 💪
+- Titel: THIS battle 🔥😮‍💨
 
-#WorldSBK
-- Datum: 2026-12-01T15:48:01.000Z
-- URL: https://www.instagram.com/p/DgaVhtkoYZH/
-- Likes: 4090
-- Kommentare: 27
+#ThaiGP 🇹🇭 #MotoGP #SeasonRecap
+- Datum: 2026-12-06T17:00:06.000Z
+- URL: https://www.instagram.com/p/DgnVzSQBF3v/
+- Likes: 40676
+- Kommentare: 280
 - Shares: nicht verfügbar
 ### Datensatz 8
-- Titel: Round 9 was pure fireworks 🎆 Let’s rewind and relive all the action! 🔙
+- Titel: About last night at the #FIMAwards 🥇✨
 
-#FrenchWorldSBK 🇫🇷 #WorldSBK
-- Datum: 2026-12-01T11:18:40.000Z
-- URL: https://www.instagram.com/p/DgZ2vlClwpb/
-- Likes: 958
-- Kommentare: 1
+#MotoGP
+- Datum: 2026-12-06T16:04:15.000Z
+- URL: https://www.instagram.com/p/DgnPTxIgZbu/
+- Likes: 46374
+- Kommentare: 86
 - Shares: nicht verfügbar
 ### Datensatz 9
-- Titel: 12 World Supersport titles and a new challenge ahead 🏆 @tenkateracing will bring its Championship-winning experience to the development of the QJMOTOR SRK 800 RC 🔛
+- Titel: @marcmarquez93’s swan song from the inside 🦢🎬🔚
 
-#WorldSBK
-- Datum: 2026-12-01T08:52:21.000Z
-- URL: https://www.instagram.com/p/DgZl9xmoqqU/
-- Likes: 5226
-- Kommentare: 19
+#ValenciaGP 🏁 #MotoGP
+- Datum: 2026-12-06T15:00:06.000Z
+- URL: https://www.instagram.com/p/DgnIGiSB_PG/
+- Likes: 26443
+- Kommentare: 172
 - Shares: nicht verfügbar
 ### Datensatz 10
-- Titel: Two weekends in Ducati red in #MotoGP! ❤️ Sharing a heartfelt thank you 🙌
+- Titel: The best launches of 2026! Buckle up. ✈️
 
-#WorldSBK
-- Datum: 2026-11-30T18:07:09.000Z
-- URL: https://www.instagram.com/p/DgYAscNF-vA/
-- Likes: 1815
-- Kommentare: 0
+#MotoGP @qatarairways
+- Datum: 2026-12-06T14:00:07.000Z
+- URL: https://www.instagram.com/p/DgnBMTTB3X_/
+- Likes: 22315
+- Kommentare: 50
 - Shares: nicht verfügbar
 - Status: 10 öffentliche Beiträge verfügbar.
 
 ## Facebook
 ### Datensatz 1
-- Titel: Valentino Rossi. Marc Marquez. Francesco Bagnaia. Jorge Martin. Some of #MotoGP’s biggest names, and all riders who found themselves on the wrong side of an Alex Rins masterclass! ⚔️
+- Titel: The first Martinator podium since the 2024 #SolidarityGP 🤯 Jorge Martin took full advantage of the Diggia vs Marc scrap 😎
 
-Let's rewatch three of his finest victories 🎥
-- Datum: 2026-12-04T13:10:58.000Z
+#BrazilianGP 🇧🇷 | #SeasonRecap
+- Datum: 2026-12-07T16:01:30.000Z
 - URL: nicht verfügbar
-- Likes: 84
-- Kommentare: 4
-- Shares: nicht verfügbar
-### Datensatz 2
-- Titel: POV: You got a front-row seat to the MotoGP Awards 👀
-
-#MotoGP
-- Datum: 2026-12-04T12:00:25.000Z
-- URL: nicht verfügbar
-- Likes: 246
-- Kommentare: 1
-- Shares: nicht verfügbar
-### Datensatz 3
-- Titel: Time to rest and recharge 💪 Wishing you all the best with your recovery, Jorge Martin Almoguera! 🫶
-
-#MotoGP
-- Datum: 2026-12-04T11:30:10.000Z
-- URL: nicht verfügbar
-- Likes: 2984
-- Kommentare: 56
-- Shares: nicht verfügbar
-### Datensatz 4
-- Titel: Marc Marquez answers fan questions on injuries, marriage, family and life beyond #MotoGP 💍💪
-- Datum: 2026-12-04T11:03:40.000Z
-- URL: nicht verfügbar
-- Likes: 2263
-- Kommentare: 53
-- Shares: nicht verfügbar
-### Datensatz 5
-- Titel: The highs, the lows and the feeling of becoming World Champion! 🫶 @marcmarquez93 looks back on a season to remember 🏆
-
-#MotoGP
-- Datum: 2026-12-04T11:00:22.000Z
-- URL: nicht verfügbar
-- Likes: 671
-- Kommentare: 12
-- Shares: nicht verfügbar
-### Datensatz 6
-- Titel: Tanti auguri, Franco Morbidelli ! 🎂 Join us in wishing him all the best on his birthday! 🤗
-
-#MotoGP
-- Datum: 2026-12-04T06:00:11.000Z
-- URL: nicht verfügbar
-- Likes: 1469
-- Kommentare: 175
-- Shares: nicht verfügbar
-### Datensatz 7
-- Titel: The day Hayden became World Champion at Valencia 🏆⚔️
-
-Enjoy it in full!
-
-#ValenciaGP 🏁
-- Datum: 2026-12-03T17:00:12.000Z
-- URL: nicht verfügbar
-- Likes: 3207
-- Kommentare: 121
-- Shares: nicht verfügbar
-### Datensatz 8
-- Titel: Plenty of outfit changes in the new era 💫🆕
-
-#MotoGP
-- Datum: 2026-12-03T16:56:09.000Z
-- URL: nicht verfügbar
-- Likes: 1178
-- Kommentare: 11
-- Shares: nicht verfügbar
-### Datensatz 9
-- Titel: Facebook-Beitrag
-- Datum: 2026-12-03T15:40:06.000Z
-- URL: nicht verfügbar
-- Likes: 124
+- Likes: 133
 - Kommentare: 0
 - Shares: nicht verfügbar
-### Datensatz 10
-- Titel: Valencia, unfiltered 🔊 Just the way we like it 😏
+### Datensatz 2
+- Titel: Dreams come true when you get to be a #MotoGP Lucky Fan 🤩
+- Datum: 2026-12-07T15:01:14.000Z
+- URL: nicht verfügbar
+- Likes: 158
+- Kommentare: 0
+- Shares: nicht verfügbar
+### Datensatz 3
+- Titel: Beautiful to be back in Brazil 🤩📸
+
+#BrazilianGP 🇧🇷 #SeasonRecap #MotoGP
+- Datum: 2026-12-07T14:00:22.000Z
+- URL: nicht verfügbar
+- Likes: 620
+- Kommentare: 0
+- Shares: nicht verfügbar
+### Datensatz 4
+- Titel: The #ValenciaTest was the first time we've seen the riders with their new teams 😎 But who did you think did best last week? 🤔
 
 #MotoGP
-- Datum: 2026-12-03T14:01:17.000Z
+- Datum: 2026-12-07T12:00:03.000Z
 - URL: nicht verfügbar
-- Likes: 948
-- Kommentare: 17
+- Likes: 688
+- Kommentare: 75
+- Shares: nicht verfügbar
+### Datensatz 5
+- Titel: Ways to beat the heat: Fabio Di Giannantonio edition 🧊
+
+#BrazilianGP 🇧🇷 | #SeasonRecap
+- Datum: 2026-12-07T10:00:48.000Z
+- URL: nicht verfügbar
+- Likes: 4192
+- Kommentare: 8
+- Shares: nicht verfügbar
+### Datensatz 6
+- Titel: Front wheel to shoulder ⚔️ Marc Marquez and Fabio Di Giannantonio were NOT pulling any punches for P3 👊
+
+#BrazilianGP🇧🇷 | #SeasonRecap
+- Datum: 2026-12-07T08:11:04.000Z
+- URL: nicht verfügbar
+- Likes: 4825
+- Kommentare: 57
+- Shares: nicht verfügbar
+### Datensatz 7
+- Titel: Simply ALL IN! 😮‍💨
+
+Pedro Acosta⚔️ Marc Marquez
+
+#ThaiGP 🇹🇭 | #SeasonRecap
+- Datum: 2026-12-06T17:02:08.000Z
+- URL: nicht verfügbar
+- Likes: 10025
+- Kommentare: 161
+- Shares: nicht verfügbar
+### Datensatz 8
+- Titel: About last night at the #FIMAwards 🥇✨
+
+#MotoGP
+- Datum: 2026-12-06T16:04:27.000Z
+- URL: nicht verfügbar
+- Likes: 6438
+- Kommentare: 66
+- Shares: nicht verfügbar
+### Datensatz 9
+- Titel: Time stood still at that bombshell news before FP1⏳
+
+Let's relive Marc Márquez's final weekend in #MotoGP, from his retirement announcement to ending on a high on Sunday 🔚👏
+- Datum: 2026-12-06T15:00:45.000Z
+- URL: nicht verfügbar
+- Likes: 6089
+- Kommentare: 123
+- Shares: nicht verfügbar
+### Datensatz 10
+- Titel: The best launches of 2026! Buckle up. ✈️
+
+#MotoGP @qatarairways
+- Datum: 2026-12-06T14:00:30.000Z
+- URL: nicht verfügbar
+- Likes: 1512
+- Kommentare: 19
 - Shares: nicht verfügbar
 - Status: 10 öffentliche Beiträge verfügbar.
