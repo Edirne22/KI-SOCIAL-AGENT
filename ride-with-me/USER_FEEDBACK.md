@@ -577,3 +577,46 @@ Lass mich das prüfen.
 name: execute_bash
 input: {"command": "curl -sL --max-time 20 -A \"Mozilla/5.0\" https://ridewithme.app/ | sed 's/<[^>]*>//g' | tr -s ' \\n\\t' ' \\n' | head -c 4000", "description": "Öffentliche Website ridewithme.app abrufen und HTML-Tags entfernen"}
 _meta: null
+
+
+## Automatische Analyse
+## 1. App-Zusammenfassung: Ride With Me
+
+Die App **Ride With Me** (ridewithme.app) ist eine spezialisierte Anwendung für Motorradfahrer. Der öffentlich dokumentierte Funktionsumfang im Google Play Store sowie auf der offiziellen Website umfasst im Kern folgende Bereiche:
+
+* **GPS-Tracking & Routenaufzeichnung:** Erfassung gefahrener Strecken inklusive Leistungsdaten (z. B. Distanz, Dauer, Geschwindigkeit).
+* **Routenplanung & Navigation:** Erstellung und Nachfahren von Motorradrouten mit Ausrichtung auf kurvenreiche oder landschaftlich attraktive Abschnitte.
+* **Community & Ausfahrten:** Erstellen von gemeinsamen Ausfahrten, Entdecken von Strecken anderer Nutzer und Teilen eigener Routen in der App.
+* **Statistiken & Garagen-Funktion:** Übersicht über absolvierte Kilometer und genutzte Motorräder.
+
+*Hinweis zur Datenbasis:* Es werden ausschließlich die vom Entwickler offiziell genannten Funktionen berücksichtigt. Nutzerzahlen, App-Bewertungen oder exakte Downloads werden nicht geschätzt oder ergänzt.
+
+---
+
+## 2. Mögliche Nutzerbedürfnisse der Zielgruppe
+
+Die Zielgruppe (deutsch-türkische Motorradfahrer, Touren- und Reisebegeisterte) sucht nach Lösungen für praxisnahe Herausforderungen auf kurzen Tagesausflügen sowie auf Langstrecken.
+
+### Praxisnahe Navigation und Streckenqualität
+Motorradfahrer suchen selten den schnellsten Weg von A nach B, sondern die optisch und fahrerisch beste Strecke. Gefordert sind präzise Angaben zu Kurvenreichtum, Belagsqualität und potenziellen Gefahrenstellen.
+
+### Unkomplizierte Gruppen-Koordination
+Wer in der Gruppe fährt, kennt das Problem von zersplitterten WhatsApp-Gruppen oder verloren gegangenen Mitfahrern. Gefragt ist eine direkte Möglichkeit, Treffpunkte festzulegen, Routen ohne Konvertierungsprobleme zu teilen und den Standort innerhalb der Gruppe bei Bedarf einzusehen.
+
+### Grenzüberschreitende Tourenplanung (Balkan, Südosteuropa, Türkei)
+Für Fernreisende aus dem deutsch-türkischen Raum stehen spezifische Hürden an:
+* Roaming-Kosten außerhalb der EU (z. B. Westbalkan, Türkei).
+* Informationen zu Grenzübergängen, Mautbestimmungen und Straßenzuständen.
+* Lokale Tipps für verlässliche Werkstätten, sichere Stellplätze und bikerfreundliche Übernachtungsmöglichkeiten.
+
+### Dokumentation ohne Aufwand
+Fahrten sollen lückenlos und ohne großen Akkuverbrauch aufgezeichnet werden, um Touren später erneut zu fahren oder im Freundeskreis zu teilen.
+
+---
+
+## 3. Feature-Ideen zur Weiterentwicklung
+
+*Diese Funktionen basieren auf einer Produktanalyse und stellen eigene Vorschläge dar, die bisher nicht zwingend im Bestand der App enthalten sind.*
+
+### Feature-Idee A: „Transit & Transkontinental-Hub“ (Fokus Balkan / Türkei)
+* **Funktion:** Integration von speicherbaren Offline-Regionalkarten speziell für beliebte Transitstrecken (Deutschland–Österreich–Balkan–
