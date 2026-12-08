@@ -198,3 +198,5 @@ Was der Agent aus Fehlern und Erfahrungen gelernt hat.
 - 2026-12-05: Viral-, Funnel- und Experiment-Learning aktualisiert.
 
 - 2026-12-06: Viral-, Funnel- und Experiment-Learning aktualisiert.
+
+- 2026-12-08: Viral-, Funnel- und Experiment-Learning aktualisiert.
