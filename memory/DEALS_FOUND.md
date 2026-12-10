@@ -3852,3 +3852,33 @@ Verifiziertes Angebot: nein
 
 Live-Suche über Apify (öffentliche Google-Treffer):
 Keine Suchtreffer für 'handyvertrag 80GB D1 | Kriterien: max: 13 € | min: 80 GB | Netz: D1 | seit 2026-09-12' gefunden.
+## Suche vom 2026-12-10 21:50
+Anfrage: handyvertrag 80GB D1
+Provider: Gemini-Fallback
+Live-Suche: nein
+Kriterien: max: 13 € | min: 80 GB | Netz: D1 | seit 2026-09-12
+Verifiziertes Angebot: nein
+
+⚠️ Keine Live-Websuche verfügbar. Preise, Codes und Verfügbarkeit bitte selbst prüfen.
+
+Keine Live-Websuche verfügbar.
+
+Hier sind allgemeine, zeitunabhängige Hinweise zur Suche nach einem Mobilfunkvertrag im D1-Netz (Telekom-Netz) mit hohem Datenvolumen:
+
+### 1. Mögliche Händlerarten und Anbieter
+* **Mobilfunkdiscounter / MVNOs:** Marken wie Congstar, Klarmobil, Freenet, HIGH Mobile oder Fraenk nutzen das D1-Netz. Diese Drittanbieter sind in der Regel deutlich günstiger als Direktverträge beim Netzbetreiber selbst.
+* **Freie Vermittler und Reseller:** Fachhändler und Vergleichsportal-Vermittler (z. B. Sparhandy, DeinHandy, LogiTel) bieten häufig Sonderkontingente, Aktionsrabatte oder Cashback auf D1-Tarife an.
+* **Aktionsmarken:** Untermarken oder Aktionsportale (wie Crash-Tarife) bringen in unregelmäßigen Abständen stark reduzierte Datentarife auf den Markt.
+
+### 2. Produktfamilien und Tarifarten
+* **SIM-Only-Tarife:** Verträge ohne enthaltenes Smartphone bieten das beste Preis-Leistungs-Verhältnis, wenn primär ein hohes Datenvolumen gesucht wird.
+* **Laufzeit vs. Flexibilität:** Verträge mit 24 Monaten Mindestvertragslaufzeit weisen rechnerisch meist deutlich niedrigere Monatspreise auf als monatlich kündbare Tarife ("Flex").
+* **Aktionstarife im D-Netz:** Drittanbieter verpacken D1-Leistungen oft in eigenen Tariflinien (z. B. "Green LTE/5G" oder spezielle Allnet-Flats).
+
+### 3. Wichtige Auswahl- und Rechnenkriterien
+* **Effektivpreis berechnen:** Um sehr niedrige Monatspreise bei hohem Datenvolumen zu erreichen, müssen oft Gesamtkosten gegengerechnet werden: *(Monatliche Grundgebühr × 24 + Anschlusspreis − Wechselbonus für Rufnummernmitnahme − Cashback) / 24*.
+* **Geschwindigkeit und 5G:** Tarife von Drittanbietern im D1-Netz sind geschwindigkeitsseitig oft gedrosselt (z. B. auf 25 oder 50 Mbit/s). Für alltägliches Streaming und Surfen reicht dies meist vollkommen aus.
+* **Anschlusspreis-Befreiung:** Viele Anbieter erstatten den Anschlusspreis über eine App-Aktivierung oder Werbeaktionen, was den Durchschnittspreis senkt.
+* **Saisonale Angebote:** Sehr hohe Datenvolumina zu niedrigen Preisen werden häufig im Rahmen von Aktionstagen (z. B. Cyber Week, Black Friday, Sommer- oder Geburtstags-Deals) geschaltet.
+
+Bitte in 10 Minuten erneut versuchen.
