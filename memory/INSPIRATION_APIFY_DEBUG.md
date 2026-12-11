@@ -467,3 +467,15 @@
 - HTTP-Status: 201
 - Verwertete Beiträge: 10
 - Hinweis: Apify ist Hauptquelle; Actor-Limit: maximal 10 Facebook-Beiträge pro Lauf.
+
+## Instagram (2026-12-11 21:32)
+- Actor: apify~instagram-profile-scraper
+- HTTP-Status: 403
+- Verwertete Beiträge: 0
+- Hinweis: Actor lieferte HTTP 403.
+
+## Facebook (2026-12-11 21:32)
+- Actor: khadinakbar~facebook-posts-scraper
+- HTTP-Status: 403
+- Verwertete Beiträge: 0
+- Hinweis: Actor lieferte HTTP 403.

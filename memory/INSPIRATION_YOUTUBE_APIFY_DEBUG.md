@@ -443,3 +443,9 @@
 - HTTP-Status: 201
 - Ergebniszeilen: 10
 - Details: erfolgreich
+## YouTube Apify (2026-12-11 21:32)
+- Actor: trysmartapi~youtube-scraper
+- Operation: search_videos
+- HTTP-Status: 403
+- Ergebniszeilen: 0
+- Details: Actor-Aufruf fehlgeschlagen
