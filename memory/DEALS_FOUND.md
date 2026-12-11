@@ -3882,3 +3882,36 @@ Hier sind allgemeine, zeitunabhängige Hinweise zur Suche nach einem Mobilfunkve
 * **Saisonale Angebote:** Sehr hohe Datenvolumina zu niedrigen Preisen werden häufig im Rahmen von Aktionstagen (z. B. Cyber Week, Black Friday, Sommer- oder Geburtstags-Deals) geschaltet.
 
 Bitte in 10 Minuten erneut versuchen.
+## Suche vom 2026-12-11 22:48
+Anfrage: handyvertrag 80GB D1
+Provider: Gemini-Fallback
+Live-Suche: nein
+Kriterien: max: 13 € | min: 80 GB | Netz: D1 | seit 2026-09-12
+Verifiziertes Angebot: nein
+
+⚠️ Keine Live-Websuche verfügbar. Preise, Codes und Verfügbarkeit bitte selbst prüfen.
+
+Keine Live-Websuche verfügbar.
+
+Hier sind allgemeine und zeitunabhängige Hinweise zur Suche nach einem Mobilfunkvertrag im D1-Netz (Telekom-Netz) mit hohem Datenvolumen:
+
+### 1. Mögliche Händlerarten und Anbieterstrukturen
+* **Direkt beim Netzbetreiber (Telekom):** Bietet Zugang zur maximalen Netzgeschwindigkeit (5G max) und vollem Funktionsumfang. Hohe Datenvolumina zu niedrigen Preisen sind hier meist nur über Zusatzoptionen wie *MagentaEINS* (Kombination mit Festnetz) oder *Partnerkarten* erreichbar.
+* **Tochtergesellschaften / Direktmarken (z. B. Congstar, fraenk):** Nutzen das D1-Netz, sind oft preiswerter und bieten flexible Laufzeiten. Im Gegenzug ist die Bandbreite häufig gedeckelt (z. B. auf 25 oder 50 Mbit/s).
+* **Drittanbieter / Service-Provider (z. B. freenet, Klarmobil):** Vertreiben Verträge im D1-Netz oft im Rahmen von zeitlich begrenzten Aktionen mit Rabattierungen auf die Grundgebühr.
+* **Freie Händler und Vergleichs-Reseller:** Bieten oft Verträge mit Rechnungsrabatten, Einmal-Auszahlungen oder Wechselboni an, was den *effektiven* Monatspreis senkt.
+
+### 2. Relevant Tarif- und Produktfamilien
+* **SIM-Only (Nur Tarif):** Tarife ohne Hardware bieten rechnerisch das beste Verhältnis von Preis zu Datenvolumen.
+* **Junge-Leute- & Studenten-Tarife:** Bieten bei vielen Anbietern bei gleichem Preis signifikant mehr Datenvolumen oder zusätzliche Rabatte.
+* **Flex-Tarife vs. 24-Monats-Verträge:** Monatlich kündbare Tarife bieten hohe Flexibilität. Die rechnerisch günstigsten Angebote für sehr hohe Datenmengen finden sich jedoch meist bei Verträgen mit 24 Monaten Mindestvertragslaufzeit.
+* **Prepaid-Angebote:** Bieten volle Kostenkontrolle, erreichen bei sehr hohen Datenmengen (wie 80 GB) aber selten das Preisniveau von Aktions-Laufzeitverträgen.
+
+### 3. Wichtige Auswahlkriterien
+* **Effektivpreis-Berechnung:** Berücksichtigen Sie neben der monatlichen Grundgebühr auch den Anschaffungspreis/Anschlusspreis, eventuelle Wechselboni (für die Rufnummernmitnahme) sowie Preissteigerungen ab dem 25. Monat.
+* **Geschwindigkeit & 5G:** Prüfen Sie, ob 5G freigeschaltet ist und welche maximale Download-Geschwindigkeit garantiert wird. Für HD-Streaming und alltägliche Nutzung reichen in der Regel 25 bis 50 Mbit/s aus.
+* **VoLTE & Wi-Fi Calling:** Sollten für eine gute Sprachqualität und Erreichbarkeit in Gebäuden im Tarif enthalten sein.
+* **Roaming & EU-Nutzung:** Achten Sie darauf, ob das Datenvolumen im EU-Ausland vollumfänglich nutzbar ist (Fair-Use-Policy beachten).
+* **Datenautomatik:** Stellen Sie sicher, dass keine kostenpflichtige, automatische Nachbuchung von Datenvolumen aktiviert ist bzw. dass sich diese deaktivieren lässt.
+
+Bitte in 10 Minuten erneut versuchen.
