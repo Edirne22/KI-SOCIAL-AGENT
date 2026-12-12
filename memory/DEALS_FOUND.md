@@ -3915,3 +3915,31 @@ Hier sind allgemeine und zeitunabhängige Hinweise zur Suche nach einem Mobilfun
 * **Datenautomatik:** Stellen Sie sicher, dass keine kostenpflichtige, automatische Nachbuchung von Datenvolumen aktiviert ist bzw. dass sich diese deaktivieren lässt.
 
 Bitte in 10 Minuten erneut versuchen.
+## Suche vom 2026-12-12 21:29
+Anfrage: handyvertrag 80GB D1
+Provider: Gemini-Fallback
+Live-Suche: nein
+Kriterien: max: 13 € | min: 80 GB | Netz: D1 | seit 2026-09-12
+Verifiziertes Angebot: nein
+
+⚠️ Keine Live-Websuche verfügbar. Preise, Codes und Verfügbarkeit bitte selbst prüfen.
+
+Keine Live-Websuche verfügbar.
+
+Hier sind allgemeine und zeitunabhängige Hinweise, worauf Sie bei der Suche nach einem Mobilfunkvertrag mit sehr hohem Datenvolumen im D1-Netz (Deutsche Telekom) achten können:
+
+### 1. Händlerarten & Bezugsquellen
+* **Drittanbieter & Discount-Marken (MVNOs):** Die Originaltarife der Telekom liegen preislich meist im höheren Segment. Sehr viel Datenvolumen zu günstigen Preisen im D1-Netz findet man eher bei Partnermarken und Drittanbietern (wie z. B. *congstar*, *fraenk*, *klarmobil*, *freenet* oder *HIGH Mobile*).
+* **Vergleichs- und Deal-Portale:** Über freie Händler und Vergleichsportal-Aktionen werden Verträge oft mit Einmalboni, Auszahlungen oder Wechselboni angeboten. Dadurch lässt sich der sogenannte *Effektivpreis* pro Monat drastisch senken.
+* **Hardware-Bundles (Effektivpreis-Modell):** Manchmal wird ein hohes Datenvolumen rechnerisch nur dann sehr günstig, wenn ein Vertrag zusammen mit einem Smartphone abgeschlossen wird und das Gerät separat weiterverkauft wird.
+
+### 2. Produktfamilien & Tarifarten
+* **24-Monats-Verträge vs. Flex-Tarife:** Die besten Rabatte und Sonderkontingente (z. B. Datenvolumen-Verdopplungen) gewähren Anbieter meist bei Verträgen mit 24 Monaten Mindestlaufzeit. Monatlich kündbare Tarife bieten Flexibilität, sind beim reinen Preis-Leistungs-Verhältnis aber oft etwas teurer.
+* **Junge-Leute- & Kombi-Vorteile:** Sollten Sie unter einer bestimmten Altersgrenze liegen (oft unter 28 Jahre) oder bereits einen Festnetzanschluss des Netzbetreibers nutzen, bieten viele Anbieter Zusatzvolumen oder Rabatte an.
+* **Temporäre Aktions-Tarife:** Achten Sie auf Aktionszeiträume, in denen reguläre Tarife ohne Aufpreis mit vervielfachtem Datenvolumen ausgestattet werden.
+
+### 3. Wichtige Auswahlkriterien
+* **Gesamtkostenrechnung (Effektivpreis):** Rechnen Sie alle Kosten (Grundgebühr, Anschlussgebühr) zusammen und ziehen Sie Gutschriften (z. B. Bonus für Rufnummernmitnahme oder Cashbacks) ab, um den tatsächlichen monatlichen Durchschnittspreis zu ermitteln.
+* **Geschwindigkeit & 5G-Freischaltung:** Im D1-Netz weichen
+
+Bitte in 10 Minuten erneut versuchen.
