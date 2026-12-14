@@ -1,6 +1,6 @@
 # Learned Rules
 
-**Aktualisiert:** 2026-12-13 07:04 UTC
+**Aktualisiert:** 2026-12-14 07:12 UTC
 
 Nur Regeln mit klarer Evidenz werden hier eingespeist. Performance-Korrelationen bleiben als Hypothese markiert.
 
