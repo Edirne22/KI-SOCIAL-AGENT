@@ -1,6 +1,6 @@
 # Conversion-Funnel
 
-Stand: 2026-12-13 06:40
+Stand: 2026-12-14 06:51
 
 ## Letzte 7 Tage
 
