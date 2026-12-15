@@ -1,6 +1,6 @@
 # Finanzplan
 
-Stand: 2026-12-07
+Stand: 2026-12-15
 
 ## Investierbar
 - 20000 € bei Chase
@@ -18,4 +18,4 @@ Stand: 2026-12-07
 - Cash 5.000 € wird NICHT getrackt.
 
 ## Nächste Prüfung
-- 2026-12-14T20:27:25+00:00
+- 2026-12-22T03:06:42+00:00

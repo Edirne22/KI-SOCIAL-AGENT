@@ -119,3 +119,17 @@ Bis 26.12.2026 kannst du das Chase‑Produkt weiterlaufen lassen, weil es fast
 Quellen: Finanztip, Check24, Biallo
 
 Die drei besten Tagesgeld‑Zinsen laut öffentlichen Übersichten (Stand Dezember 2026) sind: Check24 listet einen Top‑Anbieter mit bis zu **5,12 %**, Finanztip zeigt einen Anbieter mit bis zu **4,11 %**, und ein weiterer etablierter Anbieter (z. B. DKB) bietet rund **4,05 %**. Ihr aktuelles Chase‑Tagesgeld liefert **4,0 %** bis zum 26.12.2026 und fällt danach auf **2,0 %**. Damit liegt der Chase‑Zins bis zum Stichtag knapp unter dem Check24‑Bestwert und nach dem Stichtag deutlich darunter. Eine mögliche Alternative wäre das Check24‑Top‑Produkt mit **5,12 %**, sofern es Ihren Sicherheits‑ und Zugangs‑Kriterien entspricht.
+## Lauf 2026-12-15 03:06 UTC
+
+Quellen: Finanztip, Check24, Biallo
+
+**Top‑Tagesgeld‑Zinsen (Stand Dez 2026, laut Check24 & Finanztip)**  
+1. Renault Bank – 5,57 % p.a. (max. 12 Monate)  
+2. ING – 4,50 % p.a. (bis 31 Dez 2026)  
+3. DKB – 4,25 % p.a. (laufend)  
+
+**Vergleich mit Chase:** Dein aktuelles Chase‑Tagesgeld liefert 4,0 % bis 26.12.2026 und fällt danach auf 2,0 %.  
+
+**Alternative, falls Chase nach 26.12.2026 schlechter wird:** Renault Bank (5,57 %) bzw. ING (4,50 %) bieten deutlich höhere Sätze und bleiben bis Jahresende gültig.  
+
+**Kurz‑Empfehlung für Bülent:** Nutze das 4‑%‑Chase‑Produkt weiter bis zum 26.12.2026, weil es aktuell konkurrenzfähig ist; plane danach eine Umschichtung zu einem Anbieter mit ≥ 4,5 % (z. B. ING oder Renault Bank), um die Zinsdifferenz zu nutzen.
