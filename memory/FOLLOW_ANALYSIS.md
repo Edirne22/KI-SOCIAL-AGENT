@@ -1,21 +1,18 @@
 # Follow-Analyse
-Stand: 2026-12-15 00:47
+Stand: 2026-12-16 02:43
 
 ## Zusammenfassung
-- Analysierte Accounts: 8
+- Analysierte Accounts: 5
 - Erfolgreich: 0
-- Nicht analysierbar: 8
+- Nicht analysierbar: 5
 - Hinweis: Top-Posts stammen aus einer aktuellen, begrenzten öffentlichen Stichprobe.
 
 ## Verify-Ergebnisse
-- @turkbirler → ⚠️ @turkbirler | – | Bright Data HTTP 401
-- @trr_2010_ → ⚠️ @trr_2010_ | – | Bright Data HTTP 401
-- @motoetkinlik → ⚠️ @motoetkinlik | – | Bright Data HTTP 401
-- @dominoracing → ⚠️ @dominoracing | – | Bright Data HTTP 401
-- @toprakrazgatlioglu7 → ⚠️ @toprakrazgatlioglu7 | – | Bright Data HTTP 401
-- @denizoncu → ⚠️ @denizoncu | – | Bright Data HTTP 401
-- @canoncu → ⚠️ @canoncu | – | Bright Data HTTP 401
-- @kenansofuoglu → ⚠️ @kenansofuoglu | – | Bright Data HTTP 401
+- @motogp → ⚠️ @motogp | – | Bright Data HTTP 401
+- @worldsbk → ⚠️ @worldsbk | – | Bright Data HTTP 401
+- @pramacracing → ⚠️ @pramacracing | – | Bright Data HTTP 401
+- @f1 → ⚠️ @f1 | – | Bright Data HTTP 401
+- @turkiye.motogp → ⚠️ @turkiye.motogp | – | Bright Data HTTP 401
 
 ## Account-Ergebnisse
 
