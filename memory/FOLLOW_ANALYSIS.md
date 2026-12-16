@@ -1,5 +1,5 @@
 # Follow-Analyse
-Stand: 2026-12-16 02:43
+Stand: 2026-12-16 17:27
 
 ## Zusammenfassung
 - Analysierte Accounts: 5

@@ -1,5 +1,5 @@
 # Follow-Verify
-Stand: 2026-12-16 02:43
+Stand: 2026-12-16 17:27
 
 - @motogp → ⚠️ @motogp | – | Bright Data HTTP 401
 - @worldsbk → ⚠️ @worldsbk | – | Bright Data HTTP 401
