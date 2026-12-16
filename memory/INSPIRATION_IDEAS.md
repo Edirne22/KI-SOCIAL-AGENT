@@ -1,5 +1,5 @@
 # Inspiration-Ideen
-Stand: 2026-12-14 21:47
+Stand: 2026-12-16 15:43
 
 ## Datenstatus
 - Konkrete öffentliche Datensätze: 30
@@ -17,121 +17,121 @@ Gemini nicht verfügbar – Rohdaten der wichtigsten Beiträge folgen.
 ## Rohdaten
 ### Datensatz 1
 - Plattform: YouTube Apify
-- Titel: Tomorrowland ความสำเร็จร่วมกัน  เม็ดเงินกระจายสู่ประชาชน!  | Highlight เปิดโต๊ะข่าว
-- Datum: 2026-12-14T09:00:33Z
-- URL: https://www.youtube.com/watch?v=aVB7XfavK_8
-- Engagement: 5565
+- Titel: Prestasi veda ega
+- Datum: 2026-12-15T09:05:11Z
+- URL: https://www.youtube.com/watch?v=wYMxdt60BuM
+- Engagement: 31705
 ### Datensatz 2
-- Plattform: Apify
-- Titel: From the #WorldSPB title to the VR46 Ranch! 🏆🔥 @xaviartigas43 sharing the track with @valeyellow46 🏁
-- Datum: 2026-12-12T18:38:05.000Z
-- URL: https://www.instagram.com/p/Dg29wT9oR5u/
-- Engagement: 4110
+- Plattform: YouTube Apify
+- Titel: Moto3 Highglight jerez - Pertarungan sengit sampai lap akhir‼️🇮🇩🔥
+- Datum: 2026-12-15T23:30:25Z
+- URL: https://www.youtube.com/watch?v=IAoimlqYdhA
+- Engagement: 15597
 ### Datensatz 3
 - Plattform: YouTube Apify
-- Titel: 🏍️ Insane 1:12 Scale MotoGP Turbo Build Start-Up
-- Datum: 2026-12-14T11:22:23Z
-- URL: https://www.youtube.com/watch?v=1Zu1b1aUDMs
-- Engagement: 3932
+- Titel: When Copying Your Teacher Goes WRONG! 😂🏍️ #MotoGP#MotoGP #ValentinoRossi #VR46 #MotoGPHighlights
+- Datum: 2026-12-16T09:26:10Z
+- URL: https://www.youtube.com/watch?v=QpTOVkQ6e5o
+- Engagement: 13819
 ### Datensatz 4
-- Plattform: Apify
-- Titel: Hat-trick, first double rostrum finish and a lot of maiden podiums 🍿 Phillip Island delivered a season opener of breakthroughs ‘Down Under’! 💥 Relive it on YouTube ⏮️
-- Datum: 2026-12-14T09:22:10.000Z
-- URL: https://www.instagram.com/p/Dg7HHA2oT4S/
-- Engagement: 3747
+- Plattform: YouTube Apify
+- Titel: Marc Marquez final lap 🥺#motogp #motorsport #racing #marcmarquez #bikes
+- Datum: 2026-12-15T12:30:03Z
+- URL: https://www.youtube.com/watch?v=h2frJHswdO4
+- Engagement: 9391
 ### Datensatz 5
-- Plattform: Apify
-- Titel: The overtake that secured the Superpole Race podium 🚀
-- Datum: 2026-12-13T13:00:54.000Z
-- URL: https://www.instagram.com/p/Dg475o2hmeV/
-- Engagement: 3358
+- Plattform: YouTube Apify
+- Titel: ₹4 Lakh का सूट 😲|#shorts #shortsfeed #rider #suit #viral #ytshorts #trending #birdtrend
+- Datum: 2026-12-15T11:01:49Z
+- URL: https://www.youtube.com/watch?v=J5BBcKYkpJc
+- Engagement: 5275
 ### Datensatz 6
 - Plattform: Apify
-- Titel: 2026 #RidersReview: @ratomatty13
-- Datum: 2026-12-13T17:49:44.000Z
-- URL: https://www.instagram.com/p/Dg5dArcowDP/
-- Engagement: 1339
+- Titel: BIRTHDAY TIME! 🥳🎂 Happy 28th birthday to @somkiatchantra ❤️ Join us in wishing the Thai star a fantastic day 🙌
+- Datum: 2026-12-15T08:28:01.000Z
+- URL: https://www.instagram.com/p/Dg9mTv4IVgX/
+- Engagement: 3203
 ### Datensatz 7
 - Plattform: Apify
-- Titel: Tech problems ❌ Relive the Superpole Race at Phillip Island from an exclusive POV 🎥
-- Datum: 2026-12-13T15:00:48.000Z
-- URL: https://www.instagram.com/p/Dg5JoOAsMTA/
-- Engagement: 1274
+- Titel: DOUBLE THE WINS, DOUBLE THE HISTORY! 🇨🇳 ZXMOTO and @valentin_debise made history in Round 2 with a double WorldSSP victory 🏆 🏆
+- Datum: 2026-12-15T15:42:54.000Z
+- URL: https://www.instagram.com/p/Dg-X8OKI1w2/
+- Engagement: 2955
 ### Datensatz 8
-- Plattform: YouTube Apify
-- Titel: Marc Marquez Kunci Gelar Juara Dunia MotoGP 2026
-- Datum: 2026-12-14T09:34:53Z
-- URL: https://www.youtube.com/watch?v=DPbIfpO2BQQ
-- Engagement: 1152
-### Datensatz 9
-- Plattform: Apify
-- Titel: Maiden #WorldSBK podium locked in 🔐🥈
-- Datum: 2026-12-12T13:01:37.000Z
-- URL: https://www.instagram.com/p/Dg2XHDbgOqa/
-- Engagement: 1128
-### Datensatz 10
-- Plattform: YouTube Apify
-- Titel: Thank you - 2026 highlights
-- Datum: 2026-12-14T14:18:37Z
-- URL: https://www.youtube.com/watch?v=JW-C-4cdmOY
-- Engagement: 995
-### Datensatz 11
 - Plattform: Apify
 - Titel: 2026 #RidersReview: @somkiatchantra
 - Datum: 2026-12-14T17:20:36.000Z
 - URL: https://www.instagram.com/p/Dg7-fRdIGlv/
-- Engagement: 864
-### Datensatz 12
+- Engagement: 2213
+### Datensatz 9
 - Plattform: Apify
-- Titel: HISTORY MAKER! 🏆 In Australia, @nicolo_bulega11 made history as the most successful Italian rider in #WorldSBK 🇮🇹 Go behind the scenes in the Unfiltered episode on YouTube 🎬
-- Datum: 2026-12-14T11:19:56.000Z
-- URL: https://www.instagram.com/p/Dg7VGIXoBlO/
-- Engagement: 862
-### Datensatz 13
+- Titel: INSIDE THE ACTION! 🎥🍿 Get a behind-the-scenes look at @88migueloliveira’s home podium moments in the Unfiltered video from Portimao! 🇵🇹🏆
+- Datum: 2026-12-15T10:57:41.000Z
+- URL: https://www.instagram.com/p/Dg93ZpNoac-/
+- Engagement: 1984
+### Datensatz 10
 - Plattform: Apify
-- Titel: No risk, no reward! 😉🔥Take a look at the key moments that made Race 1 at Phillip Island one to remember with UNFILTERED! ✨
-- Datum: 2026-12-12T15:00:49.000Z
-- URL: https://www.instagram.com/p/Dg2k1KqMxW1/
-- Engagement: 846
-### Datensatz 14
+- Titel: Every angle tells a story! 📸  Relive the best moments from the Superpole Race at Portimao! 🔥🇵🇹
+- Datum: 2026-12-16T10:55:22.000Z
+- URL: https://www.instagram.com/p/DhAb_9uF-Px/
+- Engagement: 1829
+### Datensatz 11
 - Plattform: Apify
 - Titel: NOW ON YOUTUBE! 🎬 The first episode of @jonathan_rea’s documentary is now available to watch 🍿 Discover how his #WorldSBK journey began 🚥
 - Datum: 2026-12-14T15:32:51.000Z
 - URL: https://www.instagram.com/p/Dg7xxmmIxl2/
-- Engagement: 758
+- Engagement: 1794
+### Datensatz 12
+- Plattform: YouTube Apify
+- Titel: Highlight Veda Ega Pratama: Moto3 GP Catalunya #moto3 #vedaegapratama
+- Datum: 2026-12-15T09:11:24Z
+- URL: https://www.youtube.com/watch?v=G9UZzC3cA24
+- Engagement: 1247
+### Datensatz 13
+- Plattform: YouTube Apify
+- Titel: Moto GP The Most Dangerous Race Moments! 😱🔥 | High-Speed Racing Action
+- Datum: 2026-12-15T10:30:18Z
+- URL: https://www.youtube.com/watch?v=lCb9i4eDNR4
+- Engagement: 1233
+### Datensatz 14
+- Plattform: Apify
+- Titel: 2026 #RidersReview: @jakedixonracing
+- Datum: 2026-12-15T16:23:31.000Z
+- URL: https://www.instagram.com/p/Dg-cvU7om1k/
+- Engagement: 1155
 ### Datensatz 15
 - Plattform: YouTube Apify
-- Titel: Aprilia MotoGP Racing highlights #aprilia #motogp #racing #viral #shorts #trending #foryou
-- Datum: 2026-12-14T09:09:31Z
-- URL: https://www.youtube.com/watch?v=U3SiBm1TwTs
-- Engagement: 135
+- Titel: Moto GP The Most Dangerous Race Moments! 😱🔥 | High-Speed Racing Action #shorts
+- Datum: 2026-12-15T10:30:21Z
+- URL: https://www.youtube.com/watch?v=jo0h0KjM4R8
+- Engagement: 1093
 ### Datensatz 16
-- Plattform: YouTube Apify
-- Titel: Motogp Highlight - Sachsenring 2008: The Static But Intense Fight Up Front!
-- Datum: 2026-12-14T20:30:06Z
-- URL: https://www.youtube.com/watch?v=PjFuSw7jIk8
-- Engagement: 69
+- Plattform: Apify
+- Titel: A season worth celebrating for Ducati! ⭐️🏆 Looking back on an unforgettable year! 🔙
+- Datum: 2026-12-16T09:14:55.000Z
+- URL: https://www.instagram.com/p/DhAQK8doFIr/
+- Engagement: 955
 ### Datensatz 17
-- Plattform: YouTube Apify
-- Titel: Top 5 CRAZIEST Saves in MotoGP History! 😱  #motogp #lifeisbutadream #automobile #stunt
-- Datum: 2026-12-14T13:29:43Z
-- URL: https://www.youtube.com/watch?v=ATaFxDGUFTk
-- Engagement: 12
+- Plattform: Apify
+- Titel: Time to spill the honeymoon tea! 💍🌴 Hear from @garrettgerloff in our Portimao’s UNFILTERED episode 👀
+- Datum: 2026-12-16T13:01:18.000Z
+- URL: https://www.instagram.com/p/DhAqWRYGRTe/
+- Engagement: 786
 ### Datensatz 18
 - Plattform: YouTube Apify
-- Titel: MotoGP™25 2026 Racing gameplay #motogp #highlights #gameplay
-- Datum: 2026-12-14T06:29:14Z
-- URL: https://www.youtube.com/watch?v=F9irow9aNgo
-- Engagement: 8
+- Titel: FB63 🆚️ MM93❗️2X Jerez Duel❗️Marc Loses❗️Kehebatan Bagnaia. #highlights #motogp #fighting
+- Datum: 2026-12-16T09:59:11Z
+- URL: https://www.youtube.com/watch?v=t6eA27fqAok
+- Engagement: 775
 ### Datensatz 19
-- Plattform: YouTube Apify
-- Titel: MotoGP Racing highlights #motogp #viral
-- Datum: 2026-12-14T06:30:11Z
-- URL: https://www.youtube.com/watch?v=rUrj5vlJcUo
-- Engagement: 7
+- Plattform: Apify
+- Titel: A flying start in front of his home crowd! 🚀🇵🇹 @88migueloliveira launched himself into P2! 🔥
+- Datum: 2026-12-16T15:01:04.000Z
+- URL: https://www.instagram.com/p/DhA4FDNDKrG/
+- Engagement: 264
 ### Datensatz 20
 - Plattform: YouTube Apify
-- Titel: MotoGP Racing highlights 2026 #motogp #highlights
-- Datum: 2026-12-14T06:27:03Z
-- URL: https://www.youtube.com/watch?v=zrGChMxoO3k
-- Engagement: 1
+- Titel: #automobile #motogp #followme #sunntdeolaction #highlights
+- Datum: 2026-12-15T11:25:05Z
+- URL: https://www.youtube.com/watch?v=cFn03cXKGvw
+- Engagement: 3
