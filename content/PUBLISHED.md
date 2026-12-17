@@ -1784,7 +1784,7 @@ Medienstatus: QUELLE_BESTÄTIGT
 Bild: assets/images/2026-12/2026-12-03-racing-editorial-2026-12-03-1-moto2-portekiz-gp-fo-01.jpg
 
 ## Facebook
-Status: FREIGEGEBEN
+Status: VERWORFEN
 Publication-Claim: IN_BEARBEITUNG 47284023618-1
 Freigabe: Telegram Racing
 Racing-Batch-ID: racing-2026-12-03-daily
@@ -1808,7 +1808,7 @@ Bild: assets/images/2026-12/2026-12-03-racing-editorial-2026-12-03-1-moto2-porte
 Link-Preview: offiziell
 
 ## Facebook
-Status: FREIGEGEBEN
+Status: VERWORFEN
 Publication-Claim: IN_BEARBEITUNG 47367343773-1
 Freigabe: Telegram Racing
 Racing-Batch-ID: racing-2026-12-03-daily
@@ -1829,7 +1829,7 @@ Quelle: https://trf1.net/motor-sporlari/motogp/bezzecchi-bagnaianin-apriliadaki-
 Link-Preview: offiziell
 
 ## Facebook
-Status: FREIGEGEBEN
+Status: VERWORFEN
 Publication-Claim: IN_BEARBEITUNG 47440871914-1
 Freigabe: Telegram Racing
 Racing-Batch-ID: racing-2026-12-03-daily
@@ -1852,7 +1852,7 @@ Quelle: https://trf1.net/motor-sporlari/supersport/ten-kate-racing-2027de-qj-mot
 Link-Preview: offiziell
 
 ## Facebook
-Status: FREIGEGEBEN
+Status: VERWORFEN
 Publication-Claim: IN_BEARBEITUNG 47534923332-1
 Freigabe: Telegram Racing
 Racing-Batch-ID: racing-2026-12-03-daily
@@ -1896,7 +1896,7 @@ Medienstatus: QUELLE_BESTÄTIGT
 Bild: assets/images/2026-12/2026-12-03-racing-editorial-2026-12-03-5-toprak-razgatlioglu-01.jpg
 
 ## Facebook
-Status: FREIGEGEBEN
+Status: VERWORFEN
 Publication-Claim: IN_BEARBEITUNG 47576240887-1
 Freigabe: Telegram Racing
 Racing-Batch-ID: racing-2026-12-03-daily
@@ -1942,7 +1942,7 @@ Medienstatus: QUELLE_BESTÄTIGT
 Bild: assets/images/2026-12/2026-12-04-turkish-human-2-can-oncu-01.jpg
 
 ## Facebook
-Status: FREIGEGEBEN
+Status: VERWORFEN
 Freigabe: Telegram Racing
 Racing-Batch-ID: racing-2026-12-03-daily-TR-HUMAN
 Telegram-Update-ID: 279362081
@@ -1985,7 +1985,7 @@ Medienstatus: QUELLE_BESTÄTIGT
 Bild: assets/images/2026-12/2026-12-04-turkish-human-5-can-oncu-01.jpg
 
 ## Facebook
-Status: FREIGEGEBEN
+Status: VERWORFEN
 Freigabe: Telegram Racing
 Racing-Batch-ID: racing-2026-12-03-daily-TR-HUMAN
 Telegram-Update-ID: 279362082
@@ -2027,7 +2027,7 @@ Medienstatus: QUELLE_BESTÄTIGT
 Bild: assets/images/2026-12/2026-12-04-turkish-human-1-can-oncu-01.jpg
 
 ## Facebook
-Status: FREIGEGEBEN
+Status: VERWORFEN
 Freigabe: Telegram Racing
 Racing-Batch-ID: racing-2026-12-03-daily-TR-HUMAN
 Telegram-Update-ID: 279362083
