@@ -1448,3 +1448,27 @@ Noch keine API-Aufrufe protokolliert.
 - Fehler: HTTP 401
 - Body-Länge: 13 Zeichen
 - Antwort (max. 500 Zeichen): Token expired
+
+## Diagnose TikTok (2026-12-18 11:52)
+- Endpoint: https://api.brightdata.com/datasets/v3/scrape?dataset_id=gd_m7n5ixlw1gc4no56kx&notify=false&include_errors=true
+- HTTP-Status: 401
+- Records: 0
+- Fehler: HTTP 401
+- Body-Länge: 13 Zeichen
+- Antwort (max. 500 Zeichen): Token expired
+
+## Diagnose X (2026-12-18 11:52)
+- Endpoint: https://api.brightdata.com/datasets/v3/scrape?dataset_id=gd_lwxkxvnf1cynvib9co&notify=false&include_errors=true&type=discover_new&discover_by=profile_url
+- HTTP-Status: 401
+- Records: 0
+- Fehler: HTTP 401
+- Body-Länge: 13 Zeichen
+- Antwort (max. 500 Zeichen): Token expired
+
+## Diagnose YouTube (2026-12-18 11:52)
+- Endpoint: https://api.brightdata.com/datasets/v3/scrape?dataset_id=gd_lk56epmy2i5g7lzu0k&notify=false&include_errors=true&type=discover_new&discover_by=keyword
+- HTTP-Status: 401
+- Records: 0
+- Fehler: HTTP 401
+- Body-Länge: 13 Zeichen
+- Antwort (max. 500 Zeichen): Token expired
