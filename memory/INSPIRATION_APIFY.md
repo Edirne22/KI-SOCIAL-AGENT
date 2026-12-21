@@ -5,197 +5,190 @@
 
 ## Instagram
 ### Datensatz 1
-- Titel: It’s wet! 🌨️ Dive into the action-packed Race 1 at Assen with our UNFILTERED episode 👀🔥
+- Titel: Gesturing while crashing is just another one of those #MotoGP things 🤌
 
-#DutchWorldSBK 🇳🇱 #WorldSBK #2026SeasonReview
-- Datum: 2026-12-18T10:01:39.000Z
-- URL: https://www.instagram.com/p/DhFfZL7GXK2/
-- Likes: 163
-- Kommentare: 0
+#SanMarinoGP 🇸🇲 #SeasonRecap
+- Datum: 2026-12-21T11:00:00.000Z
+- URL: https://www.instagram.com/p/DhNUiU4h9XT/
+- Likes: 20137
+- Kommentare: 32
 - Shares: nicht verfügbar
 ### Datensatz 2
-- Titel: Drama, battles and plenty of action in Race 1! 💥 📸
+- Titel: The Doctor approved @fabiodiggia49’s performance 🩺 👍
 
-#DutchWorldSBK 🇳🇱 #WorldSBK #2026SeasonReview
-- Datum: 2026-12-18T09:05:26.000Z
-- URL: https://www.instagram.com/p/DhFZAmdGkFA/
-- Likes: 446
-- Kommentare: 1
+#SanMarinoGP 🇸🇲 #SeasonRecap #MotoGP
+- Datum: 2026-12-21T09:00:00.000Z
+- URL: https://www.instagram.com/p/DhNG1pdh3Sf/
+- Likes: 11594
+- Kommentare: 75
 - Shares: nicht verfügbar
 ### Datensatz 3
-- Titel: Who doesn’t love a good taxi moment? 🚕😅
+- Titel: History is being made in 2027!
 
-#PortugueseWorldSBK 🇵🇹 #WorldSBK #2026SeasonReview
-- Datum: 2026-12-17T16:01:33.000Z
-- URL: https://www.instagram.com/p/DhDjysknJjA/
-- Likes: 3979
-- Kommentare: 13
+#MotoGP #redbullgrandprixofaustralia #adelaidemotogp #adelaide #adelaidestreetcircuit
+- Datum: 2026-12-21T06:30:29.000Z
+- URL: https://www.instagram.com/p/DhM1Ip7x2K2/
+- Likes: 2902
+- Kommentare: 20
 - Shares: nicht verfügbar
 ### Datensatz 4
-- Titel: Take us back to Portimao 💫🔙
-
-#PortugueseWorldSBK 🇵🇹 #WorldSBK #2026SeasonReview
-- Datum: 2026-12-17T14:41:47.000Z
-- URL: https://www.instagram.com/p/DhDatJsGs2U/
-- Likes: 1099
-- Kommentare: 3
+- Titel: The #MotoGP winter break is always too looooong 😒🫶
+- Datum: 2026-12-20T13:00:00.000Z
+- URL: https://www.instagram.com/p/DhK9ivkiNuW/
+- Likes: 15570
+- Kommentare: 63
 - Shares: nicht verfügbar
 ### Datensatz 5
-- Titel: That’s how a historic winner’s celebration looks like 🎊✨
+- Titel: Camp Nou chronicles ✨🏆⚽️
 
-#PortugueseWorldSBK 🇵🇹 #WorldSBK #2026SeasonReview
-- Datum: 2026-12-17T14:01:11.000Z
-- URL: https://www.instagram.com/p/DhDWA_eATTS/
-- Likes: 603
-- Kommentare: 8
+#MotoGP #MarcMarquez
+- Datum: 2026-12-20T09:58:10.000Z
+- URL: https://www.instagram.com/p/DhKooiriP73/
+- Likes: 105160
+- Kommentare: 310
 - Shares: nicht verfügbar
 ### Datensatz 6
-- Titel: Two pioneers, one proud nation! 🇹🇭✨ Discover their journeys to the world stage on WorldSBK.com! 👀
+- Titel: A clear example of why #MotoGP is the most exciting sport on earth 🤯
 
-#WorldWCR #WorldSBK
-- Datum: 2026-12-17T11:40:27.000Z
-- URL: https://www.instagram.com/p/DhDF52HI6s1/
-- Likes: 869
-- Kommentare: 1
+#AragonGP 🏁 #SeasonRecap
+- Datum: 2026-12-20T09:00:00.000Z
+- URL: https://www.instagram.com/p/DhKh_o1h_D6/
+- Likes: 131211
+- Kommentare: 521
 - Shares: nicht verfügbar
 ### Datensatz 7
-- Titel: Months have passed and we’re still in awe of that incredible crowd 🫶✨
+- Titel: There was a lot going on for the riders this week, especially due to @valeyellow46’s 100 dei Campioni 👊✊
 
-#PortugueseWorldSBK 🇵🇹 #WorldSBK #2026SeasonReview
-- Datum: 2026-12-17T10:00:52.000Z
-- URL: https://www.instagram.com/p/DhC6gHFCnU1/
-- Likes: 1838
-- Kommentare: 6
+#MotoGP
+- Datum: 2026-12-20T08:00:00.000Z
+- URL: https://www.instagram.com/p/DhKbM4jiCeY/
+- Likes: 41905
+- Kommentare: 167
 - Shares: nicht verfügbar
 ### Datensatz 8
-- Titel: A year of new beginnings! 😍🔧 @jonathan_rea is loving life as a test rider! 🏁🔥
+- Titel: ✨
+Step in style.
 
-#WorldSBK
-- Datum: 2026-12-17T08:53:45.000Z
-- URL: https://www.instagram.com/p/DhCy2cUo1po/
-- Likes: 1563
-- Kommentare: 9
+❤️💙
+@fcbarcelona 
+
+#ForzaDucati
+- Datum: 2026-12-19T21:25:54.000Z
+- URL: https://www.instagram.com/p/DhJSi0VnlbH/
+- Likes: 241847
+- Kommentare: 978
 - Shares: nicht verfügbar
 ### Datensatz 9
-- Titel: 2026 #RidersReview: Stefano Manzi
-Points: 4️⃣6️⃣
-Final position: 1️⃣8️⃣th
-Best finish: 1️⃣0️⃣th
+- Titel: This start had EVERYTHING 🔥
 
-#2026SeasonReview
-- Datum: 2026-12-16T17:31:52.000Z
-- URL: https://www.instagram.com/p/DhBJXdDoy9D/
-- Likes: 794
-- Kommentare: 2
+#AragonGP 🏁 #SeasonRecap #MotoGP
+- Datum: 2026-12-19T14:00:00.000Z
+- URL: https://www.instagram.com/p/DhIfkSJBp_U/
+- Likes: 20174
+- Kommentare: 43
 - Shares: nicht verfügbar
 ### Datensatz 10
-- Titel: A flying start in front of his home crowd! 🚀🇵🇹 @88migueloliveira launched himself into P2! 🔥
+- Titel: Aragon delivered from start to finish 🔥
 
-#PortugueseWorldSBK 🇵🇹 #WorldSBK #2026SeasonReview
-- Datum: 2026-12-16T15:01:04.000Z
-- URL: https://www.instagram.com/p/DhA4FDNDKrG/
-- Likes: 1826
-- Kommentare: 9
+#AragonGP🏁 #SeasonRecap #MotoGP
+- Datum: 2026-12-19T12:00:03.000Z
+- URL: https://www.instagram.com/p/DhIR0AJiP3H/
+- Likes: 56206
+- Kommentare: 83
 - Shares: nicht verfügbar
 - Status: 10 öffentliche Beiträge verfügbar.
 
 ## Facebook
 ### Datensatz 1
-- Titel: Silverstone scenes we haven’t forgotten 😮‍💨
+- Titel: Gesturing while crashing is just another one of those #MotoGP things 🤌
 
-#BritishGP🇬🇧 #SeasonRecap #MotoGP
-- Datum: 2026-12-18T09:00:11.000Z
+#SanMarinoGP 🇸🇲 #SeasonRecap
+- Datum: 2026-12-21T11:00:54.000Z
 - URL: nicht verfügbar
-- Likes: 347
-- Kommentare: 0
+- Likes: 1022
+- Kommentare: 10
 - Shares: nicht verfügbar
 ### Datensatz 2
-- Titel: Wondering what gift to get these holidays?  🤔
+- Titel: Ending 2026 with the Riders' World Championship 🔴
 
-Have a look here for some perfect presents 🎁 👉 https://motogp.io/4jKPhbZ
-
-#MotoGP
-- Datum: 2026-12-18T08:32:40.000Z
-- URL: nicht verfügbar
-- Likes: 65
-- Kommentare: 0
-- Shares: nicht verfügbar
-### Datensatz 3
-- Titel: Martinator was BACK 🦾
-
-Jorge Martin returned to the top step of the podium and fought for the title for the first time since 2024 🔥
+Davide Tardozzi is very proud of Ducati's season 👏
 
 #MotoGP | #SeasonRecap
-- Datum: 2026-12-18T07:00:20.000Z
+- Datum: 2026-12-21T10:45:07.000Z
 - URL: nicht verfügbar
-- Likes: 566
-- Kommentare: 8
+- Likes: 88
+- Kommentare: 3
+- Shares: nicht verfügbar
+### Datensatz 3
+- Titel: The Doctor approved Diggia's performance 🩺 👍
+
+#SanMarinoGP 🇸🇲 | #SeasonRecap
+- Datum: 2026-12-21T09:00:40.000Z
+- URL: nicht verfügbar
+- Likes: 1308
+- Kommentare: 30
 - Shares: nicht verfügbar
 ### Datensatz 4
-- Titel: Rain or shine, the passion is LOUD and clear 🔊🤩 Thank YOU for making #MotoGP extra special ❤️
-- Datum: 2026-12-18T05:01:21.000Z
+- Titel: The #MotoGP winter break is always too looooong 😒🫶
+- Datum: 2026-12-20T13:00:07.000Z
 - URL: nicht verfügbar
-- Likes: 241
-- Kommentare: 5
+- Likes: 1692
+- Kommentare: 16
 - Shares: nicht verfügbar
 ### Datensatz 5
-- Titel: "I came here to be different" 🫳🎤
+- Titel: A clear example of why #MotoGP is the most exciting sport on earth 🤯
 
-Maximo Quiles opens up about his title winning #Moto3 season and about his step up to #Moto2 🏆
-
-#MotoGP
-- Datum: 2026-12-17T18:02:41.000Z
+#AragonGP 🏁 #SeasonRecap
+- Datum: 2026-12-20T10:01:11.000Z
 - URL: nicht verfügbar
-- Likes: 648
-- Kommentare: 12
+- Likes: 33678
+- Kommentare: 327
 - Shares: nicht verfügbar
 ### Datensatz 6
-- Titel: Read all about Raul Fernandez's move 🔴📰
+- Titel: Camp Nou chronicles ✨🏆⚽️
 
-#MotoGP
-- Datum: 2026-12-17T16:54:08.000Z
+#MotoGP #MarcMarquez
+- Datum: 2026-12-20T09:58:27.000Z
 - URL: nicht verfügbar
-- Likes: 319
-- Kommentare: 33
+- Likes: 31880
+- Kommentare: 90
 - Shares: nicht verfügbar
 ### Datensatz 7
-- Titel: Putting Spain on top of the world (2 wheeled version) 🌍
+- Titel: Elbow to elbow at over 350 km/h ⚔️
 
-Check out the best parts of the Sunday race at Silverstone 👊
+We saw some special things at MotorLand 🤩
 
-#BritishGP 🇬🇧 | #SeasonRecap
-- Datum: 2026-12-17T16:31:11.000Z
+#AragonGP 🏁 | #SeasonRecap
+- Datum: 2026-12-19T15:00:33.000Z
 - URL: nicht verfügbar
-- Likes: 1829
-- Kommentare: 15
+- Likes: 5365
+- Kommentare: 74
 - Shares: nicht verfügbar
 ### Datensatz 8
-- Titel: The big question after the 2026 #ValenciaGP has been answered 🧩
+- Titel: This start had EVERYTHING 🔥
 
-There's still one more spot on the 2027 line-up though 👀
-
-#MotoGP
-- Datum: 2026-12-17T15:58:03.000Z
+#AragonGP 🏁 #SeasonRecap
+- Datum: 2026-12-19T14:00:47.000Z
 - URL: nicht verfügbar
-- Likes: 4707
-- Kommentare: 162
+- Likes: 4223
+- Kommentare: 22
 - Shares: nicht verfügbar
 ### Datensatz 9
-- Titel: BREAKING 🚨 Raul Fernandez will make the move to Ducati for the next two seasons 🔴
+- Titel: Aragon delivered from start to finish 🔥
 
-#MotoGP
-- Datum: 2026-12-17T15:35:37.000Z
+#AragonGP🏁 #SeasonRecap #MotoGP
+- Datum: 2026-12-19T12:00:17.000Z
 - URL: nicht verfügbar
-- Likes: 15453
-- Kommentare: 700
+- Likes: 2129
+- Kommentare: 19
 - Shares: nicht verfügbar
 ### Datensatz 10
-- Titel: It wasn't an easy #TissotSprint for Gigi or Marc Marquez 😰
+- Titel: An unusual start for Pedro Acosta even before the #TissotSprint began 🤔
 
-#BritishGP 🇬🇧 #SeasonRecap
-- Datum: 2026-12-17T14:00:42.000Z
+#AragonGP 🏁 #SeasonRecap
+- Datum: 2026-12-19T09:01:06.000Z
 - URL: nicht verfügbar
-- Likes: 4056
-- Kommentare: 22
+- Likes: 4730
+- Kommentare: 25
 - Shares: nicht verfügbar
 - Status: 10 öffentliche Beiträge verfügbar.
