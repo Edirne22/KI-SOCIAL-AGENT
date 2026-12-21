@@ -1,0 +1,33 @@
+name: Meta Engagement Poll Auth Regression
+
+on:
+  pull_request:
+    paths:
+      - "meta_engagement_poll.py"
+      - "test_meta_engagement_poll_auth.py"
+      - ".github/workflows/test-meta-engagement-poll-auth.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "meta_engagement_poll.py"
+      - "test_meta_engagement_poll_auth.py"
+      - ".github/workflows/test-meta-engagement-poll-auth.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - name: Install dependency
+        run: python -m pip install requests
+      - name: Syntax check and regression tests
+        run: |
+          python -m py_compile meta_engagement_poll.py test_meta_engagement_poll_auth.py
+          python -m unittest -v test_meta_engagement_poll_auth
