@@ -133,3 +133,8 @@ Quellen: Finanztip, Check24, Biallo
 **Alternative, falls Chase nach 26.12.2026 schlechter wird:** Renault Bank (5,57 %) bzw. ING (4,50 %) bieten deutlich höhere Sätze und bleiben bis Jahresende gültig.  
 
 **Kurz‑Empfehlung für Bülent:** Nutze das 4‑%‑Chase‑Produkt weiter bis zum 26.12.2026, weil es aktuell konkurrenzfähig ist; plane danach eine Umschichtung zu einem Anbieter mit ≥ 4,5 % (z. B. ING oder Renault Bank), um die Zinsdifferenz zu nutzen.
+## Lauf 2026-12-21 16:32 UTC
+
+Quellen: Finanztip, Check24, Verivox, Biallo
+
+Die drei aktuell höchsten Tagesgeld‑Zinssätze laut öffentlich zugänglicher Vergleichsportale (Check24 Dez 2026, Finanztip) liegen bei etwa 5,53 % (z. B. ING DiBa), 5,00 % (z. B. DKB) und 4,80 % (z. B. Consorsbank/ING Direkt). Ihr bestehendes Chase‑Tagesgeld bietet bis 26.12.2026 noch 4,0 % und fällt danach auf 2,0 % zurück, damit liegt es sowohl zum aktuellen Höchst‑ als auch zum Durchschnittsniveau deutlich darunter. Als mögliche Alternative nach 26.12.2026 kann ein Tagesgeldkonto mit 5 %‑Zins, etwa bei ING DiBa, in Betracht kommen. Hinweis: Dies ist eine reine Recherche‑Zusammenfassung, keine Anlageempfehlung.
