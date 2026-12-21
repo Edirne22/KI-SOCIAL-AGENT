@@ -624,3 +624,7 @@ Fahrten sollen lückenlos und ohne großen Akkuverbrauch aufgezeichnet werden, u
 
 ## Automatische Analyse
 FEHLER: Alle konfigurierten KI-Anbieter fehlgeschlagen; keine verwendbare Textantwort.
+
+
+## Automatische Analyse
+FEHLER: Alle konfigurierten KI-Anbieter fehlgeschlagen; keine verwendbare Textantwort.
