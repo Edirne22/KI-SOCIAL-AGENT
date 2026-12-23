@@ -5,110 +5,175 @@
 
 ## Instagram
 ### Datensatz 1
-- Titel: Gesturing while crashing is just another one of those #MotoGP things 🤌
+- Titel: Proving real speed 🔥 Catch the key moments from a crucial weekend for the #7 at Most! 🏁
 
-#SanMarinoGP 🇸🇲 #SeasonRecap
-- Datum: 2026-12-21T11:00:00.000Z
-- URL: https://www.instagram.com/p/DhNUiU4h9XT/
-- Likes: 20137
-- Kommentare: 32
+#CzechWorldSBK 🇨🇿 #WorldSBK #UnfilteredBestBits #2026SeasonReview
+- Datum: 2026-12-23T10:31:01.000Z
+- URL: https://www.instagram.com/p/DhSarY7sPp4/
+- Likes: 345
+- Kommentare: 2
 - Shares: nicht verfügbar
 ### Datensatz 2
-- Titel: The Doctor approved @fabiodiggia49’s performance 🩺 👍
+- Titel: 2026 #RidersReview: @tommybridewell 
+Points: 8️⃣3️⃣
+Final position: 1️⃣4️⃣th
+Best finish: 5️⃣th
 
-#SanMarinoGP 🇸🇲 #SeasonRecap #MotoGP
-- Datum: 2026-12-21T09:00:00.000Z
-- URL: https://www.instagram.com/p/DhNG1pdh3Sf/
-- Likes: 11594
-- Kommentare: 75
+#2026SeasonReview
+- Datum: 2026-12-22T16:58:04.000Z
+- URL: https://www.instagram.com/p/DhQiRHOoC_c/
+- Likes: 962
+- Kommentare: 7
 - Shares: nicht verfügbar
 ### Datensatz 3
-- Titel: History is being made in 2027!
+- Titel: Real racing on display! 🤩The overtake that secured #WorldSSP Race 2 win 🏆
 
-#MotoGP #redbullgrandprixofaustralia #adelaidemotogp #adelaide #adelaidestreetcircuit
-- Datum: 2026-12-21T06:30:29.000Z
-- URL: https://www.instagram.com/p/DhM1Ip7x2K2/
-- Likes: 2902
-- Kommentare: 20
+#HungarianWorldSBK 🇭🇺 #WorldSBK #2026SeasonReview
+- Datum: 2026-12-22T15:01:26.000Z
+- URL: https://www.instagram.com/p/DhQUyIzMpXM/
+- Likes: 2491
+- Kommentare: 1
 - Shares: nicht verfügbar
 ### Datensatz 4
-- Titel: The #MotoGP winter break is always too looooong 😒🫶
-- Datum: 2026-12-20T13:00:00.000Z
-- URL: https://www.instagram.com/p/DhK9ivkiNuW/
-- Likes: 15570
-- Kommentare: 63
+- Titel: The day the best start to a #WorldSBK season was sealed deserved a celebration 👀🔥
+
+#HungarianWorldSBK 🇭🇺 #2026SeasonReview
+- Datum: 2026-12-22T13:00:50.000Z
+- URL: https://www.instagram.com/p/DhQHDQqMeIP/
+- Likes: 5693
+- Kommentare: 7
 - Shares: nicht verfügbar
 ### Datensatz 5
-- Titel: Camp Nou chronicles ✨🏆⚽️
+- Titel: No backing down between this two during Race 2 at Balaton Park ⚔️
 
-#MotoGP #MarcMarquez
-- Datum: 2026-12-20T09:58:10.000Z
-- URL: https://www.instagram.com/p/DhKooiriP73/
-- Likes: 105160
-- Kommentare: 310
+#HungarianWorldSBK 🇭🇺 #WorldSBK #2026SeasonReview
+- Datum: 2026-12-22T10:30:50.000Z
+- URL: https://www.instagram.com/p/DhP14ozs_b7/
+- Likes: 7646
+- Kommentare: 16
 - Shares: nicht verfügbar
 ### Datensatz 6
-- Titel: A clear example of why #MotoGP is the most exciting sport on earth 🤯
-
-#AragonGP 🏁 #SeasonRecap
-- Datum: 2026-12-20T09:00:00.000Z
-- URL: https://www.instagram.com/p/DhKh_o1h_D6/
-- Likes: 131211
-- Kommentare: 521
+- Titel: Back in black: 2027 KB998 Rimini Elite ‘Nero’. 
+Only 10 units.
+Born on track, to return to track. WorldSBK components and experience. Advanced racing electronics. Maximum performance and unrivalled handling. A truly Elite riding experience.
+Info and reservations at provecracing.com
+- Datum: 2026-12-21T17:00:05.000Z
+- URL: https://www.instagram.com/p/DhN9yQ1hDsr/
+- Likes: 3570
+- Kommentare: 32
 - Shares: nicht verfügbar
 ### Datensatz 7
-- Titel: There was a lot going on for the riders this week, especially due to @valeyellow46’s 100 dei Campioni 👊✊
-
-#MotoGP
-- Datum: 2026-12-20T08:00:00.000Z
-- URL: https://www.instagram.com/p/DhKbM4jiCeY/
-- Likes: 41905
-- Kommentare: 167
+- Titel: Admire every detail of the new 2027 KB998 Rimini Elite ‘Nero’.
+Born from Provec Racing’s WorldSBK experience. Developed in private tests with the bimota by Kawasaki Racing Team riders and handbuilt by our technicians at the same facilities as the official team. Because every detail makes a difference on track.
+Our goal: a fully Elite riding experience.
+Info and reservations at provecracing.com
+- Datum: 2026-12-21T17:00:01.000Z
+- URL: https://www.instagram.com/p/DhN9wlmFRSc/
+- Likes: 25076
+- Kommentare: 122
 - Shares: nicht verfügbar
 ### Datensatz 8
-- Titel: ✨
-Step in style.
+- Titel: 2026 #RidersReview: @tarranmac95 
+Points: 8️⃣1️⃣
+Final position: 1️⃣5️⃣th
+Best finish: 4️⃣th
 
-❤️💙
-@fcbarcelona 
-
-#ForzaDucati
-- Datum: 2026-12-19T21:25:54.000Z
-- URL: https://www.instagram.com/p/DhJSi0VnlbH/
-- Likes: 241847
-- Kommentare: 978
+#2026SeasonReview
+- Datum: 2026-12-21T15:23:16.000Z
+- URL: https://www.instagram.com/p/DhNymViIbd8/
+- Likes: 1014
+- Kommentare: 5
 - Shares: nicht verfügbar
 ### Datensatz 9
-- Titel: This start had EVERYTHING 🔥
+- Titel: The incident that left @petrux9 out of the Superpole Race 👀❌ 
 
-#AragonGP 🏁 #SeasonRecap #MotoGP
-- Datum: 2026-12-19T14:00:00.000Z
-- URL: https://www.instagram.com/p/DhIfkSJBp_U/
-- Likes: 20174
-- Kommentare: 43
+#HungarianWorldSBK 🇭🇺 #WorldSBK #2026SeasonReview
+- Datum: 2026-12-21T15:01:23.000Z
+- URL: https://www.instagram.com/p/DhNv_FuMhMu/
+- Likes: 2787
+- Kommentare: 9
 - Shares: nicht verfügbar
 ### Datensatz 10
-- Titel: Aragon delivered from start to finish 🔥
+- Titel: 1-2 once more for Aruba 🏆 and a surprise guest joins the party 💫😉
 
-#AragonGP🏁 #SeasonRecap #MotoGP
-- Datum: 2026-12-19T12:00:03.000Z
-- URL: https://www.instagram.com/p/DhIR0AJiP3H/
-- Likes: 56206
-- Kommentare: 83
+#HungarianWorldSBK 🇭🇺 #WorldSBK #2026SeasonReview
+- Datum: 2026-12-21T13:01:30.000Z
+- URL: https://www.instagram.com/p/DhNiQm7s0fr/
+- Likes: 1974
+- Kommentare: 6
 - Shares: nicht verfügbar
 - Status: 10 öffentliche Beiträge verfügbar.
 
 ## Facebook
 ### Datensatz 1
+- Titel: 63º lean angle + sparks + Tardozzi reaction 🤩
+
+Marc Marquez in full flow 💫
+
+#AustrianGP 🇦🇹 #SeasonRecap
+- Datum: 2026-12-23T09:00:40.000Z
+- URL: nicht verfügbar
+- Likes: 1979
+- Kommentare: 16
+- Shares: nicht verfügbar
+### Datensatz 2
+- Titel: The Doctor is IN 🩺 
+
+Get 20% off the full range of signed Valentino Rossi prints at MotoGP Authentics. Don’t miss out! 👀👉https://motogp.io/4lqNH08
+
+#MotoGP
+- Datum: 2026-12-22T18:07:57.000Z
+- URL: nicht verfügbar
+- Likes: 292
+- Kommentare: 63
+- Shares: nicht verfügbar
+### Datensatz 3
+- Titel: Shouting, jumping, praying... Anything to get into that racing mood ⚔️ These are the rituals that the #MotoGP have before lights go out 🚥 Check out the full video on our YouTube channel 👀
+- Datum: 2026-12-22T15:01:06.000Z
+- URL: nicht verfügbar
+- Likes: 745
+- Kommentare: 9
+- Shares: nicht verfügbar
+### Datensatz 4
+- Titel: Win the trophy ✅
+Kick and nearly break the trophy ✅ 😂
+
+#SanMarinoGP 🇸🇲 #SeasonRecap
+- Datum: 2026-12-22T11:00:42.000Z
+- URL: nicht verfügbar
+- Likes: 7821
+- Kommentare: 64
+- Shares: nicht verfügbar
+### Datensatz 5
+- Titel: Postcards from San Marino 🫶📸
+
+#SanMarinoGP 🇸🇲 #SeasonRecap #MotoGP
+- Datum: 2026-12-22T09:00:09.000Z
+- URL: nicht verfügbar
+- Likes: 1342
+- Kommentare: 19
+- Shares: nicht verfügbar
+### Datensatz 6
+- Titel: A crucial race on the Adriatic coast! ⚔️
+
+It was an Aprilia vs Ducati battle on home turf 👊
+
+#SanMarinoGP 🇸🇲 | #SeasonRecap
+- Datum: 2026-12-21T15:00:47.000Z
+- URL: nicht verfügbar
+- Likes: 8605
+- Kommentare: 75
+- Shares: nicht verfügbar
+### Datensatz 7
 - Titel: Gesturing while crashing is just another one of those #MotoGP things 🤌
 
 #SanMarinoGP 🇸🇲 #SeasonRecap
 - Datum: 2026-12-21T11:00:54.000Z
 - URL: nicht verfügbar
-- Likes: 1022
-- Kommentare: 10
+- Likes: 8209
+- Kommentare: 43
 - Shares: nicht verfügbar
-### Datensatz 2
+### Datensatz 8
 - Titel: Ending 2026 with the Riders' World Championship 🔴
 
 Davide Tardozzi is very proud of Ducati's season 👏
@@ -116,79 +181,23 @@ Davide Tardozzi is very proud of Ducati's season 👏
 #MotoGP | #SeasonRecap
 - Datum: 2026-12-21T10:45:07.000Z
 - URL: nicht verfügbar
-- Likes: 88
-- Kommentare: 3
+- Likes: 392
+- Kommentare: 9
 - Shares: nicht verfügbar
-### Datensatz 3
+### Datensatz 9
 - Titel: The Doctor approved Diggia's performance 🩺 👍
 
 #SanMarinoGP 🇸🇲 | #SeasonRecap
 - Datum: 2026-12-21T09:00:40.000Z
 - URL: nicht verfügbar
-- Likes: 1308
-- Kommentare: 30
+- Likes: 4730
+- Kommentare: 70
 - Shares: nicht verfügbar
-### Datensatz 4
+### Datensatz 10
 - Titel: The #MotoGP winter break is always too looooong 😒🫶
 - Datum: 2026-12-20T13:00:07.000Z
 - URL: nicht verfügbar
-- Likes: 1692
-- Kommentare: 16
-- Shares: nicht verfügbar
-### Datensatz 5
-- Titel: A clear example of why #MotoGP is the most exciting sport on earth 🤯
-
-#AragonGP 🏁 #SeasonRecap
-- Datum: 2026-12-20T10:01:11.000Z
-- URL: nicht verfügbar
-- Likes: 33678
-- Kommentare: 327
-- Shares: nicht verfügbar
-### Datensatz 6
-- Titel: Camp Nou chronicles ✨🏆⚽️
-
-#MotoGP #MarcMarquez
-- Datum: 2026-12-20T09:58:27.000Z
-- URL: nicht verfügbar
-- Likes: 31880
-- Kommentare: 90
-- Shares: nicht verfügbar
-### Datensatz 7
-- Titel: Elbow to elbow at over 350 km/h ⚔️
-
-We saw some special things at MotorLand 🤩
-
-#AragonGP 🏁 | #SeasonRecap
-- Datum: 2026-12-19T15:00:33.000Z
-- URL: nicht verfügbar
-- Likes: 5365
-- Kommentare: 74
-- Shares: nicht verfügbar
-### Datensatz 8
-- Titel: This start had EVERYTHING 🔥
-
-#AragonGP 🏁 #SeasonRecap
-- Datum: 2026-12-19T14:00:47.000Z
-- URL: nicht verfügbar
-- Likes: 4223
-- Kommentare: 22
-- Shares: nicht verfügbar
-### Datensatz 9
-- Titel: Aragon delivered from start to finish 🔥
-
-#AragonGP🏁 #SeasonRecap #MotoGP
-- Datum: 2026-12-19T12:00:17.000Z
-- URL: nicht verfügbar
-- Likes: 2129
-- Kommentare: 19
-- Shares: nicht verfügbar
-### Datensatz 10
-- Titel: An unusual start for Pedro Acosta even before the #TissotSprint began 🤔
-
-#AragonGP 🏁 #SeasonRecap
-- Datum: 2026-12-19T09:01:06.000Z
-- URL: nicht verfügbar
-- Likes: 4730
-- Kommentare: 25
+- Likes: 2093
+- Kommentare: 18
 - Shares: nicht verfügbar
 - Status: 10 öffentliche Beiträge verfügbar.
