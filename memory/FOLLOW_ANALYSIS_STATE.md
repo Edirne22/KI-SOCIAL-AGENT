@@ -2,4 +2,4 @@
 Cursor Prio None: 2
 Cursor Prio 1: 4
 Cursor Prio 2: 0
-Cursor Prio 3: 2
+Cursor Prio 3: 0
