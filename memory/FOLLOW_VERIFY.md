@@ -1,11 +1,11 @@
 # Follow-Verify
-Stand: 2026-12-25 13:47
+Stand: 2026-12-26 13:04
 
-- @bike_society_official → ⚠️ @bike_society_official | – | Bright Data HTTP 401
-- @bike_society_hagen → ⚠️ @bike_society_hagen | – | Bright Data HTTP 401
-- @bike_society.united → ⚠️ @bike_society.united | – | Bright Data HTTP 401
-- @bike_society_bergisches_land → ⚠️ @bike_society_bergisches_land | – | Bright Data HTTP 401
-- @turkbirler → ⚠️ @turkbirler | – | Bright Data HTTP 401
-- @trr_2010_ → ⚠️ @trr_2010_ | – | Bright Data HTTP 401
-- @motoetkinlik → ⚠️ @motoetkinlik | – | Bright Data HTTP 401
-- @dominoracing → ⚠️ @dominoracing | – | Bright Data HTTP 401
+- @canoncu → ⚠️ @canoncu | – | Bright Data HTTP 401
+- @kenansofuoglu → ⚠️ @kenansofuoglu | – | Bright Data HTTP 401
+- @zaynsofuoglu → ⚠️ @zaynsofuoglu | – | Bright Data HTTP 401
+- @bahattinsofuoglu → ⚠️ @bahattinsofuoglu | – | Bright Data HTTP 401
+- @jackmilleraus → ⚠️ @jackmilleraus | – | Bright Data HTTP 401
+- @pecco63 → ⚠️ @pecco63 | – | Bright Data HTTP 401
+- @marcmarquez93 → ⚠️ @marcmarquez93 | – | Bright Data HTTP 401
+- @89jorgemartin → ⚠️ @89jorgemartin | – | Bright Data HTTP 401
