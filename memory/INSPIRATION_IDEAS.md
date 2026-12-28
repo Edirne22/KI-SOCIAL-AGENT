@@ -1,5 +1,10 @@
 # Inspiration-Ideen
 
-/p/De_i_4MjdMG/
-      - Datum: 2026-10-27T09:34:29.000Z
-      - Warum trending: Höchstes Engagement im Datensatz (185.753), da Toprak Razgatlıoğlu über seinen verlet
+Hier ist der aufbereitete Report für Bülents deutsch-türkische Motorrad- und Reise-Community auf Basis der bereitgestellten Daten.
+
+---
+
+## Top-5 Trending Themen (mit Belegen)
+
+1. **Toprak Razgatlıoğlu: Schulter-OP und vorzeitiges Saisonende**
+   - **Quelle:** https://www.instagram.com/
