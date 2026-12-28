@@ -15,3 +15,4 @@
 - 2026-12-07 17:13 UTC | Saison 2026 | NICHT AKTUALISIERT | Crosscheck unvollständig: nur 16/22 Fahrer bestätigt
 - 2026-12-14 22:54 UTC | Saison 2026 | NICHT AKTUALISIERT | Crosscheck unvollständig: nur 16/22 Fahrer bestätigt
 - 2026-12-21 13:13 UTC | Saison 2026 | NICHT AKTUALISIERT | Crosscheck unvollständig: nur 16/22 Fahrer bestätigt
+- 2026-12-28 14:32 UTC | Saison 2026 | NICHT AKTUALISIERT | Crosscheck unvollständig: nur 16/22 Fahrer bestätigt
