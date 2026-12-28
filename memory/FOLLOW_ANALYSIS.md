@@ -1,5 +1,5 @@
 # Follow-Analyse
-Stand: 2026-12-27 13:19
+Stand: 2026-12-28 16:03
 
 ## Zusammenfassung
 - Analysierte Accounts: 8
@@ -8,14 +8,14 @@ Stand: 2026-12-27 13:19
 - Hinweis: Top-Posts stammen aus einer aktuellen, begrenzten öffentlichen Stichprobe.
 
 ## Verify-Ergebnisse
+- @zaynsofuoglu → ⚠️ @zaynsofuoglu | – | Bright Data HTTP 401
+- @bahattinsofuoglu → ⚠️ @bahattinsofuoglu | – | Bright Data HTTP 401
+- @jackmilleraus → ⚠️ @jackmilleraus | – | Bright Data HTTP 401
+- @pecco63 → ⚠️ @pecco63 | – | Bright Data HTTP 401
+- @marcmarquez93 → ⚠️ @marcmarquez93 | – | Bright Data HTTP 401
+- @89jorgemartin → ⚠️ @89jorgemartin | – | Bright Data HTTP 401
 - @marcobez72 → ⚠️ @marcobez72 | – | Bright Data HTTP 401
 - @bradbinder → ⚠️ @bradbinder | – | Bright Data HTTP 401
-- @pedroacosta37 → ⚠️ @pedroacosta37 | – | Bright Data HTTP 401
-- @fabioquartararo20 → ⚠️ @fabioquartararo20 | – | Bright Data HTTP 401
-- @alexrins → ⚠️ @alexrins | – | Bright Data HTTP 401
-- @joanmir36official → ⚠️ @joanmir36official | – | Bright Data HTTP 401
-- @lucamarini10 → ⚠️ @lucamarini10 | – | Bright Data HTTP 401
-- @alexmarquez73 → ⚠️ @alexmarquez73 | – | Bright Data HTTP 401
 
 ## Account-Ergebnisse
 
