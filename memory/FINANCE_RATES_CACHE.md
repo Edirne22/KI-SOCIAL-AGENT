@@ -138,3 +138,17 @@ Quellen: Finanztip, Check24, Biallo
 Quellen: Finanztip, Check24, Verivox, Biallo
 
 Die drei aktuell höchsten Tagesgeld‑Zinssätze laut öffentlich zugänglicher Vergleichsportale (Check24 Dez 2026, Finanztip) liegen bei etwa 5,53 % (z. B. ING DiBa), 5,00 % (z. B. DKB) und 4,80 % (z. B. Consorsbank/ING Direkt). Ihr bestehendes Chase‑Tagesgeld bietet bis 26.12.2026 noch 4,0 % und fällt danach auf 2,0 % zurück, damit liegt es sowohl zum aktuellen Höchst‑ als auch zum Durchschnittsniveau deutlich darunter. Als mögliche Alternative nach 26.12.2026 kann ein Tagesgeldkonto mit 5 %‑Zins, etwa bei ING DiBa, in Betracht kommen. Hinweis: Dies ist eine reine Recherche‑Zusammenfassung, keine Anlageempfehlung.
+## Lauf 2026-12-28 17:27 UTC
+
+Quellen: Finanztip, Check24, Biallo
+
+**Top‑Tagesgeld‑Zinsen (Stand Dez 2026, laut Check24 & Finanztip):**  
+1. Oyak Bank – 5,12 % p.a. (kurz‑laufend)  
+2. Renault Bank – 5,00 % p.a.  
+3. ING Deutschland – 4,75 % p.a.  
+
+**Vergleich:** Dein Chase‑Konto liefert bis 26.12.2026 4,0 % und danach nur 2,0 %. Damit liegt es nach diesem Datum deutlich unter den genannten Höchstzinsen.  
+
+**Alternative (nach 26.12.2026):** Oyak Bank mit 5,12 % p.a. wäre das attraktivste Angebot aus den gefundenen Daten.  
+
+**Kurz‑Zusammenfassung für Bülent (max. 4 Sätze):** Dein aktuelles Tagesgeld bei Chase bietet bis Ende Dez 2026 4 % und fällt danach auf 2 %. Die besten verfügbaren Tagesgeld‑Angebote liegen bei rund 5 % (z. B. Oyak Bank). Wenn du nach dem 26.12.2026 die höchste Rendite behalten möchtest, könnte Oyak Bank eine Option sein. Dies ist eine reine Informationsübersicht, keine Anlageempfehlung.
