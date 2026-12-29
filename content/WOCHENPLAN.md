@@ -791,3 +791,67 @@ Bildidee: Eigenes Detailfoto am Motorrad.
 ## Kalenderbasis (kein Rennresultat, kein Session-Zeitplan)
 
 Einzelne Renntage, Sessionzeiten, Startaufstellungen und Ergebnisse werden hier nicht behauptet. Fehlende Serien bedeuten nicht rennfrei.
+
+
+# Wochenplan vom 2026-12-29 14:45:14
+Status: ENTWURF – Quellengebundene Themenplanung; keine Veröffentlichung.
+
+## 2026-12-29
+Thema: Racing-Kalender im Blick
+Plattform: Instagram / Facebook
+Hook: Was steht im belegten Kalender?
+Beitrag: Die vorhandenen Veranstaltungszeiträume stehen in der Kalenderbasis unten. Für einzelne Sessions und Ergebnisse fehlen hier freigegebene Angaben.
+Hashtags: #Motorrad #BikerCommunity
+Bildidee: Eigene Kalenderkarte mit den belegten Veranstaltungszeiträumen.
+
+## 2026-12-30
+Thema: Community-Porträt: Türkish Bikers Club Stuttgart
+Plattform: Instagram / Facebook
+Hook: Kennst du Türkish Bikers Club Stuttgart?
+Beitrag: Unsere Community-Sammlung nennt Türkish Bikers Club Stuttgart. Was bedeutet dir der Austausch unter Bikern? Quelle: content/TURKISH_BIKER_COMMUNITY.md; keine aktuelle Club-Aktivität behauptet.
+Hashtags: #Motorrad #BikerCommunity
+Bildidee: Eigene neutrale Motorradillustration; keine fingierten Clubfotos.
+
+## 2026-12-31
+Thema: Deine nächste Tour
+Plattform: Instagram / Facebook
+Hook: Wohin zieht es dich mit dem Bike?
+Beitrag: Erzähl uns von deiner Wunschroute. Was macht die Strecke für dich besonders?
+Hashtags: #Motorrad #BikerCommunity
+Bildidee: Eigenes Motorradfoto, ohne erfundene Ortsangabe.
+
+## 2027-01-01
+Thema: Pause unterwegs
+Plattform: Instagram / Facebook
+Hook: Was gehört für dich zu einem guten Tourstopp?
+Beitrag: Kaffee, Aussicht oder einfach kurz durchatmen? Schreib uns, worauf du dich unterwegs freust.
+Hashtags: #Motorrad #BikerCommunity
+Bildidee: Eigenes Foto einer Pause, nur mit Einwilligung erkennbarer Personen.
+
+## 2027-01-02
+Thema: Deine Tourausrüstung
+Plattform: Instagram / Facebook
+Hook: Was packst du immer ein?
+Beitrag: Welcher Gegenstand gehört für dich auf jede Tour? Teile deine persönliche Erfahrung.
+Hashtags: #Motorrad #BikerCommunity
+Bildidee: Eigene Aufnahme der tatsächlich vorhandenen Ausrüstung.
+
+## 2027-01-03
+Thema: Technik im Alltag
+Plattform: Instagram / Facebook
+Hook: Welche Motorradfunktion nutzt du am liebsten?
+Beitrag: Was hilft dir im Alltag wirklich? Teile deine Erfahrung, ohne Produktversprechen.
+Hashtags: #Motorrad #BikerCommunity
+Bildidee: Eigenes Detailfoto am Motorrad.
+
+## 2027-01-04
+Thema: Deine Motorradpläne
+Plattform: Instagram / Facebook
+Hook: Was möchtest du als Nächstes erleben?
+Beitrag: Eine neue Strecke oder eine kleine Feierabendrunde? Schreib uns deinen nächsten Wunsch.
+Hashtags: #Motorrad #BikerCommunity
+Bildidee: Eigene Illustration eines Motorrads und einer offenen Route.
+
+## Kalenderbasis (kein Rennresultat, kein Session-Zeitplan)
+
+Einzelne Renntage, Sessionzeiten, Startaufstellungen und Ergebnisse werden hier nicht behauptet. Fehlende Serien bedeuten nicht rennfrei.
