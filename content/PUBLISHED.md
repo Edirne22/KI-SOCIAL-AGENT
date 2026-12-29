@@ -2046,3 +2046,27 @@ Quelle / weitere Infos: https://www.worldsbk.com/en/news/2026/12/01/qjmotor-and-
 Quelle: https://www.worldsbk.com/en/news/2026/12/01/qjmotor-and-ten-kate-racing-join-forces-oncu-and-van-den-goorbergh-to-race-in-2027/1269458
 Bild: assets/images/2026-12/2026-12-04-turkish-human-1-can-oncu-01.jpg
 Link-Preview: offiziell
+
+## Instagram
+Status: ENTWURF
+Freigabe: Rennkalender
+Rennkalender: worldsbk-2027-02-19
+Titel: 🏍️ Bike of the Race Weekend: KTM 1290 Super Duke R
+Text:
+Phillip Island ist lang, fließend und ungnädig mit jedem, der dort nicht sauber durch die schnellen Kurvenkombos durchzieht – genau da zeigt die KTM im WorldSBK-Grid ihren Charakter: kein Bremsbolz, sondern ein Bike, das bei Tempo bleibt. Die KTM-Community in der Superbike-WM ist klein, laut und ehrlich, und am Rande der Piste in Australien hängt man dort einfach in der Kurve und schaut zu, wie die Roten gegen die größeren Namen antreten. Passt.
+
+#RacingCalendar #BikeOfTheWeekend #KTM #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+Medienstatus: HERSTELLER_PREVIEW
+Bild: assets/images/2027-02/2027-02-19-bike-ktm-1290-super-duke-r.jpg
+
+## Facebook
+Status: ENTWURF
+Freigabe: Rennkalender
+Rennkalender: worldsbk-2027-02-19
+Titel: 🏍️ Bike of the Race Weekend: KTM 1290 Super Duke R
+Text:
+Phillip Island ist lang, fließend und ungnädig mit jedem, der dort nicht sauber durch die schnellen Kurvenkombos durchzieht – genau da zeigt die KTM im WorldSBK-Grid ihren Charakter: kein Bremsbolz, sondern ein Bike, das bei Tempo bleibt. Die KTM-Community in der Superbike-WM ist klein, laut und ehrlich, und am Rande der Piste in Australien hängt man dort einfach in der Kurve und schaut zu, wie die Roten gegen die größeren Namen antreten. Passt.
+
+#RacingCalendar #BikeOfTheWeekend #KTM #MotorradRacing #RacingDeutschland #BuelentsBikeLife
+Medienstatus: HERSTELLER_PREVIEW
+Bild: assets/images/2027-02/2027-02-19-bike-ktm-1290-super-duke-r.jpg

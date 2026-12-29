@@ -1,25 +1,26 @@
 {
-  "updated_at": "2026-11-10T15:32+01:00",
+  "updated_at": "2026-12-29T15:44+01:00",
   "events": [
     {
-      "date_start": "2026-11-27",
-      "date_end": "2026-11-29",
-      "series": "MotoGP",
-      "track": "Circuit Ricardo Tormo · València",
+      "date_start": "2027-02-19",
+      "date_end": "2027-02-21",
+      "series": "WorldSBK",
+      "track": "Phillip Island Gran Prix Circuit · Australien",
       "sessions": [],
-      "source": "https://www.motogp.com/en/calendar",
+      "source": "https://www.worldsbk.com/en/calendar",
       "crosscheck_sources": [
-        "https://motoetkinlik.com/motogp-yaris-takvimi/"
+        "https://www.worldsbk.com/en/calendar/event/2027-AUS",
+        "https://motoetkinlik.com/kategori/wsbk/"
       ],
-      "source_excerpt": "2026 Calendar Tickets Hospitality Packages standings Full Standings MotoGP™ Tickets The title fight is heading to Portimão. Could this be it?",
+      "source_excerpt": "UP NEXT 19 Feb - 21 Feb 1 Australian Round Phillip Island Gran Prix Circuit",
       "bike_of_weekend": {
-        "brand": "Honda",
-        "model": "CBR1000RR-R Fireblade SP",
+        "brand": "KTM",
+        "model": "1290 Super Duke R",
         "category": "Rennsport oder Straße",
-        "story": "Honda hat durch jahrzehntelange Präsenz in der MotoGP eine breite Community aus Fans, Fahrern und Crewmitgliedern verbunden. In Valencia, dem traditionellen Saisonfinale, trifft diese Gemeinschaft auf die emotionale Endphase-Rhetorik des Sports – unabhängig von Podiumsplätzen zählt hier der kollektive Rückblick.",
-        "source_url": "https://powersports.honda.com/motorcycle/supersport/cbr1000rr-r-fireblade-sp/2026/cbr1000rr-r-fireblade-sp",
-        "image_local": "assets/images/2026-11/2026-11-27-bike-honda-cbr1000rr-r-fireblade-sp.jpg",
-        "image_source": "agnes"
+        "story": "Phillip Island ist lang, fließend und ungnädig mit jedem, der dort nicht sauber durch die schnellen Kurvenkombos durchzieht – genau da zeigt die KTM im WorldSBK-Grid ihren Charakter: kein Bremsbolz, sondern ein Bike, das bei Tempo bleibt. Die KTM-Community in der Superbike-WM ist klein, laut und ehrlich, und am Rande der Piste in Australien hängt man dort einfach in der Kurve und schaut zu, wie die Roten gegen die größeren Namen antreten. Passt.",
+        "source_url": "https://www.ktm.com/de-de/models/naked-bikes/1290-super-duke-r.html",
+        "image_local": "assets/images/2027-02/2027-02-19-bike-ktm-1290-super-duke-r.jpg",
+        "image_source": "og:street"
       }
     }
   ]
