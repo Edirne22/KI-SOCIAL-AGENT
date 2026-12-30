@@ -1,5 +1,5 @@
 # Qualitätsreport
-Stand: 2026-12-29 23:10
+Stand: 2026-12-30 23:19
 Gesamtstatus: **KRITISCH**
 - OK: 16
 - Warnungen: 2
@@ -17,7 +17,7 @@ Gesamtstatus: **KRITISCH**
 - ⚠️ **YouTube-Quellenmix**: Keine bekannten Primärkanäle erkannt. Die Ideen sind nutzbar, Quellen vor einer Veröffentlichung aber manuell prüfen.
 - ✅ **Inspiration-Duplikate**: Keine doppelten Quellen-URLs im Report erkannt.
 - ✅ **Quellenformat**: Alle Quellen stammen von erwarteten Social- oder Video-Plattformen.
-- ✅ **Datenalter**: 10 Quelldaten geprüft; alle innerhalb von 7 Tagen (neueste: 2026-12-28 12:31 UTC).
+- ✅ **Datenalter**: 10 Quelldaten geprüft; alle innerhalb von 7 Tagen (neueste: 2026-12-30 12:01 UTC).
 - ❌ **Bright Data Zugang**: HTTP 401/403 erkannt – Token oder Zugriffsrechte prüfen.
 - ✅ **Gemini**: Letzte Zusammenfassung war erfolgreich.
 - ✅ **Secret-Prüfung**: Keine typischen Zugangsschlüssel in Projektdateien erkannt.
