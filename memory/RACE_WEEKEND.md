@@ -1,5 +1,5 @@
 # Nächstes Rennwochenende
-Geprüft: 2026-11-11 13:25
+Geprüft: 2026-12-30 13:33
 
 > Zeiten bitte vor Veröffentlichung an der Originalquelle prüfen.
 
