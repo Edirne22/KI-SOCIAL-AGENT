@@ -1,6 +1,6 @@
 # Memory Context Packet
 
-**Erzeugt:** 2026-12-30 22:58 UTC
+**Erzeugt:** 2026-12-31 22:51 UTC
 **Verwendung:** vor Content-Erstellung/Planung lesen; Regeln sind stärker als lose Beobachtungen.
 
 ## Aktive Lernregeln
