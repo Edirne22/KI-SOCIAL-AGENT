@@ -1,11 +1,11 @@
 # Follow-Verify
-Stand: 2026-12-31 14:39
+Stand: 2027-01-01 15:07
 
-- @diogomoreira11 → ⚠️ @diogomoreira11 | – | Bright Data HTTP 401
-- @motogp → ⚠️ @motogp | – | Bright Data HTTP 401
-- @worldsbk → ⚠️ @worldsbk | – | Bright Data HTTP 401
-- @pramacracing → ⚠️ @pramacracing | – | Bright Data HTTP 401
-- @f1 → ⚠️ @f1 | – | Bright Data HTTP 401
-- @turkiye.motogp → ⚠️ @turkiye.motogp | – | Bright Data HTTP 401
 - @knieschleifer.aus.ueberzeugung → ⚠️ @knieschleifer.aus.ueberzeugung | – | Bright Data HTTP 401
 - @ks_ruhrpott → ⚠️ @ks_ruhrpott | – | Bright Data HTTP 401
+- @bike_society_official → ⚠️ @bike_society_official | – | Bright Data HTTP 401
+- @bike_society_hagen → ⚠️ @bike_society_hagen | – | Bright Data HTTP 401
+- @bike_society.united → ⚠️ @bike_society.united | – | Bright Data HTTP 401
+- @bike_society_bergisches_land → ⚠️ @bike_society_bergisches_land | – | Bright Data HTTP 401
+- @turkbirler → ⚠️ @turkbirler | – | Bright Data HTTP 401
+- @trr_2010_ → ⚠️ @trr_2010_ | – | Bright Data HTTP 401
