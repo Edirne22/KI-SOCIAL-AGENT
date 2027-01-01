@@ -545,3 +545,15 @@
 - HTTP-Status: 201
 - Ergebniszeilen: 10
 - Details: erfolgreich
+## YouTube Apify (2027-01-01 13:17)
+- Actor: trysmartapi~youtube-scraper
+- Operation: search_videos
+- HTTP-Status: 201
+- Ergebniszeilen: 24
+- Details: erfolgreich
+## YouTube Apify (2027-01-01 13:17)
+- Actor: trysmartapi~youtube-scraper
+- Operation: video_details
+- HTTP-Status: 201
+- Ergebniszeilen: 10
+- Details: erfolgreich

@@ -5,115 +5,166 @@
 
 ## Instagram
 ### Datensatz 1
-- Titel: The Top 2 in the standings going elbow to elbow ⚔️ This @89jorgemartin vs @marcmarquez93 was CLASSIC #MotoGP 🍿
-
-#AustralianGP 🇦🇺 #SeasonRecap
-- Datum: 2026-12-30T12:00:00.000Z
-- URL: https://www.instagram.com/p/DhkmmDkhY1F/
-- Likes: 3888
-- Kommentare: 33
+- Titel: 2026 Moto GP de yarışmanın mutluluğu ile başladı tek tek hayallerimize ulaştığımız yere vardık ama herşey istediğimiz gibi olmadı bazen herşey istediğin gibi olmaz ama insan nerede olduğunu unutmamalı Hayallerime bile uzak olan yerdeyim ve buraya elimizden gelenin en iyisini yapmak için geldik inşAllah 2027 herkes için hayırlı sağlıklı herkesin hayallerine ulaştığı başarı yaşayacağı bir yıl olur Herkesin yeni yılını kutlarım🥰🙌
+➖
+2026 began with the joy of racing in MotoGP. One by one, we reached
+- Datum: 2026-12-31T18:48:07.000Z
+- URL: https://www.instagram.com/p/Dhn6BogCNfQ/
+- Likes: 42345
+- Kommentare: 337
 - Shares: nicht verfügbar
 ### Datensatz 2
-- Titel: Crash, remount and then fastest by 1.5 seconds 🤯 This ended up being @marcmarquez93’s last pole position and it couldn’t define him any better 🦸
-
-#AustralianGP 🇦🇺 #SeasonRecap #MotoGP
-- Datum: 2026-12-30T09:00:00.000Z
-- URL: https://www.instagram.com/p/DhkR77OBlbB/
-- Likes: 23019
-- Kommentare: 163
+- Titel: Stil konusunda favori ikilim 😎💚
+#PhilipsOneBlade #StilinleŞekillendir #İşbirliği @philipsturkiye
+- Datum: 2026-12-26T16:07:29.000Z
+- URL: https://www.instagram.com/p/DhavqyJCnpr/
+- Likes: 18054
+- Kommentare: 116
 - Shares: nicht verfügbar
 ### Datensatz 3
-- Titel: Tanti auguri a te! 🎂 Wishing The Beast @bestia23 a very happy birthday! 👽
-
-#MotoGP #EneaBastianini
-- Datum: 2026-12-30T07:00:00.000Z
-- URL: https://www.instagram.com/p/DhfpUPiIu31/
-- Likes: 13544
-- Kommentare: 102
+- Titel: Once again, after a long break😇
+With Legend 🙌 @kenansofuoglu
+Go-Kart 450cc 65hp
+- Datum: 2026-12-20T16:37:39.000Z
+- URL: https://www.instagram.com/p/DhLVEecIM77/
+- Likes: 14170
+- Kommentare: 133
 - Shares: nicht verfügbar
 ### Datensatz 4
-- Titel: Who would the #MotoGP riders choose to collab with on Instagram? 🤔 Turns out they have it all thought out already 📲🤝
-- Datum: 2026-12-29T17:00:00.000Z
-- URL: https://www.instagram.com/p/DhikKepBJzU/
-- Likes: 26546
-- Kommentare: 132
+- Titel: İstanbul Park New Record 😍 1.58.85
+- Datum: 2026-12-20T09:04:24.000Z
+- URL: https://www.instagram.com/p/DhKiA1qIVIb/
+- Likes: 46677
+- Kommentare: 540
 - Shares: nicht verfügbar
 ### Datensatz 5
-- Titel: Brought the spice to Mandalika 🌶
-
-#IndonesianGP 🇮🇩 #SeasonRecap #MotoGP
-- Datum: 2026-12-29T13:00:00.000Z
-- URL: https://www.instagram.com/p/DhiIraGiBF7/
-- Likes: 34940
-- Kommentare: 30
+- Titel: Let’s start 👊😍
+@kenansofuoglu @bahattinsofuoglu
+- Datum: 2026-12-19T15:50:50.000Z
+- URL: https://www.instagram.com/p/DhIr6iVog9F/
+- Likes: 11841
+- Kommentare: 103
 - Shares: nicht verfügbar
 ### Datensatz 6
-- Titel: Rivals on track but as soon as the chequered flag is waved, back to mates 😎🤝😎
+- Titel: It’s not easy to jump from #WorldSBK to #MotoGP 💪 But @toprakrazgatlioglu7 aims to put Turkey on top of the world 🇹🇷 Watch the full video on our YouTube channel 👀
 
-#MotoGP #SeasonRecap
-- Datum: 2026-12-29T12:08:06.000Z
-- URL: https://www.instagram.com/p/DhiCqCaiGiR/
-- Likes: 51288
-- Kommentare: 148
+#MotoGP #ToprakRazgatlioglu
+- Datum: 2026-12-14T19:00:00.000Z
+- URL: https://www.instagram.com/p/Dg8J4KBBKte/
+- Likes: 17984
+- Kommentare: 404
 - Shares: nicht verfügbar
 ### Datensatz 7
-- Titel: There was a big incident at Turn 1 in the #TissotSprint 💥 And amazingly it all started due to @fabiodiggia49 losing a gear after contact with @marcmarquez93 🔍
-
-#IndonesianGP 🇮🇩 #SeasonRecap #MotoGP
-- Datum: 2026-12-29T10:00:00.000Z
-- URL: https://www.instagram.com/p/Dhh0CBmB__p/
-- Likes: 24874
-- Kommentare: 163
+- Titel: Öğretmenler Günümüz Kutlu Olsun 🥳
+Babam bana motordan daha büyük birşey öğretti Saygı Sevgi Güler Yüz ve Mütavazi Olmak hiçbir zaman değişmeyecek inşallah. Bu uzun yolculukta çok güzel anılar ve şampiyonluklar biriktirdik inşallah daha nicelerine herşey için teşekkür ederim ögretmenlerim #tektekerarif @kenansofuoglu ❤️
+- Datum: 2026-11-24T07:42:19.000Z
+- URL: https://www.instagram.com/p/DgHca2pDU3Y/
+- Likes: 140361
+- Kommentare: 701
 - Shares: nicht verfügbar
 ### Datensatz 8
-- Titel: The new season is around the corner, so what are you hoping for? ✨
-
-#MotoGP
-- Datum: 2026-12-29T08:00:00.000Z
-- URL: https://www.instagram.com/p/Dhfj8WhInht/
-- Likes: 21014
-- Kommentare: 907
+- Titel: Sometimes unexpected things can happen. I’m going through a difficult time because for the first time in my racing career, I had to end the season early. Watching the races on television is a very strange feeling. I had shoulder surgery to be able to come back stronger and I’ve already started training. I hope we’ll be back on the motorcycle as soon as possible.
+Many thanks to Yamaha family My team and the doctor Minola🥰
+I would also like to thank all of you who supported me and didn’t leave me 
+- Datum: 2026-10-27T09:34:29.000Z
+- URL: https://www.instagram.com/p/De_i_4MjdMG/
+- Likes: 179467
+- Kommentare: 6375
 - Shares: nicht verfügbar
 ### Datensatz 9
-- Titel: There’s one thing you should know about @d.alonso80 👀 He gets a little sleepy before heading out on track 😴😂
+- Titel: @toprakrazgatlioglu7 best of luck with your surgery and get well soon! 
+We’re waiting for you! ❤️👀
 
-#MotoGP #SeasonRecap #DavidAlonso
-- Datum: 2026-12-28T15:00:00.000Z
-- URL: https://www.instagram.com/p/Dhfxj_4hZP1/
-- Likes: 21909
-- Kommentare: 83
+#primapramacyamaha #motogp
+- Datum: 2026-10-25T01:48:34.000Z
+- URL: https://www.instagram.com/p/De5kAPxprCa/
+- Likes: 10211
+- Kommentare: 130
 - Shares: nicht verfügbar
 ### Datensatz 10
-- Titel: When the title is on the line, one must use a little bit of mind games 🧠
+- Titel: Toprak Razgatlıoğlu to miss Phillip Island and remainder of the 2026 season
 
-#IndonesianGP 🇮🇩 #SeasonRecap #MotoGP
-- Datum: 2026-12-28T13:00:00.000Z
-- URL: https://www.instagram.com/p/Dhfj4mjB4tv/
-- Likes: 34306
-- Kommentare: 112
+@toprakrazgatlioglu7 - “I’m extremely disappointed to miss the Australian Grand Prix. Phillip Island is one of my favourite circuits and a place where I’ve enjoyed some very special moments during my Superbike career. I was excited about the opportunity to race here on the MotoGP bike, which makes this situation even harder to accept.
+
+After further medical assessments following the crash in Mandalika, it became clear t
+- Datum: 2026-10-20T07:45:17.000Z
+- URL: https://www.instagram.com/p/DetU74Yiboe/
+- Likes: 23949
+- Kommentare: 293
 - Shares: nicht verfügbar
 - Status: 10 öffentliche Beiträge verfügbar.
 
 ## Facebook
 ### Datensatz 1
-- Titel: The Top 2 in the standings going elbow to elbow ⚔️ This Martinator vs Marc was CLASSIC #MotoGP 🍿
+- Titel: We have a 2027 message of our own 🪧 The new era is here 👊✊
 
-#AustralianGP 🇦🇺 #SeasonRecap
-- Datum: 2026-12-30T12:01:59.000Z
+#MotoGP
+- Datum: 2027-01-01T11:00:58.000Z
 - URL: nicht verfügbar
-- Likes: 318
-- Kommentare: 10
+- Likes: 1736
+- Kommentare: 37
 - Shares: nicht verfügbar
 ### Datensatz 2
+- Titel: BRING ON #MotoGP2027 🔥😎
+
+#MotoGP
+- Datum: 2027-01-01T09:00:14.000Z
+- URL: nicht verfügbar
+- Likes: 5436
+- Kommentare: 117
+- Shares: nicht verfügbar
+### Datensatz 3
+- Titel: New Year's Eve is here but who would the riders invite to their party? 🤔
+
+Happy New Year everybody! 🥳
+
+#MotoGP
+- Datum: 2026-12-31T16:01:11.000Z
+- URL: nicht verfügbar
+- Likes: 856
+- Kommentare: 18
+- Shares: nicht verfügbar
+### Datensatz 4
+- Titel: One last lap around Phillip Island and Jack Miller made it unforgettable 🥹
+
+#AustralianGP 🇦🇺 #SeasonRecap
+- Datum: 2026-12-31T10:01:11.000Z
+- URL: nicht verfügbar
+- Likes: 8408
+- Kommentare: 63
+- Shares: nicht verfügbar
+### Datensatz 5
+- Titel: Marc vs Martinator at Phillip Island 😍
+
+Saturday was a HUGE day in the 2026 title fight 🍿
+
+#AustralianGP 🇦🇺 | #SeasonRecap
+- Datum: 2026-12-30T16:00:42.000Z
+- URL: nicht verfügbar
+- Likes: 10914
+- Kommentare: 99
+- Shares: nicht verfügbar
+### Datensatz 6
 - Titel: Crash, remount and then fastest by 1.5 seconds 🤯 This ended up being @marcmarquez93's last pole position and it couldn't define him any better 🦸
 
 #AustralianGP 🇦🇺 #SeasonRecap
 - Datum: 2026-12-30T09:01:26.000Z
 - URL: nicht verfügbar
-- Likes: 1591
-- Kommentare: 61
+- Likes: 5052
+- Kommentare: 155
 - Shares: nicht verfügbar
-### Datensatz 3
+### Datensatz 7
+- Titel: Tanti auguri a te! 🎂
+
+Wishing The Beast a very happy birthday! 👽
+
+#MotoGP
+- Datum: 2026-12-30T07:00:06.000Z
+- URL: nicht verfügbar
+- Likes: 3285
+- Kommentare: 276
+- Shares: nicht verfügbar
+### Datensatz 8
 - Titel: A taxi service that makes you scream "VIVA MILLER" 🚖
 
 These are ALL of the Miller Taxi moments that happened on track 🚕
@@ -121,76 +172,25 @@ These are ALL of the Miller Taxi moments that happened on track 🚕
 #MotoGP
 - Datum: 2026-12-30T06:00:49.000Z
 - URL: nicht verfügbar
-- Likes: 940
-- Kommentare: 11
+- Likes: 2674
+- Kommentare: 31
 - Shares: nicht verfügbar
-### Datensatz 4
+### Datensatz 9
 - Titel: Who would the #MotoGP riders choose to collab with on Instagram? 🤔 
 
 Turns out they have it all thought out already 📲🤝
 - Datum: 2026-12-29T17:00:56.000Z
 - URL: nicht verfügbar
-- Likes: 1598
-- Kommentare: 21
+- Likes: 2227
+- Kommentare: 31
 - Shares: nicht verfügbar
-### Datensatz 5
+### Datensatz 10
 - Titel: There was a big incident at Turn 1 in the #TissotSprint 💥 And amazingly it all started due to Diggia losing a gear after contact with Marc Marquez 🔍
 
 #IndonesianGP 🇮🇩 #SeasonRecap
 - Datum: 2026-12-29T10:00:57.000Z
 - URL: nicht verfügbar
-- Likes: 1935
-- Kommentare: 19
-- Shares: nicht verfügbar
-### Datensatz 6
-- Titel: Rossi back on the Yamaha and Marc's debut 😎
-
-It was quite the night in Qatar back in 2013 🔥
-
-#MotoGP
-- Datum: 2026-12-28T19:00:11.000Z
-- URL: nicht verfügbar
-- Likes: 8663
-- Kommentare: 652
-- Shares: nicht verfügbar
-### Datensatz 7
-- Titel: All about gritting their teeth 😯
-
-There were a lot of brave riders at Mandalika 💪 
-
-#IndonesianGP 🇮🇩 | #SeasonRecap
-- Datum: 2026-12-28T17:00:23.000Z
-- URL: nicht verfügbar
-- Likes: 2122
-- Kommentare: 10
-- Shares: nicht verfügbar
-### Datensatz 8
-- Titel: Celebrate 2026 one last time 🤩
-
-Check out the MotoGP Authentics End of Season Sale 👉 https://motogp.io/AuthenticsEOS
-
-#MotoGP
-- Datum: 2026-12-28T16:16:07.000Z
-- URL: nicht verfügbar
-- Likes: 209
-- Kommentare: 2
-- Shares: nicht verfügbar
-### Datensatz 9
-- Titel: There’s one thing you should know about David Alonso 👀 He gets a little sleepy before heading out on track 😴😂
-
-#MotoGP #SeasonRecap
-- Datum: 2026-12-28T15:00:57.000Z
-- URL: nicht verfügbar
-- Likes: 1051
-- Kommentare: 14
-- Shares: nicht verfügbar
-### Datensatz 10
-- Titel: When the title is on the line, one must use a little bit of mind games 🧠
-
-#IndonesianGP 🇮🇩 | #SeasonRecap
-- Datum: 2026-12-28T13:01:22.000Z
-- URL: nicht verfügbar
-- Likes: 3781
-- Kommentare: 48
+- Likes: 2200
+- Kommentare: 30
 - Shares: nicht verfügbar
 - Status: 10 öffentliche Beiträge verfügbar.

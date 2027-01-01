@@ -1,86 +1,86 @@
 # Inspiration · YouTube Apify
 
-Suchzeitraum ab: 2026-12-23
+Suchzeitraum ab: 2026-12-25
 Suchbegriffe: MotoGP Highlights, Toprak Razgatlioglu, WorldSBK Highlights
 Videos: 10
 
 ### Datensatz 1
-- Titel: Finati Broke the bike raceing Rule | #shorts
-- Kanal: IRK AMAZING 
-- Datum: 2026-12-30T12:01:08Z
-- URL: https://www.youtube.com/watch?v=D3dT216HSyc
-- Views: 270
-- Likes: 6
-- Kommentare: 0
-### Datensatz 2
-- Titel: Honda Racing Boss Retires With Regrets 🔥 #MotoGP #Honda
+- Titel: Aleix Espargaró's Emotional MotoGP Return 🔥 #motogp #motorsport
 - Kanal: Motor-City Maniac!
-- Datum: 2026-12-30T11:00:39Z
-- URL: https://www.youtube.com/watch?v=g2sw8rc5Nf4
-- Views: 49
-- Likes: 1
-- Kommentare: 0
-### Datensatz 3
-- Titel: The Most Dangerous MotoGP 26 Highlights | Crash + Overtake 3 Motor!
-- Kanal: ARPRA GAMER
-- Datum: 2026-12-30T10:13:32Z
-- URL: https://www.youtube.com/watch?v=tww5BH_K3xU
-- Views: 0
+- Datum: 2027-01-01T12:30:14Z
+- URL: https://www.youtube.com/watch?v=W3NdQQXoUBg
+- Views: 41
 - Likes: 0
 - Kommentare: 0
-### Datensatz 4
-- Titel: Lando Norris' Reign Lasted 329 Days 🔥 #F1 #McLaren
+### Datensatz 2
+- Titel: MotoGp Speed Show Highlights #motobike #automobile #motogp #stunt #usa
+- Kanal: Shimla Dubai Ali
+- Datum: 2027-01-01T07:43:43Z
+- URL: https://www.youtube.com/watch?v=hGJtrkLQEf0
+- Views: 2268
+- Likes: 64
+- Kommentare: 0
+### Datensatz 3
+- Titel: Max Verstappen Loses Patience With Engineer 🔥 #f1 #formula1
 - Kanal: Motor-City Maniac!
-- Datum: 2026-12-30T06:30:38Z
-- URL: https://www.youtube.com/watch?v=XiNw8hWoq-I
-- Views: 820
-- Likes: 6
-- Kommentare: 0
-### Datensatz 5
-- Titel: 🏁 MotoGP Japanese GP 2026 Highlights 🔥 | Incredible Racing! #MotoGP #JapaneseGP #motogp2026
-- Kanal: Grand Slam Insider
-- Datum: 2026-12-30T05:06:01Z
-- URL: https://www.youtube.com/watch?v=HKCge9KcqLA
-- Views: 1030
-- Likes: 10
-- Kommentare: 0
-### Datensatz 6
-- Titel: Veda Meroket lagi #vedaegapratama #hakimdanish #maximoquiles #moto3 #motogp #honda #ktm
-- Kanal: jamoto
-- Datum: 2026-12-30T04:02:06Z
-- URL: https://www.youtube.com/watch?v=ekueZTo-VUw
-- Views: 8200
-- Likes: 138
-- Kommentare: 1
-### Datensatz 7
-- Titel: Max Verstappen Takes Aim At Russell 🔥 #F1 #Mercedes
-- Kanal: Motor-City Maniac!
-- Datum: 2026-12-30T02:00:26Z
-- URL: https://www.youtube.com/watch?v=q-tqTkhj5uI
-- Views: 1525
-- Likes: 9
-- Kommentare: 0
-### Datensatz 8
-- Titel: Top 5 MotoGP Crashes💀: Who Survived?
-- Kanal: Zee sportsX
-- Datum: 2026-12-30T00:55:41Z
-- URL: https://www.youtube.com/watch?v=AEjqFNvudUo
-- Views: 35
+- Datum: 2027-01-01T06:30:27Z
+- URL: https://www.youtube.com/watch?v=bV71N-wn_k4
+- Views: 483
 - Likes: 3
 - Kommentare: 0
+### Datensatz 4
+- Titel: Red bull MotoGP Racing Gameplay 2027 #motogp #redbull #redbullracing #highlights 
+- Kanal: Asfake Ahamed Riad
+- Datum: 2027-01-01T05:06:34Z
+- URL: https://www.youtube.com/watch?v=CApm1xGl_5c
+- Views: 4
+- Likes: 0
+- Kommentare: 0
+### Datensatz 5
+- Titel: MotoGP highlights 2027 #motogp #highlights #viral #trending 
+- Kanal: Asfake Ahamed Riad
+- Datum: 2027-01-01T05:05:37Z
+- URL: https://www.youtube.com/watch?v=M5S0W763DmI
+- Views: 3
+- Likes: 0
+- Kommentare: 0
+### Datensatz 6
+- Titel: Redbull MotoGP Racing gameplay 2027 #motogp #highlights #gameplay #viral #trending 
+- Kanal: Asfake Ahamed Riad
+- Datum: 2027-01-01T05:03:45Z
+- URL: https://www.youtube.com/watch?v=mEDMMh8oU3s
+- Views: 10
+- Likes: 0
+- Kommentare: 0
+### Datensatz 7
+- Titel: MotoGP Racing 2027 #motogp #2027 #highlights #viral #trending 
+- Kanal: Asfake Ahamed Riad
+- Datum: 2027-01-01T05:02:02Z
+- URL: https://www.youtube.com/watch?v=5gfsuPkEd9g
+- Views: 9
+- Likes: 0
+- Kommentare: 0
+### Datensatz 8
+- Titel: GREATEST Comeback in MotoGP History!? ☠️🏍️ | Marc Márquez
+- Kanal: Yash Gurjar
+- Datum: 2027-01-01T02:45:11Z
+- URL: https://www.youtube.com/watch?v=6ETHEBtgUhg
+- Views: 1343
+- Likes: 70
+- Kommentare: 2
 ### Datensatz 9
-- Titel: 🏍️ MotoGP Championship 🏆 | World's Fastest Motorcycle Racing | MotoGP #shorts
-- Kanal: @Joydeepchakraborty
-- Datum: 2026-12-30T00:00:16Z
-- URL: https://www.youtube.com/watch?v=gq0WGSuhp6g
-- Views: 7
+- Titel: Valentino Rossi Builds Helmet Christmas Tree 🔥 #motogp #valentinorossi
+- Kanal: Motor-City Maniac!
+- Datum: 2027-01-01T02:00:26Z
+- URL: https://www.youtube.com/watch?v=JsGSuKQRkOw
+- Views: 405
 - Likes: 0
 - Kommentare: 0
 ### Datensatz 10
-- Titel: Marc Márquez's Party Draws Huge Crowds 🔥 #MotoGP #MarcMarquez
-- Kanal: Motor-City Maniac!
-- Datum: 2026-12-29T23:00:28Z
-- URL: https://www.youtube.com/watch?v=xz-pbGNjXAg
-- Views: 5
+- Titel: 🏍️ MotoGP High-Speed Racing Highlights
+- Kanal: @Sevya nayak 4895
+- Datum: 2027-01-01T01:52:30Z
+- URL: https://www.youtube.com/watch?v=LO-yeNY-_as
+- Views: 1
 - Likes: 0
-- Kommentare: 0
+- Kommentare: nicht verfügbar
